@@ -1,0 +1,110 @@
+{
+ "as_of": "2026-11-29",
+ "effective_from": "2026-07-01",
+ "household_variable_agorot_per_kwh_before_vat": 53.83,
+ "vat_rate": 0.18,
+ "components_agorot_per_kwh_before_vat": {
+  "generation": 31.12,
+  "system": 9.29,
+  "network": 13.42
+ },
+ "fixed_charges_before_vat": {
+  "capacity_ils_per_kva_per_year": 6.18,
+  "uniform_single_phase_ils_per_month": {
+   "distribution": 9.97,
+   "supply": 15.6
+  },
+  "uniform_three_phase_under_3x100A_ils_per_month": {
+   "distribution": 11.56,
+   "supply": 15.53
+  },
+  "tou_low_voltage_under_3x100A_ils_per_month": {
+   "distribution": 32.1,
+   "supply": 15.53
+  },
+  "note": "Table 5.4-1 states the amounts in ILS per month (₪ לחודש); bimonthly bills carry two months."
+ },
+ "source_url": "https://www.gov.il/BlobFolder/generalpage/tarriffbook/he/sefer_tariff_07_2026.pdf",
+ "source_fetched_at": "2026-11-29T22:15:47Z",
+ "vat_source_url": "https://www.kolzchut.org.il/he/%D7%9E%D7%A1_%D7%A2%D7%A8%D7%9A_%D7%9E%D7%95%D7%A1%D7%A3_(%D7%9E%D7%A2%22%D7%9E)",
+ "note": "Re-verify before quoting: the Authority updates these tables every 1 January and sometimes mid-year.",
+ "voluntary_tou": {
+  "what": "IEC voluntary time-of-use tariff (תעו\"ז ברירתי / וולונטרי). Any uniform-tariff customer may opt in with IEC; it is an IEC tariff, not a supplier plan.",
+  "rates_agorot_per_kwh_before_vat": {
+   "winter": {
+    "off_peak": 39.52,
+    "peak": 97.2
+   },
+   "transition": {
+    "off_peak": 38.8,
+    "peak": 42.02
+   },
+   "summer": {
+    "off_peak": 42.73,
+    "peak": 145.96
+   }
+  },
+  "seasons": {
+   "winter": [
+    12,
+    1,
+    2
+   ],
+   "transition": [
+    3,
+    4,
+    5,
+    10,
+    11
+   ],
+   "summer": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "peak_hours": {
+   "winter": {
+    "window": [
+     "17:00",
+     "22:00"
+    ],
+    "day_types": [
+     "weekday",
+     "friday",
+     "saturday"
+    ]
+   },
+   "transition": {
+    "window": [
+     "17:00",
+     "22:00"
+    ],
+    "day_types": [
+     "weekday"
+    ]
+   },
+   "summer": {
+    "window": [
+     "17:00",
+     "23:00"
+    ],
+    "day_types": [
+     "weekday"
+    ]
+   }
+  },
+  "day_types": "Holidays in holidays.json tou_holidays count as Saturday and their eves as Friday (IEC voluntary TOU page). Hours are Israel clock time; the meter follows summer time.",
+  "minimum_period_years": 1,
+  "return_meter_fee_ils_incl_vat": 105.02,
+  "multiple_meters_fee_ils_incl_vat": 105.02,
+  "meter_inside_apartment": "The customer moves it outside at own cost, through a private electrician, and pays IEC for the relocation.",
+  "install_within": "3 months from the request, subject to meter stock; up to 12 months if none in stock",
+  "return_within_days": 90,
+  "rates_source_url": "https://www.gov.il/BlobFolder/generalpage/tarriffbook/he/sefer_tariff_07_2026.pdf",
+  "terms_source_url": "https://www.iec.co.il/content/tariffs/contentpages/taozb-private",
+  "terms_fetched_at": "2026-11-29T22:55:43Z",
+  "criterion_source_url": "https://www.gov.il/BlobFolder/policy/63704/he/Files_Hachlatot_nisp_d_63704_akov.pdf"
+ }
+}

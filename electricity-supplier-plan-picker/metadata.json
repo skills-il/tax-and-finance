@@ -1,0 +1,60 @@
+{
+  "display_name": {
+    "he": "בוחר מסלול ספק חשמל",
+    "en": "Electricity Supplier Plan Picker"
+  },
+  "display_description": {
+    "he": "מריץ את כל מסלולי ספקי החשמל לבית (סופר פאוור, סלקום, פרטנר, בזק, HOT, אמישראגז, פזגז) על קובץ הצריכה הרבע-שעתי שלכם מהאזור האישי בחברת החשמל, ומדרג אותם לפי חיסכון שנתי משוער בשקלים, כולל בדיקה אם תעו\"ז הברירתי של חברת החשמל עדיף. הסקיל בודק שהקובץ תקין (ימים חסרים, כפילויות, שעון קיץ, ייצור סולארי), מראה כמה מהצריכה שלכם נופלת בשעות ההנחה של כל מסלול ובאילו שעות זה קורה, נותן פירוק חודשי ומסביר איך עוברים ספק. מתי להשתמש: כשרוצים לדעת איזה ספק או מסלול (לילה, יום, הנחה קבועה) באמת חוסך הכי הרבה לבית שלכם. למה זה חשוב: אחוז ההנחה בכותרת הוא לא החיסכון, ורק הצריכה שלכם מראה מה משתלם. זו הערכה לפי הצריכה בעבר, לא הבטחה. לא מיועד להשוואת מים, סלולר או ארנונה (לזה יש את israeli-utility-rates-comparator), לחישוב כדאיות סולארית או לתעריף עסקי.",
+    "en": "Runs every Israeli household electricity-supplier plan (Super Power, Cellcom, Partner, Bezeq, HOT, Amisragas, Pazgas) on your own 15-minute consumption file from the IEC personal area and ranks them by estimated annual saving in shekels, including whether IEC's voluntary time-of-use tariff would beat them. It checks the file (missing days, duplicates, daylight saving, solar feed-in), shows how much of your use falls inside each plan's discount hours and which hours drive it, gives a monthly breakdown and explains how to switch. Use when you want to know which supplier or plan (night, day, flat discount) actually saves your home the most. Why it matters: the headline percentage is not the saving, and only your own usage shows what pays. An estimate on past usage, not a promise. Not for water, cellular or arnona comparisons (use israeli-utility-rates-comparator), solar ROI, or business tariffs."
+  },
+  "tags": {
+    "he": [
+      "חשמל",
+      "ספק חשמל",
+      "מונה חכם",
+      "חיסכון",
+      "מסלול לילה",
+      "חברת החשמל"
+    ],
+    "en": [
+      "electricity",
+      "power-supplier",
+      "smart-meter",
+      "savings",
+      "night-plan",
+      "iec"
+    ]
+  },
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "tax-and-finance",
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "github-copilot",
+    "windsurf",
+    "opencode",
+    "codex",
+    "openclaw",
+    "antigravity",
+    "gemini-cli",
+    "grok-build",
+    "gemini-spark"
+  ],
+  "openclaw": true,
+  "requires_filesystem": false,
+  "volatility": "legislative",
+  "authoritative_sources": [
+    "https://www.gov.il/BlobFolder/generalpage/tarriffbook/he/sefer_tariff_07_2026.pdf",
+    "https://www.gov.il/BlobFolder/generalpage/madrich_mahavr_mesapkim/he/Files_Tzarchanut_madrich_mahavar_mesapkim_09_2025.pdf",
+    "https://super-power.co.il/",
+    "https://cellcom.co.il/production/Private/1/energy3/",
+    "https://www.partner.co.il/n/partnerpower/lobby",
+    "https://www.bezeq.co.il/benergy/",
+    "https://www.hot.net.il/media/ehdhftdj/taknon-hot-energy-nov-2026.pdf",
+    "https://www.amisragas.co.il/amisragas-energy-electricity/",
+    "https://www.pazgas.co.il/he/electricity/",
+    "https://www.iec.co.il/content/tariffs/contentpages/taozb-private"
+  ],
+  "domain_checklist_version": 1
+}

@@ -1,0 +1,418 @@
+{
+ "as_of": "2026-11-29",
+ "base": "Discount applies to the regulated household variable (kWh) charge only. Fixed charges are unchanged.",
+ "window_rule": "A window [start,end) with start > end runs overnight and belongs to the day it starts on (23:00 Sunday to 07:00 Monday is Sunday's night).",
+ "left_out": [
+  {
+   "supplier": "אמישראגז / Amisragas",
+   "plan": "6% fixed for customers who are not Amisragas gas customers",
+   "reason": "Reported by TheMarker (September 2026) but not found on the supplier's own page on 2026-11-29. Ask Amisragas."
+  },
+  {
+   "supplier": "פזגז / Pazgas",
+   "plan": "צוברים קבוע (up to 10% club credit, up to 600 ILS a year)",
+   "reason": "A credit in the yellow app, not a discount on the bill. Not comparable as a bill saving."
+  }
+ ],
+ "plans": [
+  {
+   "id": "superpower-night-plus",
+   "supplier_he": "סופר פאוור",
+   "supplier_en": "Super Power",
+   "plan_he": "לילה פלוס",
+   "plan_en": "Night Plus",
+   "discount_pct": 21,
+   "window": [
+    "23:00",
+    "07:00"
+   ],
+   "days": "sun-thu",
+   "smart_meter_required": true,
+   "source_url": "https://super-power.co.il/",
+   "fetched_at": "2026-11-29T22:18:16Z"
+  },
+  {
+   "id": "superpower-day",
+   "supplier_he": "סופר פאוור",
+   "supplier_en": "Super Power",
+   "plan_he": "מסלול יום",
+   "plan_en": "Day",
+   "discount_pct": 21,
+   "window": [
+    "07:00",
+    "17:00"
+   ],
+   "days": "sun-thu",
+   "smart_meter_required": true,
+   "source_url": "https://super-power.co.il/",
+   "fetched_at": "2026-11-29T22:18:16Z"
+  },
+  {
+   "id": "superpower-10x10",
+   "supplier_he": "סופר פאוור",
+   "supplier_en": "Super Power",
+   "plan_he": "10X10",
+   "plan_en": "10X10",
+   "discount_pct": 10,
+   "window": [
+    "10:00",
+    "22:00"
+   ],
+   "days": "sun-thu",
+   "smart_meter_required": true,
+   "source_url": "https://super-power.co.il/",
+   "fetched_at": "2026-11-29T22:18:16Z"
+  },
+  {
+   "id": "superpower-power",
+   "supplier_he": "סופר פאוור",
+   "supplier_en": "Super Power",
+   "plan_he": "POWER",
+   "plan_en": "POWER",
+   "discount_pct": 6.5,
+   "window": [
+    "00:00",
+    "24:00"
+   ],
+   "days": "all",
+   "smart_meter_required": false,
+   "source_url": "https://super-power.co.il/",
+   "fetched_at": "2026-11-29T22:18:16Z"
+  },
+  {
+   "id": "cellcom-flat",
+   "supplier_he": "סלקום Energy",
+   "supplier_en": "Cellcom Energy",
+   "plan_he": "חסכון משתלם",
+   "plan_en": "Smart Saving (weekdays)",
+   "discount_pct": 7.5,
+   "window": [
+    "00:00",
+    "24:00"
+   ],
+   "days": "sun-thu",
+   "smart_meter_required": null,
+   "source_url": "https://cellcom.co.il/production/Private/1/energy3/",
+   "fetched_at": "2026-11-29T22:19:45Z",
+   "note": "All hours but Sunday-Thursday only: Friday and Saturday get no discount.",
+   "smart_meter_note": "Not stated per plan on the supplier's page. A time-window plan needs 15-minute data, so it needs a smart meter in practice."
+  },
+  {
+   "id": "cellcom-day",
+   "supplier_he": "סלקום Energy",
+   "supplier_en": "Cellcom Energy",
+   "plan_he": "חסכון ביום",
+   "plan_en": "Day Saving",
+   "discount_pct": 20,
+   "window": [
+    "07:00",
+    "17:00"
+   ],
+   "days": "sun-thu",
+   "smart_meter_required": null,
+   "source_url": "https://cellcom.co.il/production/Private/1/energy3/",
+   "fetched_at": "2026-11-29T22:19:45Z",
+   "smart_meter_note": "Not stated per plan on the supplier's page. A time-window plan needs 15-minute data, so it needs a smart meter in practice."
+  },
+  {
+   "id": "cellcom-family",
+   "supplier_he": "סלקום Energy",
+   "supplier_en": "Cellcom Energy",
+   "plan_he": "חסכון למשפחות",
+   "plan_en": "Family Saving",
+   "discount_pct": 18,
+   "window": [
+    "14:00",
+    "20:00"
+   ],
+   "days": "sun-thu",
+   "smart_meter_required": null,
+   "source_url": "https://cellcom.co.il/production/Private/1/energy3/",
+   "fetched_at": "2026-11-29T22:19:45Z",
+   "smart_meter_note": "Not stated per plan on the supplier's page. A time-window plan needs 15-minute data, so it needs a smart meter in practice."
+  },
+  {
+   "id": "cellcom-night",
+   "supplier_he": "סלקום Energy",
+   "supplier_en": "Cellcom Energy",
+   "plan_he": "חסכון בלילה",
+   "plan_en": "Night Saving",
+   "discount_pct": 15,
+   "window": [
+    "23:00",
+    "07:00"
+   ],
+   "days": "all",
+   "smart_meter_required": null,
+   "source_url": "https://cellcom.co.il/production/Private/1/energy3/",
+   "fetched_at": "2026-11-29T22:19:45Z",
+   "smart_meter_note": "Not stated per plan on the supplier's page. A time-window plan needs 15-minute data, so it needs a smart meter in practice."
+  },
+  {
+   "id": "partner-fixed",
+   "supplier_he": "Partner Power",
+   "supplier_en": "Partner Power",
+   "plan_he": "הנחה קבועה כל היום",
+   "plan_en": "Fixed discount all day",
+   "discount_pct": 5,
+   "window": [
+    "00:00",
+    "24:00"
+   ],
+   "days": "all",
+   "smart_meter_required": false,
+   "source_url": "https://www.partner.co.il/n/partnerpower/lobby",
+   "fetched_at": "2026-11-29T22:19:56Z",
+   "step_up": {
+    "year_1": 5,
+    "year_2": 6,
+    "year_3": 7
+   },
+   "note": "5% in year 1, 6% in year 2, 7% in year 3 (the page does not say what applies after year 3). Ranked on year 1.",
+   "reported_fees": [
+    {
+     "ils_per_month_incl_vat": 8.1,
+     "what": "monthly standing-order handling fee in Partner's general price list dated 1.5.2024; unclear whether it applies to credit-card payers",
+     "reported_by": "https://www.supermarker.themarker.com/bills/guides/private-electricity-suppliers-guide",
+     "reported_on": "2026-09-30",
+     "verified_on_supplier_site": false
+    }
+   ]
+  },
+  {
+   "id": "partner-wfh",
+   "supplier_he": "Partner Power",
+   "supplier_en": "Partner Power",
+   "plan_he": "עובדים מהבית",
+   "plan_en": "Work From Home",
+   "discount_pct": 15,
+   "window": [
+    "07:00",
+    "17:00"
+   ],
+   "days": "sun-thu",
+   "smart_meter_required": true,
+   "source_url": "https://www.partner.co.il/n/partnerpower/lobby",
+   "fetched_at": "2026-11-29T22:19:56Z",
+   "reported_fees": [
+    {
+     "ils_per_month_incl_vat": 8.1,
+     "what": "monthly standing-order handling fee in Partner's general price list dated 1.5.2024; unclear whether it applies to credit-card payers",
+     "reported_by": "https://www.supermarker.themarker.com/bills/guides/private-electricity-suppliers-guide",
+     "reported_on": "2026-09-30",
+     "verified_on_supplier_site": false
+    }
+   ]
+  },
+  {
+   "id": "partner-night",
+   "supplier_he": "Partner Power",
+   "supplier_en": "Partner Power",
+   "plan_he": "חיות לילה",
+   "plan_en": "Night Owls",
+   "discount_pct": 20,
+   "window": [
+    "23:00",
+    "07:00"
+   ],
+   "days": "sun-thu",
+   "smart_meter_required": true,
+   "source_url": "https://www.partner.co.il/n/partnerpower/lobby",
+   "fetched_at": "2026-11-29T22:19:56Z",
+   "reported_fees": [
+    {
+     "ils_per_month_incl_vat": 8.1,
+     "what": "monthly standing-order handling fee in Partner's general price list dated 1.5.2024; unclear whether it applies to credit-card payers",
+     "reported_by": "https://www.supermarker.themarker.com/bills/guides/private-electricity-suppliers-guide",
+     "reported_on": "2026-09-30",
+     "verified_on_supplier_site": false
+    }
+   ]
+  },
+  {
+   "id": "bezeq-24-7",
+   "supplier_he": "בזק energy",
+   "supplier_en": "Bezeq energy",
+   "plan_he": "חוסכים חכם 24/7",
+   "plan_en": "Smart Savers 24/7",
+   "discount_pct": 6,
+   "window": [
+    "00:00",
+    "24:00"
+   ],
+   "days": "all",
+   "smart_meter_required": false,
+   "source_url": "https://www.bezeq.co.il/benergy/",
+   "fetched_at": "2026-11-29T22:24:09Z"
+  },
+  {
+   "id": "bezeq-day",
+   "supplier_he": "בזק energy",
+   "supplier_en": "Bezeq energy",
+   "plan_he": "חוסכים חכם ביום",
+   "plan_en": "Smart Savers Day",
+   "discount_pct": 15,
+   "window": [
+    "07:00",
+    "17:00"
+   ],
+   "days": "sun-thu",
+   "smart_meter_required": true,
+   "source_url": "https://www.bezeq.co.il/benergy/",
+   "fetched_at": "2026-11-29T22:24:09Z",
+   "excludes_holidays": true
+  },
+  {
+   "id": "bezeq-night",
+   "supplier_he": "בזק energy",
+   "supplier_en": "Bezeq energy",
+   "plan_he": "חוסכים חכם בלילה",
+   "plan_en": "Smart Savers Night",
+   "discount_pct": 20,
+   "window": [
+    "23:00",
+    "07:00"
+   ],
+   "days": "sun-thu",
+   "smart_meter_required": true,
+   "source_url": "https://www.bezeq.co.il/benergy/",
+   "fetched_at": "2026-11-29T22:24:09Z",
+   "excludes_holidays": true
+  },
+  {
+   "id": "hot-24-7",
+   "supplier_he": "HOT energy",
+   "supplier_en": "HOT energy",
+   "plan_he": "חוסכים 24/7",
+   "plan_en": "Savers 24/7",
+   "discount_pct": 5,
+   "window": [
+    "00:00",
+    "24:00"
+   ],
+   "days": "all",
+   "smart_meter_required": false,
+   "source_url": "https://www.hot.net.il/media/ehdhftdj/taknon-hot-energy-nov-2026.pdf",
+   "fetched_at": "2026-11-29T22:19:22Z",
+   "excludes": [
+    "tou_meter",
+    "solar_meter",
+    "multiple_meters"
+   ]
+  },
+  {
+   "id": "hot-fixed-customers",
+   "supplier_he": "HOT energy",
+   "supplier_en": "HOT energy",
+   "plan_he": "חוסכים קבוע",
+   "plan_en": "Fixed Savers",
+   "discount_pct": 6,
+   "window": [
+    "00:00",
+    "24:00"
+   ],
+   "days": "all",
+   "smart_meter_required": false,
+   "source_url": "https://www.hot.net.il/media/ehdhftdj/taknon-hot-energy-nov-2026.pdf",
+   "fetched_at": "2026-11-29T22:19:22Z",
+   "conditional": "hot",
+   "note": "Only for HOT or NEXT TV subscribers.",
+   "excludes": [
+    "tou_meter",
+    "solar_meter",
+    "multiple_meters"
+   ]
+  },
+  {
+   "id": "hot-night",
+   "supplier_he": "HOT energy",
+   "supplier_en": "HOT energy",
+   "plan_he": "חוסכים בלילה",
+   "plan_en": "Night Savers",
+   "discount_pct": 20,
+   "window": [
+    "23:00",
+    "07:00"
+   ],
+   "days": "sun-thu",
+   "smart_meter_required": true,
+   "source_url": "https://www.hot.net.il/media/ehdhftdj/taknon-hot-energy-nov-2026.pdf",
+   "fetched_at": "2026-11-29T22:19:22Z",
+   "excludes": [
+    "tou_meter",
+    "solar_meter",
+    "multiple_meters"
+   ],
+   "note": "HOT's terms say 23:00 to 7:00 on Sunday-Thursday without 'the next morning'; the night is attributed to the evening it starts, like Bezeq, Partner and Super Power state. Ask HOT if it matters."
+  },
+  {
+   "id": "hot-day",
+   "supplier_he": "HOT energy",
+   "supplier_en": "HOT energy",
+   "plan_he": "חוסכים ביום",
+   "plan_en": "Day Savers",
+   "discount_pct": 15,
+   "window": [
+    "07:00",
+    "17:00"
+   ],
+   "days": "sun-thu",
+   "smart_meter_required": true,
+   "source_url": "https://www.hot.net.il/media/ehdhftdj/taknon-hot-energy-nov-2026.pdf",
+   "fetched_at": "2026-11-29T22:19:22Z",
+   "excludes": [
+    "tou_meter",
+    "solar_meter",
+    "multiple_meters"
+   ]
+  },
+  {
+   "id": "amisragas-gas-customers",
+   "supplier_he": "אמישראגז",
+   "supplier_en": "Amisragas",
+   "plan_he": "הנחה קבועה ללקוחות גז",
+   "plan_en": "Fixed, gas customers",
+   "discount_pct": 7,
+   "window": [
+    "00:00",
+    "24:00"
+   ],
+   "days": "all",
+   "smart_meter_required": null,
+   "source_url": "https://www.amisragas.co.il/amisragas-energy-electricity/",
+   "fetched_at": "2026-11-29T22:19:17Z",
+   "conditional": "amisragas-gas",
+   "note": "Only for Amisragas private gas customers (building gas or cylinders ordered in the last 18 months).",
+   "smart_meter_note": "Not stated per plan on the supplier's page. A time-window plan needs 15-minute data, so it needs a smart meter in practice."
+  },
+  {
+   "id": "pazgas-fixed",
+   "supplier_he": "פזגז חשמל",
+   "supplier_en": "Pazgas Electricity",
+   "plan_he": "חוסכים קבוע",
+   "plan_en": "Fixed Savers",
+   "discount_pct": 6,
+   "window": [
+    "00:00",
+    "24:00"
+   ],
+   "days": "all",
+   "smart_meter_required": null,
+   "source_url": "https://www.pazgas.co.il/he/electricity/",
+   "fetched_at": "2026-11-29T22:20:24Z",
+   "verify": true,
+   "note": "The plan card says 6%; the same page's sign-up form lists '5% קבוע'. Confirm with Pazgas before relying on it.",
+   "smart_meter_note": "Not stated per plan on the supplier's page. A time-window plan needs 15-minute data, so it needs a smart meter in practice.",
+   "reported_fees": [
+    {
+     "ils_per_month_incl_vat": 2.9,
+     "what": "monthly operation fee, charged even in a month with no use",
+     "reported_by": "https://www.supermarker.themarker.com/bills/guides/private-electricity-suppliers-guide",
+     "reported_on": "2026-09-30",
+     "verified_on_supplier_site": false
+    }
+   ]
+  }
+ ],
+ "fees_note": "Fees marked reported_fees come from TheMarker's supplier guide, not from the supplier's own page. They are shown, not deducted, unless the user confirms them (--fee)."
+}
