@@ -2,7 +2,7 @@
 name: electricity-supplier-plan-picker
 description: "An estimate only. Ranks every current Israeli household electricity-supplier plan (Super Power, Cellcom Energy, Partner Power, Bezeq energy, HOT energy, Amisragas, Pazgas) on the user's own 15-minute smart-meter export (CSV) from the IEC personal area, and checks IEC's voluntary time-of-use tariff against them. A bundled script validates the file (gaps, duplicates, daylight saving, solar feed-in, extra meters), profiles the usage by hour, applies each discount to the regulated kWh rate only, and reports the estimated saving in ILS per plan, the hours that drive it, a monthly breakdown and how to switch. Use when the user asks which supplier or plan (night, day, fixed) saves them most, says ספק חשמל, מסלול לילה, תעו\"ז or איזה מסלול חשמל משתלם לי, or attaches the meter file. An estimate on past usage, not a promise. Do NOT use for water, cellular or arnona comparisons (use israeli-utility-rates-comparator), solar ROI, or business tariffs."
 license: MIT
-compatibility: "Needs an agent that can run a local Python 3 script on a file the user provides. No network access is needed."
+compatibility: "Needs an agent that can run Python 3 code: a terminal agent, or a chat app with code execution (Claude.ai, Claude Desktop, ChatGPT and similar) where the user uploads the file or pastes the rows. No network access is needed."
 ---
 
 # Electricity Supplier Plan Picker
@@ -18,6 +18,8 @@ Seven brands sell electricity to Israeli homes with about twenty plans: a flat d
 ## Instructions
 
 ### Step 1: Get the meter file (and keep it private)
+
+This works in a chat app as well as a terminal. In Claude.ai, Claude Desktop, ChatGPT or another app with code execution, the user uploads the file or pastes the rows into the chat, and you run the bundled script with the app's code-execution tool. No terminal is needed on the user's side. If code execution is switched off in the app, ask the user to turn it on; do not estimate the ranking by hand.
 
 Ask the user for the consumption export from the IEC personal area: **מצב צריכה עדכני**, then the **לפי תקופה** tab; the file arrives by email. A full year gives the best estimate. Only smart-meter homes have this file; a basic-meter home can still join the flat-discount plans, but there is nothing to simulate.
 

@@ -26,7 +26,7 @@
     ]
   },
   "author": "skills-il",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "category": "tax-and-finance",
   "supported_agents": [
     "claude-code",
@@ -39,7 +39,12 @@
     "antigravity",
     "gemini-cli",
     "grok-build",
-    "gemini-spark"
+    "chatgpt",
+    "claude-ai",
+    "claude-desktop",
+    "manus",
+    "gemini-spark",
+    "grok"
   ],
   "openclaw": true,
   "requires_filesystem": false,
