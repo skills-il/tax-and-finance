@@ -14,6 +14,7 @@ prints or echoes them. It also never prints the meter number.
 
 Usage:
   python3 plan_picker.py METER.csv [--eligible hot,amisragas-gas] [--partner-year N]
+  python3 plan_picker.py - [options]      (read the CSV from standard input, e.g. pasted rows)
                          [--fee PLAN_ID=ILS_PER_MONTH] [--vat 0.18] [--three-phase]
                          [--json OUT.json] [--top N]
   python3 plan_picker.py --self-test
@@ -462,6 +463,13 @@ def render(res, top=None):
     D = res["data"]
     short = D["coverage_days"] < 60
     out = ["# " + T["title"], ""]
+    if D["coverage_days"] < 28:
+        edge = [p["date"] for p in D["partial_days"] if p["date"] in (D["first_date"], D["last_date"])]
+        out.append("> **Short sample: " + f"{D['coverage_days']:g} days of data"
+                   + (f" ({', '.join(edge)} only partly covered)" if edge else "")
+                   + ". An annual figure projected from a sample this short is a weak basis for choosing a plan. "
+                   "A 12-month file from the IEC personal area is recommended.**")
+        out.append("")
     tr = res["tariff"]
     out.append("## Summary for the user")
     if res["ranked"]:
@@ -739,7 +747,8 @@ def self_test():
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[1])
-    ap.add_argument("csv", nargs="?")
+    ap.add_argument("csv", nargs="?", help="the meter CSV path, or - to read it from standard input")
+    ap.add_argument("--stdin", action="store_true", help="read the CSV from standard input (same as -)")
     ap.add_argument("--eligible", default="", help="comma list: hot, amisragas-gas")
     ap.add_argument("--partner-year", type=int, default=1)
     ap.add_argument("--vat", type=float, help="VAT rate as a fraction, e.g. 0.18 (default from tariff.json); use the rate on your bill")
@@ -755,10 +764,15 @@ def main(argv=None):
     if a.self_test:
         self_test()
         return 0
+    if a.stdin:
+        a.csv = "-"
     if not a.csv:
         ap.error("give the meter CSV path, or --self-test")
-    with open(a.csv, encoding="utf-8-sig", newline="") as f:
-        text = f.read()
+    if a.csv == "-":
+        text = sys.stdin.buffer.read().decode("utf-8-sig")
+    else:
+        with open(a.csv, encoding="utf-8-sig", newline="") as f:
+            text = f.read()
     slots, info = parse_meter_csv(text)
     if not slots:
         print("No interval rows found.", file=sys.stderr)

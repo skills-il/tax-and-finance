@@ -17,7 +17,7 @@ Seven brands sell electricity to Israeli homes with about twenty plans: a flat d
 
 Ask the user for the consumption export from the IEC personal area: **מצב צריכה עדכני**, then the **לפי תקופה** tab; the file arrives by email. A full year gives the best estimate. Only smart-meter homes have this file; a basic-meter home can still join the flat-discount plans, but there is nothing to simulate.
 
-The file opens with about 12 header lines that hold the customer name, address and contract number. Tell the user they may delete those lines before sharing: the script does not need them. If the user pasted rows into the chat instead of attaching the file, save them to a file exactly as pasted (keep the data header row) and run the script on that file. Never retype or summarise the rows by hand. **Never print, quote, store or repeat those fields, or the meter number**, even if the user pastes them.
+The file opens with about 12 header lines that hold the customer name, address and contract number. Tell the user they may delete those lines before sharing: the script does not need them. If the user pasted rows into the chat instead of attaching a file, do not write a file: pipe the rows exactly as pasted into the script on standard input (`python3 scripts/plan_picker.py -`, or `--stdin`), keeping the data header row if there is one. This is the default route for pasted data. Never retype or summarise the rows by hand. **Never print, quote, store or repeat those fields, or the meter number**, even if the user pastes them.
 
 ### Step 2: Re-verify the plan table before you recommend
 
@@ -27,7 +27,10 @@ The file opens with about 12 header lines that hold the customer name, address a
 
 ```bash
 python3 scripts/plan_picker.py METER.csv --json result.json
+python3 scripts/plan_picker.py - --json result.json   # pasted rows on standard input
 ```
+
+When the file covers fewer than 28 days, the report opens with a short-sample warning. Pass it on: a projected annual figure from a short sample is a weak basis, and a 12-month file is recommended.
 
 Options:
 - `--eligible hot,amisragas-gas`: include plans that need another subscription (HOT or NEXT TV customers; Amisragas gas customers). Ask the user before using it. Without it those plans are listed separately, not ranked.
