@@ -35,6 +35,8 @@
     "cursor",
     "claude-desktop",
     "codex",
-    "github-copilot"
+    "github-copilot",
+    "claude-ai",
+    "chatgpt"
   ]
 }

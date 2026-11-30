@@ -46,7 +46,9 @@
     "codex",
     "openclaw",
     "antigravity",
-    "gemini-cli"
+    "gemini-cli",
+    "claude-ai",
+    "chatgpt"
   ],
   "openclaw": {
     "requires": {
