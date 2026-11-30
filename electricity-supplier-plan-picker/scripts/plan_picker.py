@@ -45,9 +45,17 @@ TIME_RE = re.compile(r"^\d{2}:\d{2}$")
 
 # ---------------------------------------------------------------- loading
 
+BUNDLED = {"plans.json", "tariff.json", "holidays.json"}
+
+
 def load_json(name, override=None):
-    path = override or os.path.join(REF, name)
-    with open(path, encoding="utf-8") as f:
+    """Load a bundled reference table, or a user-supplied replacement file."""
+    if override:
+        with open(override, encoding="utf-8") as f:
+            return json.load(f)
+    if name not in BUNDLED:
+        raise ValueError("unknown reference table: " + name)
+    with open(REF + os.sep + name, encoding="utf-8") as f:
         return json.load(f)
 
 
