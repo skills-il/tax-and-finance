@@ -4,8 +4,8 @@
     "en": "Electricity Supplier Plan Picker"
   },
   "display_description": {
-    "he": "מריץ את כל מסלולי ספקי החשמל לבית (סופר פאוור, סלקום, פרטנר, בזק, HOT, אמישראגז, פזגז) על קובץ הצריכה הרבע-שעתי שלכם מהאזור האישי בחברת החשמל, ומדרג אותם לפי חיסכון שנתי משוער בשקלים, כולל בדיקה אם תעו\"ז הברירתי של חברת החשמל עדיף. הסקיל בודק שהקובץ תקין (ימים חסרים, כפילויות, שעון קיץ, ייצור סולארי), מראה כמה מהצריכה שלכם נופלת בשעות ההנחה של כל מסלול ובאילו שעות זה קורה, נותן פירוק חודשי ומסביר איך עוברים ספק. מתי להשתמש: כשרוצים לדעת איזה ספק או מסלול (לילה, יום, הנחה קבועה) באמת חוסך הכי הרבה לבית שלכם. למה זה חשוב: אחוז ההנחה בכותרת הוא לא החיסכון, ורק הצריכה שלכם מראה מה משתלם. זו הערכה לפי הצריכה בעבר, לא הבטחה. לא מיועד להשוואת מים, סלולר או ארנונה (לזה יש את israeli-utility-rates-comparator), לחישוב כדאיות סולארית או לתעריף עסקי.",
-    "en": "Runs every Israeli household electricity-supplier plan (Super Power, Cellcom, Partner, Bezeq, HOT, Amisragas, Pazgas) on your own 15-minute consumption file from the IEC personal area and ranks them by estimated annual saving in shekels, including whether IEC's voluntary time-of-use tariff would beat them. It checks the file (missing days, duplicates, daylight saving, solar feed-in), shows how much of your use falls inside each plan's discount hours and which hours drive it, gives a monthly breakdown and explains how to switch. Use when you want to know which supplier or plan (night, day, flat discount) actually saves your home the most. Why it matters: the headline percentage is not the saving, and only your own usage shows what pays. An estimate on past usage, not a promise. Not for water, cellular or arnona comparisons (use israeli-utility-rates-comparator), solar ROI, or business tariffs."
+    "he": "הערכה בלבד. מריץ את כל מסלולי ספקי החשמל לבית (סופר פאוור, סלקום, פרטנר, בזק, HOT, אמישראגז, פזגז) על קובץ הצריכה הרבע-שעתי שלכם מהאזור האישי בחברת החשמל, ומדרג אותם לפי חיסכון שנתי משוער בשקלים, כולל בדיקה אם תעו\"ז הברירתי של חברת החשמל עדיף. הסקיל בודק שהקובץ תקין (ימים חסרים, כפילויות, שעון קיץ, ייצור סולארי), מראה כמה מהצריכה שלכם נופלת בשעות ההנחה של כל מסלול ובאילו שעות זה קורה, נותן פירוק חודשי ומסביר איך עוברים ספק. מתי להשתמש: כשרוצים לדעת איזה ספק או מסלול (לילה, יום, הנחה קבועה) באמת חוסך הכי הרבה לבית שלכם. למה זה חשוב: אחוז ההנחה בכותרת הוא לא החיסכון, ורק הצריכה שלכם מראה מה משתלם. זו הערכה לפי הצריכה בעבר, לא הבטחה. לא מיועד להשוואת מים, סלולר או ארנונה (לזה יש את israeli-utility-rates-comparator), לחישוב כדאיות סולארית או לתעריף עסקי.",
+    "en": "An estimate only. Runs every Israeli household electricity-supplier plan (Super Power, Cellcom, Partner, Bezeq, HOT, Amisragas, Pazgas) on your own 15-minute consumption file from the IEC personal area and ranks them by estimated annual saving in shekels, including whether IEC's voluntary time-of-use tariff would beat them. It checks the file (missing days, duplicates, daylight saving, solar feed-in), shows how much of your use falls inside each plan's discount hours and which hours drive it, gives a monthly breakdown and explains how to switch. Use when you want to know which supplier or plan (night, day, flat discount) actually saves your home the most. Why it matters: the headline percentage is not the saving, and only your own usage shows what pays. An estimate on past usage, not a promise. Not for water, cellular or arnona comparisons (use israeli-utility-rates-comparator), solar ROI, or business tariffs."
   },
   "tags": {
     "he": [
@@ -26,7 +26,7 @@
     ]
   },
   "author": "skills-il",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "category": "tax-and-finance",
   "supported_agents": [
     "claude-code",

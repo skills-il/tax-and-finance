@@ -1,11 +1,15 @@
 ---
 name: electricity-supplier-plan-picker
-description: "Ranks every current Israeli household electricity-supplier plan (Super Power, Cellcom Energy, Partner Power, Bezeq energy, HOT energy, Amisragas, Pazgas) on the user's own 15-minute smart-meter export (CSV) from the IEC personal area, and checks IEC's voluntary time-of-use tariff against them. A bundled script validates the file (gaps, duplicates, daylight saving, solar feed-in, extra meters), profiles hours, weekdays and seasons, applies each discount to the regulated kWh rate only, and reports the estimated saving in ILS per plan, the hours that drive it, a monthly breakdown and how to switch. Use when the user asks which supplier or plan (night, day, fixed) saves them most, says ספק חשמל, מסלול לילה, תעו\"ז or איזה מסלול חשמל משתלם לי, or attaches the meter file. An estimate on past usage, not a promise. Do NOT use for water, cellular or arnona comparisons (use israeli-utility-rates-comparator), solar ROI, or business tariffs."
+description: "An estimate only. Ranks every current Israeli household electricity-supplier plan (Super Power, Cellcom Energy, Partner Power, Bezeq energy, HOT energy, Amisragas, Pazgas) on the user's own 15-minute smart-meter export (CSV) from the IEC personal area, and checks IEC's voluntary time-of-use tariff against them. A bundled script validates the file (gaps, duplicates, daylight saving, solar feed-in, extra meters), profiles the usage by hour, applies each discount to the regulated kWh rate only, and reports the estimated saving in ILS per plan, the hours that drive it, a monthly breakdown and how to switch. Use when the user asks which supplier or plan (night, day, fixed) saves them most, says ספק חשמל, מסלול לילה, תעו\"ז or איזה מסלול חשמל משתלם לי, or attaches the meter file. An estimate on past usage, not a promise. Do NOT use for water, cellular or arnona comparisons (use israeli-utility-rates-comparator), solar ROI, or business tariffs."
 license: MIT
 compatibility: "Needs an agent that can run a local Python 3 script on a file the user provides. No network access is needed."
 ---
 
 # Electricity Supplier Plan Picker
+
+## Legal notice
+
+The ranking is an estimate based on your past consumption and the plan terms published on the update date, not a guarantee of savings. Supplier terms change; check the current terms on the supplier's site before switching. Use is subject to the site's Terms of Use.
 
 ## Problem
 
