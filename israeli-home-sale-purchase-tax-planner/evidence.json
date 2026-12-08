@@ -1,0 +1,1495 @@
+{
+  "skill_slug": "israeli-home-sale-purchase-tax-planner",
+  "schemaVersion": "1.0",
+  "generated_at": "2026-12-08",
+  "claims": [
+    {
+      "id": "pt-single-b1",
+      "claim": "Single-apartment purchase tax: 0% on the part up to 1,978,745 ILS, 16.01.2024 to 15.01.2028",
+      "claim_type": "currency",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "על חלק השווי שעד 1,978,745 ₪ לא ישולם מס רכישה, החל מ-16.01.2024 ועד 15.01.2028.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-single-b2",
+      "claim": "Single-apartment purchase tax: 3.5% from 1,978,745 to 2,347,040 ILS",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "על חלק השווי שמעל 1,978,745 ₪ ועד 2,347,040 ₪ ישולם מס בשיעור 3.5%, החל מ-16.01.2024 ועד 15.01.2028.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-single-b3",
+      "claim": "Single-apartment purchase tax: 5% from 2,347,040 to 6,055,070 ILS",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "על חלק השווי שמעל 2,347,040 ₪ ועד 6,055,070 ₪ ישולם מס בשיעור 5%, החל מ-16.01.2024 ועד 15.01.2028.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-single-b4",
+      "claim": "Single-apartment purchase tax: 8% from 6,055,070 to 20,183,565 ILS",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "על חלק השווי שמעל 6,055,070 ₪ ועד 20,183,565 ₪ ישולם מס בשיעור 8%, החל מ-16.01.2024 ועד 15.01.2028.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-single-b5",
+      "claim": "Single-apartment purchase tax: 10% above 20,183,565 ILS",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "על חלק השווי שמעל 20,183,565 ₪ ישולם מס בשיעור 10%, החל מ-16.01.2024 ועד 15.01.2028.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-single-example",
+      "claim": "Kol Zchut worked example: single apartment at 2,400,000 ILS pays 15,538 ILS purchase tax (12,890 + 2,648)",
+      "claim_type": "currency",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "סך מס הרכישה שישולם עבור הדירה: 15,538 ₪.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-single-example-2",
+      "claim": "Worked example parts: 368,295 ILS at 3.5% = 12,890 ILS; 52,960 ILS at 5% = 2,648 ILS",
+      "claim_type": "currency",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "על חלק השווי שמעל 1,978,745 ₪ ועד 2,347,040 ₪ (368,295 ₪) ישולם מס בשיעור 3.5%: 12,890 ₪.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-single-example-3",
+      "claim": "Worked example: 52,960 ILS at 5% = 2,648 ILS",
+      "claim_type": "currency",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "על חלק השווי שמעל 2,347,040 ₪ ועד 2,400,000 ₪ (52,960 ₪) ישולם מס בשיעור 5%: 2,648 ₪.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-freeze-directive",
+      "claim": "Tax Authority execution directive 1/2025 (16.1.2025): single-apartment brackets frozen, relevant until 15.1.2028 (Section 9(c1c)(3))",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-01-2025-3/he/realestate_inst-01-2025-3.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "ואשר תהיינה רלוונטיות עד ליום ט\"ז בטבת התשפ\"ח ()15.1.2028",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "pt-single-directive-b2",
+      "claim": "Directive 1/2025 bracket: above 1,978,745 up to 2,347,040 shekels",
+      "claim_type": "currency",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-01-2025-3/he/realestate_inst-01-2025-3.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "על חלק השווי העולה על 1,978,745 שקלים חדשים ועד 2,347,040 שקלים חדשים",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "pt-additional",
+      "claim": "Additional apartment (or non-resident) purchase tax from 16.01.2024: 8% up to 6,055,070 ILS, 10% above",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "8% על חלק השווי שעד 6,055,070 ₪. 10% על חלק השווי שמעל 6,055,070 ₪.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-additional-directive",
+      "claim": "Directive 1/2025: the 8%/10% additional-apartment temporary order (section 9(c1f)) extended to 31.12.2026",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-01-2025-3/he/realestate_inst-01-2025-3.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "הוארכה עד ליום כ\"א בטבת התשפ\"ז (( )31.12.2026להלן",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "pt-additional-extended",
+      "claim": "Tax Authority notice 28.10.2026 (Basic Law: The Knesset section 38): the 8% rate for an additional apartment continues for purchases made until 10.2.27",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/he/pages/pa281026-1",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "תוקפם של חיקוקים אשר תוקפם המקורי אמור לפוג בפרק הזמן שמיום 10.9.2026 ועד יום 10.2.2027 , מוארך עד ליום 10.2.2027 (יום זה בכלל ההארכה). שיעור מס הרכישה ברכישת דירה נוספת שאינה דירה יחידה, או ברכישת דירת מגורים על ידי יחיד שאינו תושב ישראל, ימשיך להיות בגובה 8% ברכישות שיעשו עד יום 10.2.27.",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "pt-update-16jan",
+      "claim": "Amounts are published each year on 16 January (execution directive)",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-01-2025-3/he/realestate_inst-01-2025-3.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "מידי שנה ,ב 16-בינואר מתפרסמת הוראת ביצוע של מיסוי מקרקעין בנושא עדכון הסכומים בחוק",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "pt-value-incl-vat",
+      "claim": "Purchase tax is computed on the full price paid, including VAT when buying from a contractor; the deal day is the contract signing day",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "שווי העסקה כולל את כל הסכום שמשלמים למוכר תמורת הנכס בעסקה (כולל סכום המע\"מ כאשר רוכשים נכס מקבלן).",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-deal-day",
+      "claim": "The purchase day is the day the purchase contract is signed",
+      "claim_type": "date",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "יום הרכישה או יום העסקה הוא היום שבו נחתם חוזה הרכישה, גם אם העברת הבעלות בפועל נעשית מאוחר יותר.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-family-unit",
+      "claim": "The buyer, a spouse living with them and unmarried minor children count as one buyer",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "כל \"התא המשפחתי\" נחשב כרוכש אחד - רוכשי הדירה בפועל, בני/בנות זוגם שמתגוררים עימם וילדיהם הקטינים שאינם נשואים",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-single-def",
+      "claim": "Shares not counted for purchase tax: one third or less of another apartment, half or less of an inherited apartment, protected tenancy before 1997",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "מלבד דירה זו, יש בבעלותו שליש או פחות מדירה אחרת. מלבד דירה זו, יש בבעלותו חצי או פחות מדירה שקיבל בירושה. מלבד דירה זו, יש לו דירת מגורים שהושכרה למגורים בשכירות מוגנת לפני 1997.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-replace-18-24",
+      "claim": "Replacement relief: sell the old apartment within 18 months if the replacement was bought 01.06.2023-31.05.2025, otherwise within 24 months",
+      "claim_type": "date",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "אם הדירה החלופית נרכשה בין 01.06.2023 ל-31.05.2025, יש למכור את הדירה הקודמת בתוך 18 חודשים מהיום שנרכשה הדירה החלופית. בשאר המקרים יש למכור את הדירה הקודמת בתוך 24 חודשים מיום רכישת הדירה החלופית.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-replace-contractor",
+      "claim": "Contractor purchase: sell the old apartment within 12 months of the possession date in the contract (or actual delivery if delayed)",
+      "claim_type": "date",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "מי שרוכשים דירה חדשה מקבלן או יזם צריכים למכור את הדירה הקודמת בתוך 12 חודשים מהיום שבו החזקה בדירה אמורה להימסר להם לפי החוזה",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-replace-contractor-tip",
+      "claim": "For a contractor purchase either route may be chosen, e.g. 3 years (2 years + 12 months)",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "למי שרכש מקבלן דירה שעתידה להימסר רק בעוד שנתיים עדיף לבקש את הפטור לפי רכישת דירה מקבלן, וכך יוכל למכור את הדירה בתוך 3 שנים (שנתיים + 12 חודשים), ולשלם מס רכישה לפי דירה יחידה.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-replace-missed",
+      "claim": "Missing the window: pay the difference between additional and single rates plus linkage and interest",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "רוכשים שלא מכרו את הדירה הקיימת בתקופות שצוינו ישלמו מס לפי דירת מגורים נוספת . הם יחויבו בהפרש שבין המס ששילמו לפי שיעורי המס של דירה יחידה, לבין הסכום שעליהם לשלם לפי שיעורי המס לדירת מגורים נוספת, בתוספת הפרשי ריבית והצמדה.",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-replace-refund",
+      "claim": "A buyer who paid additional rates and sold in time is entitled to a refund",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "רוכשים שמכרו את הדירה הקיימת בתקופות שצוינו ושילמו מס לפי דירת מגורים נוספת יהיו זכאים ל החזר מס .",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-replace-declare",
+      "claim": "Replacement buyers declare at purchase their intention to sell the existing apartment within the period",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "על משפרי הדיור לדווח למיסוי מקרקעין בעת רכישת הדירה ולהצהיר כי בכוונתם למכור את דירתם הקיימת בתוך התקופות שנקבעו בחוק",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-replace-guide",
+      "claim": "Tax Authority guide 2026: single-apartment purchase tax if the other apartment is sold within 24 months of buying the new one, or within a year from delivery if bought from a contractor, whichever is later",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "תוך 24 חודשים 1 מיום רכישת הדירה החדשה או תוך שנה מיום שנמסרה לו הדירה החדשה אם נרכשה מקבלן (לפי המאוחר מבין 24 חודשים או שנה מקבלן)",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "war-ext-period",
+      "claim": "Directive 2/2026 (30 March 2026): the second determining period is 28.2.2026 to 31.5.2026",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-02-2026-1/he/realestate_inst-02-2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "התקופה שמיום י\"א באדר התשפ\"ו (28 בפברואר )2026עד יום ט\"ו בסיוון התשפ\"ו ( 31במאי .)2026התקופה הקובעת השנייה רלוונטית",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "war-ext-rule",
+      "claim": "Directive 2/2026: a period touching the second determining period by at least one day is extended by three months from the later of its end or 31.5.2026, i.e. at least to 31.8.26",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-02-2026-1/he/realestate_inst-02-2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "יידחה היום האחרון של התקופה המוגדרת בשלושה חודשים שתחילתם במועד המפורט להלן ,לפי המאוחר: ( )1היום האחרון של התקופה הקובעת השנייה; (כלומר המועד יוארך עד ליום .)31.8.26",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "war-ext-ex1",
+      "claim": "Directive 2/2026 example: replacement bought 30.4.25, original end 31.10.26, extended to 31.1.27",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-02-2026-1/he/realestate_inst-02-2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "יחיד כאמור שרכש את הדירה החלופית (שאינה מקבלן) ביום ,30.4.25הוא נדרש למכור את דירתו הקודמת עד ליום ( 31.10.26בשל פרק הזמן הנדרש",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "war-ext-windows",
+      "claim": "Directive 2/2026: replacement windows are 24 months or 18 months from purchase, or 12 months from possession of a contractor apartment",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-02-2026-1/he/realestate_inst-02-2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "(24 חודשים או 18 חודשים ממועד רכישת הדירה, לפי העניין 2, או 12 חודשים ממועד קבלת החזקה בדירה שנרכשה מקבלן)",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "betterment-49c1",
+      "claim": "Section 49C(1) (סעיף 49ג): the sold apartment is still the single apartment if the other was bought as its replacement within 24 months before the sale (18 for 1.6.23-31.5.25)",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-02-2026-1/he/realestate_inst-02-2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "שנרכשה כתחליף לדירה הנמכרת בתקופה של עד 24 חודשים 3שלפני מכירת הדירה הנמכרת",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "betterment-49c1-fn",
+      "claim": "Directive 2/2026 footnote: 18 months for a replacement bought 1.6.23 to 31.5.25, 24 months from 1.6.25",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-02-2026-1/he/realestate_inst-02-2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "לגבי מי שרכש את הדירה החלופית החל מיום 1.6.23 עד 31.5.25, פרק הזמן הנדרש למכירת הדירה הקודמת אלמלא ההארכה מכוח חוק הארכת המועדים הוא 18 חודשים",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-49b2-conditions",
+      "claim": "Section 49B(2) (סעיף 49ב(2)) single-apartment exemption: the only apartment in Israel and the Area; held 18 months since it became residential; no other apartment sold with this exemption in the previous 18 months",
+      "claim_type": "law",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "1.הדירה הנמכרת היא דירתו היחידה של המוכר בישראל ובאזור 2.המוכר הוא בעל הזכות בדירה במשך 18 חודשים לפחות מיום שהייתה לדירת מגורים 3.המוכר לא מכר דירה אחרת בפטור זה ב 18-חודשים הקודמים",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-49b2-ceiling-prop",
+      "claim": "Exemption is given up to the ceiling; value above the ceiling is taxed by its proportional share of the sale value",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "הפטור יינתן עד לשווי התקרה. השווי שמעל התקרה יחויב במס לפי החלק היחסי שהוא מהווה מכלל שווי המכירה.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-ceiling",
+      "claim": "Exemption ceiling 5,008,000 ILS (for 2024-2027)",
+      "claim_type": "currency",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A4%D7%98%D7%95%D7%A8_%D7%9E%D7%9E%D7%A1_%D7%A9%D7%91%D7%97_%D7%91%D7%9E%D7%9B%D7%99%D7%A8%D7%AA_%D7%93%D7%99%D7%A8%D7%94_%D7%99%D7%97%D7%99%D7%93%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "הפטור ניתן עד סכום של 5,008,000 ₪ (נכון לשנים 2027-2024), כאשר החלק משווי הדירה שעולה על תקרת הפטור יחויב במס.",
+      "confidence": "high"
+    },
+    {
+      "id": "ex-ceiling-guide",
+      "claim": "Guide 2026 table: exemption ceiling for a qualifying apartment 5,008,000 ILS from 1.1.2024 to 31.12.2027",
+      "claim_type": "currency",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "מיום 1.1.2024ועד 31.12.2027 ₪ 5,008,000",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-18-from-form4",
+      "claim": "The 18 months count from when the apartment became ready for living, e.g. the occupancy permit (Form 4 / טופס 4); bought after the permit, from contract signing",
+      "claim_type": "form-number",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A4%D7%98%D7%95%D7%A8_%D7%9E%D7%9E%D7%A1_%D7%A9%D7%91%D7%97_%D7%91%D7%9E%D7%9B%D7%99%D7%A8%D7%AA_%D7%93%D7%99%D7%A8%D7%94_%D7%99%D7%97%D7%99%D7%93%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "אם המוכר רכש את הדירה לפני שהייתה מוכנה למגורים, 18 החודשים ייספרו מיום שנהייתה מוכנה למגורים, למשל מקבלת אישור אכלוס (טופס 4).",
+      "confidence": "high"
+    },
+    {
+      "id": "ex-other-excluded",
+      "claim": "Other apartments not counted for 49B(2): replacement bought within 24 months before the sale, protected tenancy before 1.1.1997, share up to 1/3 (or 1/2 if inherited)",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "חלקו של המוכר בדירה הנוספת אינו עולה על 1/3 או ½ אם הדירה התקבלה בירושה.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-protected",
+      "claim": "Protected tenancy before 1.1.1997 is not counted",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "•הדירה הנוספת מושכרת בשכירות מוגנת לפני .1.1.1997",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-resident",
+      "claim": "Section 49A(a): the seller must be an Israeli resident, or a foreign resident with a certificate that he owns no apartment in his country",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "על המוכר לעמוד בהגדרת תושב ישראל כפי שמופיע בפקודת מס הכנסה או שהינו תושב חוץ שיש בידיו אישור מרשויות המס שבמדינת תושבותו לפיו אין בבעלותו דירה באותה מדינה",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-sell-all",
+      "claim": "To get the exemption the seller must sell all his rights in the apartment",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "המבקש ליהנות מן הפטור חייב למכור את כל זכויותיו בדירת המגורים.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-request-form",
+      "claim": "The exemption must be requested explicitly in the declaration form 7000 or form 2988 (טופס 2988) (Form 7000 or Form 2988)",
+      "claim_type": "form-number",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "1.על המוכר לבקש את הפטור במפורש (הבקשה משולבת בטופס ההצהרה - 7000או בטופס .)2988",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-family-unit",
+      "claim": "For the exemption the seller, spouse, cohabitant and children under 18 count as one seller",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "לצורך מתן הפטור, יראו במוכר ובבני משפחתו, הכוללים את בן/בת הזוג, ידוע/ה בציבור וילדיו עד גיל 18 (למעט ילד נשוי/ יתום מאחד או משני הוריו), כמוכר אחד.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-gift-cooling",
+      "claim": "Gift cooling: 4 years if the recipient did not live there, 3 years if he did; 50% of the price received as a gift within three years counts as a gift",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "בדירה שלא שימשה דרך קבע למגורי מקבל המתנה: תקופת \"צינון\" של 4 שנים",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-gift-cooling-3",
+      "claim": "Gift cooling 3 years if the recipient lived there",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "בדירה ששימשה דרך קבע למגורי מקבל המתנה: תקופת \"צינון\" של 3 שנים",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-gift-50",
+      "claim": "If at least 50% of the price was received as a gift in the three years before purchase, the whole apartment is treated as a gift",
+      "claim_type": "percentage",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "3.אם לפחות מחצית ממחיר הדירה ( )50%נתקבל במתנה בתוך שלוש שנים שקדמו לרכישתה",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-inherit-49b5",
+      "claim": "Inherited apartment route (סעיף 49ב(5)): heir is spouse/descendant; deceased owned one apartment only; deceased would have been exempt",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "לפני פטירתו היה המוריש בעלה של דירת מגורים אחת בלבד.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-49e",
+      "claim": "One-time two-apartments route (section 49E, סעיף 49ה): sell the second within a year, combined value cap, buy a replacement worth at least 3/4",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "המוכר מכר את הדירה הנוספת בפטור תוך שנה ממכירת הדירה הראשונה.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "ex-49e-amounts",
+      "claim": "Section 49E amounts: two apartments together up to 2,252,000 ILS; partial exemption between 2,252,000 and 3,746,000 ILS (2024-2027); replacement at least 75%",
+      "claim_type": "currency",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A4%D7%98%D7%95%D7%A8_%D7%9E%D7%9E%D7%A1_%D7%A9%D7%91%D7%97_%D7%91%D7%9E%D7%9B%D7%99%D7%A8%D7%AA_%D7%93%D7%99%D7%A8%D7%94_%D7%A9%D7%A0%D7%99%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "אם שווי שתי הדירות יחד היה בין 2,252,000 ₪ ל-3,746,000 ₪ (נכון לשנים 2027-2024) המוכר יהיה זכאי לפטור ממס על ההפרש שבין 2,252,000 ₪ לשווי הדירה הנוספת",
+      "confidence": "high"
+    },
+    {
+      "id": "ex-49e-75",
+      "claim": "Replacement bought within 12 months worth at least 75% of the two",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A4%D7%98%D7%95%D7%A8_%D7%9E%D7%9E%D7%A1_%D7%A9%D7%91%D7%97_%D7%91%D7%9E%D7%9B%D7%99%D7%A8%D7%AA_%D7%93%D7%99%D7%A8%D7%94_%D7%A9%D7%A0%D7%99%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "בתוך 12 חודשים לפני או אחרי מכירת הדירה השנייה, הוא רכש את הדירה השלישית (הדירה החלופית) בסכום השווה ל-75% לפחות משוויין של שתי הדירות הקודמות יחד.",
+      "confidence": "high"
+    },
+    {
+      "id": "ex-mezake-def",
+      "claim": "Qualifying apartment: construction complete, privately owned, over 50% used for living in the 4 years before sale or 80% of the period",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%99%D7%A8%D7%AA_%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D_%D7%9E%D7%96%D7%9B%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "מעל 50% (מחצית) משטח הדירה שימשו למגורים באחת מהתקופות הבאות:",
+      "confidence": "high"
+    },
+    {
+      "id": "ex-mezake-80",
+      "claim": "or in 80% of the period for which the gain is computed",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%93%D7%99%D7%A8%D7%AA_%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D_%D7%9E%D7%96%D7%9B%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "ב-80% מהתקופה שעבורה מחושב השבח.",
+      "confidence": "high"
+    },
+    {
+      "id": "ex-gift-kz",
+      "claim": "Kol Zchut: gift apartment exempt if 3 years passed since he started living there, or 4 years if he did not live there; minors count from 18",
+      "claim_type": "date",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A4%D7%98%D7%95%D7%A8_%D7%9E%D7%9E%D7%A1_%D7%A9%D7%91%D7%97_%D7%91%D7%9E%D7%9B%D7%99%D7%A8%D7%AA_%D7%93%D7%99%D7%A8%D7%94_%D7%A9%D7%A0%D7%99%D7%AA%D7%A0%D7%94_%D7%91%D7%9E%D7%AA%D7%A0%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "אם הוא לא התגורר בדירה, עברו 4 שנים מהיום שבו נהיה בעל הדירה.",
+      "confidence": "high"
+    },
+    {
+      "id": "lin-amend76",
+      "claim": "Amendment 76: for a taxable qualifying apartment the real gain up to 1.1.2014 is exempt and the part from 2.1.2014 is taxed at 25%; the day count is purchase day to 1.1.2014 (section 48A ratio, see lin-statute-transition), so 1.1.2014 itself falls in the exempt part; inflationary amount exempt",
+      "claim_type": "percentage",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "פטור על השבח הריאלי שמיום הרכישה ועד 1.1.2014 וחיוב בשיעור 25% על השבח הריאלי שמיום 2.1.2014 ועד ליום המכירה ופטור על הסכום האינפלציוני החייב.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "lin-regular-from-2018",
+      "claim": "From 1.1.2018 the new linear calculation became the regular one for a qualifying apartment",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "החל מיום 1.1.2018 הפך חישוב זה לחישוב הרגיל במכירת דירה מזכה.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "lin-new-days",
+      "claim": "New linear split: days from purchase to 1.1.2014 divided by days from purchase to sale, times the real gain (agrees with lin-amend76: 1.1.2014 closes the exempt part)",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "מספר הימים שעברו מיום הרכישה ועד ליום 1.1.2014 בחלוקה למספר הימים שעברו מיום הרכישה ועד ליום המכירה כפול סכום השבח הריאלי.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "lin-regular-p1",
+      "claim": "Regular linear: days from purchase to 6.11.2001 over total days",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "מספר הימים שעברו מיום הרכישה ועד לתאריך 6.11.2001 בחלוקה למספר הימים שעברו מיום הרכישה ועד ליום המכירה כפול סכום השבח הריאלי.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "lin-regular-p2",
+      "claim": "Regular linear: days from 7.11.2001 to 31.12.2011 over total days",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "מספר הימים שעברו מיום 7.11.2001 ועד ליום 31.12.2011 בחלוקה למספר הימים שעברו מיום הרכישה ועד ליום המכירה כפול סכום השבח הריאלי.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "lin-rates-regular",
+      "claim": "Regular linear rates for an individual (2026 guide table): 47% until the start day, 20% start day to change day, 25% after; company 23%",
+      "claim_type": "percentage",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "שיעורי המס החלים על השבח הריאלי (בלינאריות רגילה) לשנת .2026 יחיד 47% שבח ריאלי עד יום התחילה 20% שבח ריאלי לאחר יום התחילה ועד למועד השינוי",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "lin-inflation-10",
+      "claim": "Inflationary amount: taxable 10% part from purchase to 31.12.1993, exempt from 1.1.1994",
+      "claim_type": "percentage",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "הסכום האינפלציוני נחלק לאינפלציוני חייב בשיעור ( 10%מיום הרכישה ועד )31.12.1993ואינפלציוני פטור (מ 1.1.1994-ועד ליום המכירה)",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "lin-cpi",
+      "claim": "Purchase value is indexed by the CPI known on the sale / purchase / expense day",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "המדד לחישוב התאום הנו המדד הידוע ביום המכירה/רכישה/הוצאה.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "lin-discount-2001",
+      "claim": "Bought 7.11.2001-31.12.2002: 20% reduction of the tax; bought in 2003: 10% (section 48A(d1))",
+      "claim_type": "percentage",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "במכירת זכות במקרקעין שיום רכישתה היה בין התאריכים 7.11.2001ל ,31.12.2002-זכאי המוכר להנחה בשיעור של 20%מהמס.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "lin-discount-2003",
+      "claim": "Bought 1.1.2003-31.12.2003: 10% reduction",
+      "claim_type": "percentage",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "במכירת זכות במקרקעין שיום רכישתה היה בין התאריכים 1.1.2003ל ,31.12.2003-זכאי המוכר להנחה בשיעור של 10%מהמס.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "lin-calcs-25",
+      "claim": "Kol Zchut: the tax is 25% of the net real gain, computed linearly from 2014",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A9%D7%91%D7%97",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "גובה המס עומד על 25% מתוך השבח הריאלי נטו",
+      "confidence": "high"
+    },
+    {
+      "id": "exp-list",
+      "claim": "Deductible expenses (sections 39 and 39A): improvements, lawyer fees at sale and purchase, appraiser fees, brokerage, purchase tax paid, real interest",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "הוצאות שהשביחו את הנכס, שכר טרחת עורך דין במכירה וברכישה, שכר טרחת שמאי, דמי תיווך ששולמו במכירה או ברכישה, מס רכישה ששולם ברכישה",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "exp-broker-2",
+      "claim": "Brokerage deductible up to 2% of the price, at purchase and at sale",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%9E%D7%95%D7%9B%D7%A8%D7%95%D7%AA_%D7%9C%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%91%D7%A2%D7%AA_%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A9%D7%91%D7%97",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "דמי תיווך ברכישה, אך לא יותר מ-2% מהתמורה.",
+      "confidence": "high"
+    },
+    {
+      "id": "exp-not-income-tax",
+      "claim": "Expenses are allowed only if spent by the seller on the sold asset, not already in the purchase value and not deductible for income tax",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "ההוצאות יותרו בניכוי ובלבד שהן הוצאו על ידי המוכר, הוצאו בגין הנכס הנמכר, אינן כלולות כבר בשווי הרכישה ואינן מותרות בניכוי במס הכנסה.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "exp-receipts",
+      "claim": "Keep renovation receipts and attach them to the self-assessment",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A9%D7%91%D7%97",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "אם בוצעו שיפוצים בנכס שהעלו את ערכו, יש לשמור את הקבלות ולצרף אותן אל השומה העצמית.",
+      "confidence": "high"
+    },
+    {
+      "id": "exp-rented-exempt",
+      "claim": "If the apartment was rented under the income tax exemption, running expenses cannot be deducted and depreciation is added",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A9%D7%91%D7%97",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "אם מדובר בדירה ש הושכרה בפטור ממס הכנסה , לא ניתן יהיה לנכות את ההוצאות המותרות לניכוי, וכן יתווסף למס השבח תשלום פחת.",
+      "confidence": "high"
+    },
+    {
+      "id": "proc-73a",
+      "claim": "Section 73(a) (סעיף 73): the seller files a declaration within 30 days of the sale",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "על-פי סעיף (73א) לחוק, המוכר זכות במקרקעין ימסור למנהל, תוך 30 ימים מיום המכירה, הצהרה",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "proc-73c",
+      "claim": "Section 73(c): the buyer files a declaration within 30 days of the purchase",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "הרוכש זכות במקרקעין ימסור למנהל, תוך 30 ימים מיום הרכישה",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "proc-online",
+      "claim": "Declarations are filed online; a represented party files through the lawyer (shevach.net); exemption requests also require a declaration",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A6%D7%94%D7%A8%D7%94_%D7%A2%D7%9C_%D7%9E%D7%9B%D7%99%D7%A8%D7%94_%D7%90%D7%95_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%A9%D7%9C_%D7%96%D7%9B%D7%95%D7%AA_%D7%91%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "אם המוכר/הרוכש מיוצג על-ידי עורך דין, ההצהרה תוגש באמצעות עורך הדין המייצג אותו (במערכת שבח.נט).",
+      "confidence": "high"
+    },
+    {
+      "id": "proc-declare-even-exempt",
+      "claim": "The duty to declare applies also when an exemption is requested",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A6%D7%94%D7%A8%D7%94_%D7%A2%D7%9C_%D7%9E%D7%9B%D7%99%D7%A8%D7%94_%D7%90%D7%95_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%A9%D7%9C_%D7%96%D7%9B%D7%95%D7%AA_%D7%91%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "חובת ההצהרה חלה גם במקרים שבהם מבקשים פטור מתשלום המס.",
+      "confidence": "high"
+    },
+    {
+      "id": "proc-pay-60",
+      "claim": "Self-assessment tax is paid within 60 days of the deal (subject to section 51 deferral)",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "חייב במס ישלם את המס על פי שומתו העצמית בתוך 60 יום מתאריך העסקה",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "proc-pay-shevach-60",
+      "claim": "Betterment tax is paid within 60 days of the deal date",
+      "claim_type": "date",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%9E%D7%A1_%D7%A9%D7%91%D7%97",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "מוכר זכות במקרקעין שאינו פטור ממס שבח, נדרש לשלם את מס השבח בתוך 60 ימים מתאריך העסקה",
+      "confidence": "high"
+    },
+    {
+      "id": "proc-sec51",
+      "claim": "Section 51 (סעיף 51): purchase tax deferred to possession, payment over 50% of the price, or a power of attorney to register",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "הרוכש שילם סכום העולה על 50% ממחיר הזכות.",
+      "confidence": "high"
+    },
+    {
+      "id": "proc-sec51-guide",
+      "claim": "The legal purchase-tax payment date is the earliest of possession, payment over 50%, power of attorney, and in any case not before 60 days from the deal",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "לפי המוקדם מבנייהם (ובכל מקרה לא לפני 60 יום מיום העסקה) ייקבע המועד החוקי לתשלום מס הרכישה, על פי הוראות סעיף 51 לחוק",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "proc-shevach-deferral",
+      "claim": "Betterment tax can be deferred until possession, over 40% paid, or irrevocable power of attorney",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%9E%D7%A1_%D7%A9%D7%91%D7%97",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "הרוכש שילם סכום העולה על 40% ממחיר הרכישה המוסכם.",
+      "confidence": "high"
+    },
+    {
+      "id": "proc-advance",
+      "claim": "Section 15(b): the buyer pays an advance on the seller betterment tax: 15% of the price if bought until 6.11.2001, 7.5% if from 7.11.2001",
+      "claim_type": "percentage",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "• 15%מהתמורה אם יום הרכישה של הנכס הנמכר הוא עד .6.11.2001",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "proc-advance-75",
+      "claim": "7.5% advance if the sold asset was bought from 7.11.2001",
+      "claim_type": "percentage",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "7.5% מהתמורה אם יום הרכישה של הנכס הנמכר הוא מיום 7.11.2001 ואילך.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "proc-advance-reduce",
+      "claim": "The declaration lets the parties ask to reduce the advance; the seller can ask to apply the new linear calculation",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "כמו כן יציינו המוכר/רוכש אם ביקשו להקטין המקדמה למס שבח.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "proc-forms",
+      "claim": "Form 7000 (טופס 7000) for an exempt qualifying apartment; above the exemption ceiling form 7002 (טופס 7002) (Form 7000, Form 7002)",
+      "claim_type": "form-number",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "(במכירה של דירת מגורים מעל תקרת הפטור ,יש להגיש על גבי טופס .)7002",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "proc-form-7914",
+      "claim": "Form 7914 (טופס 7914) for a taxable qualifying apartment in new linear; form 7003 for spreading the tax",
+      "claim_type": "form-number",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "במכירת דירת מגורים מזכה פטורה חייבת בליניאריות חדשה - טופס 7914",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "proc-form-7003",
+      "claim": "Form 7003 (טופס 7003): request to spread the tax on the real gain",
+      "claim_type": "form-number",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "בבקשה לפריסת המס על השבח הריאלי - טופס 7003",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "proc-tabu",
+      "claim": "Registration at the Land Registry requires confirmation of no betterment, purchase or property tax debts",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "רישום העסקה בלשכת רישום המקרקעין (טאבו) מותנה באישור בדבר העדר חובות במס שבח, מס רכישה ומס רכוש בשל המקרקעין הנמכרים.",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "proc-docs",
+      "claim": "Attach to the declaration a copy of the sale agreement and a land registry extract",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A6%D7%94%D7%A8%D7%94_%D7%A2%D7%9C_%D7%9E%D7%9B%D7%99%D7%A8%D7%94_%D7%90%D7%95_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%A9%D7%9C_%D7%96%D7%9B%D7%95%D7%AA_%D7%91%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "עותק של הסכם המכירה. נסח טאבו",
+      "confidence": "high"
+    },
+    {
+      "id": "proc-penalty",
+      "claim": "Late declaration carries a penalty",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "כל איחור במועד הגשת ההצהרה יגרור חיוב בקנס אי הצהרה במועד",
+      "confidence": "high",
+      "verified_via": "pdf",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "proc-shuma-15",
+      "claim": "If the director assessment is higher, pay the purchase-tax difference within 15 days",
+      "claim_type": "date",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%AA%D7%A9%D7%9C%D7%95%D7%9D_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "אם שומת המנהל גבוהה מהשומה העצמית, יש לשלם את הפרש המס בתוך 15 יום מיום שנמסרה הודעת השומה לחייב",
+      "confidence": "high"
+    },
+    {
+      "id": "proc-guide-page",
+      "claim": "Tax Authority guide for the seller / buyer of a right in land, updated 06.08.2026, with a 2026 edition",
+      "claim_type": "url",
+      "source_url": "https://www.gov.il/he/pages/guide-for-seller-right-in-land",
+      "source_fetched_at": "2026-12-08T10:30:00Z",
+      "raw_snippet": "מדריך למוכר / רוכש זכות במקרקעין - לשנת 2026",
+      "confidence": "high",
+      "verified_via": "browser",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "id": "proc-advance-exempt",
+      "claim": "The buyer's advance does not apply on the sale of a qualifying residential apartment for which a chapter 5.1 exemption (single apartment, including a partly exempt sale above the ceiling) is requested",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "המקדמה לא תחול במקרים הבאים...במכירת דירת מגורים מזכה שהתבקש בגינה פטור לפי פרק חמישי 1 לחוק",
+      "confidence": "high"
+    },
+    {
+      "id": "war-ext-49c1",
+      "claim": "Directive 2/2026 section 2.2.1: the war-time extension also applies to the section 49C(1) betterment replacement window; replacement bought 31.3.25, original last day 30.09.26, extended to 31.12.26",
+      "claim_type": "date",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-02-2026-1/he/realestate_inst-02-2026.pdf",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "חלה הארכת מועדים עד ליום 31.12.26 שהוא המאוחר מבין המועדים הבאים",
+      "confidence": "high"
+    },
+    {
+      "id": "war-ext-49c1-list",
+      "claim": "Directive 2/2026 section 2.2 applies the extension to the betterment exemption for a qualifying apartment, under section 49C(1) (סעיף 49ג(1)), one of the extended sections",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-02-2026-1/he/realestate_inst-02-2026.pdf",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "הוראות לעניין הזכאות לפטור ממס שבח במכירת דירת מגורים מזכה",
+      "confidence": "high"
+    },
+    {
+      "id": "war-ext-kz-27",
+      "claim": "Kol Zchut: a replacement bought 01.06.2025 to 30.05.2026 must be sold within 27 months of the purchase (the extension is listed up to 30.05.2026)",
+      "claim_type": "date",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "מי שרכשו את הדירה החלופית בתקופה שבין 01.06.2025 ל-30.05.2026 צריכים למכור את הדירה הקודמת בתוך 27 חודשים מהרכישה",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-nonresident",
+      "claim": "A buyer who is not an Israeli-resident individual pays the additional-apartment rates (8% / 10%)",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "למי שרוכש דירת מגורים מעבר לדירתו היחידה (או לכל רוכש דירת מגורים שאינו יחיד תושב ישראל) שיעורי המס החל מ-16.01.2024 ועד 10.02.2027",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-resident-2y",
+      "claim": "A single apartment includes that of a person who became an Israeli resident or a returning resident within two years of the purchase",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "או של מי שהפך להיות תושב ישראל או תושב חוזר בתוך שנתיים מרכישת הדירה",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-resident-veteran",
+      "claim": "Directive 2/2026 section 2.1.1.3: an individual is treated as an Israeli resident for the single-apartment brackets if within two years of the purchase he became a resident for the first time or a veteran returning resident",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/policy/inst-02-2026-1/he/realestate_inst-02-2026.pdf",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "היה לתושב ישראל לראשונה או לתושב חוזר ותיק",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-contractor-actual",
+      "claim": "Contractor purchase: if delivery is delayed for reasons not dependent on the buyers, the 12 months run from actual delivery",
+      "claim_type": "date",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "ואם חל עיכוב במסירת החזקה בנסיבות שלא תלויות ברוכשים - בתוך 12 חודשים מהמועד שבו הדירה תימסר להם בפועל",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-share",
+      "claim": "Buying a share: the tax is computed on the value of the whole apartment and multiplied by the share bought",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "ברכישת חלק מדירה יחושב המס על פי שווי הדירה בשלמותה ותוצאת החישוב תוכפל בחלק הנרכש",
+      "confidence": "high"
+    },
+    {
+      "id": "ex-gift-moved-in",
+      "claim": "Gift lived in: 3 years from the day the recipient began living there as owner",
+      "claim_type": "date",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A4%D7%98%D7%95%D7%A8_%D7%9E%D7%9E%D7%A1_%D7%A9%D7%91%D7%97_%D7%91%D7%9E%D7%9B%D7%99%D7%A8%D7%AA_%D7%93%D7%99%D7%A8%D7%94_%D7%A9%D7%A0%D7%99%D7%AA%D7%A0%D7%94_%D7%91%D7%9E%D7%AA%D7%A0%D7%94",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "אם הוא התגורר בדירה, עברו 3 שנים מהיום שהחל לגור בה כבעל הדירה",
+      "confidence": "high"
+    },
+    {
+      "id": "ex-gift-minor",
+      "claim": "Gift received before 18: the 3 or 4 years are counted only from age 18",
+      "claim_type": "date",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A4%D7%98%D7%95%D7%A8_%D7%9E%D7%9E%D7%A1_%D7%A9%D7%91%D7%97_%D7%91%D7%9E%D7%9B%D7%99%D7%A8%D7%AA_%D7%93%D7%99%D7%A8%D7%94_%D7%A9%D7%A0%D7%99%D7%AA%D7%A0%D7%94_%D7%91%D7%9E%D7%AA%D7%A0%D7%94",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "ספירת השנים עד למועד מכירת הדירה (3 או 4 שנים בהתאם למקרה) תתחיל רק כאשר יגיעו לגיל 18",
+      "confidence": "high"
+    },
+    {
+      "id": "ex-gift-49f",
+      "claim": "Section 49F (סעיף 49ו) of the Real Estate Taxation Law: a seller who received the apartment before age 18 counts the years from the day he turned 18",
+      "claim_type": "date",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "שקיבל את הדירה לפני שמלאו לו 18 שנים, יתחיל לגביו מנין השנים האמורות מיום שמלאו לו 18 שנים",
+      "confidence": "high"
+    },
+    {
+      "id": "ex-gift-49f-3y",
+      "claim": "Section 49F(a)(2): 3 years from the day he began living there permanently while owner",
+      "claim_type": "date",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "אם הדירה שימשה דרך קבע למגוריו של המוכר - עד שיחלפו, מיום שהחל לגור בה דרך קבע בהיותו בעלה - שלוש שנים",
+      "confidence": "high"
+    },
+    {
+      "id": "lin-statute-transition",
+      "claim": "Section 48A (סעיף 48א): transition day 1.1.2014; the exempt part is the ratio of the period from the purchase day to the transition day to the period from the purchase day to the sale day",
+      "claim_type": "date",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "החלק מהשבח הריאלי שיחסו לכלל השבח הריאלי הוא כיחס שבין התקופה שמיום הרכישה ועד ליום המעבר, לבין התקופה שמיום הרכישה ועד ליום המכירה",
+      "confidence": "high"
+    },
+    {
+      "id": "lin-statute-transition-day",
+      "claim": "Section 48A: the transition day is 1 January 2014",
+      "claim_type": "date",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "יום המעבר\" - כ\"ט בטבת התשע\"ד (1 בינואר 2014)",
+      "confidence": "high"
+    },
+    {
+      "id": "lin-statute-start-day",
+      "claim": "Section 48A: the start day is 7 November 2001; the first part is the period from the purchase day to the start day",
+      "claim_type": "date",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "יום התחילה\" - כ\"א בחשון התשס\"ב (7 בנובמבר 2001)",
+      "confidence": "high"
+    },
+    {
+      "id": "lin-statute-middle",
+      "claim": "Section 48A: the middle part runs from the start day or the purchase day, the later, to the day before the change date (1.1.2012), i.e. to 31.12.2011",
+      "claim_type": "date",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "ועד ליום שקדם למועד השינוי",
+      "confidence": "high"
+    },
+    {
+      "id": "lin-statute-change-day",
+      "claim": "Section 48A: the change date is 1 January 2012",
+      "claim_type": "date",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "מועד השינוי\" - ו' בטבת התשע\"ב (1 בינואר 2012)",
+      "confidence": "high"
+    },
+    {
+      "id": "lin-statute-47",
+      "claim": "Section 48A(b1)(1)(a): the real gain up to the start day is taxed at the highest rate in section 121 of the Income Tax Ordinance",
+      "claim_type": "percentage",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "על השבח הריאלי עד יום התחילה - בשיעור המס הגבוה ביותר הקבוע בסעיף 121 לפקודה",
+      "confidence": "high"
+    },
+    {
+      "id": "lin-statute-20",
+      "claim": "Section 48A(b1)(1)(b): the real gain from the start day to the change date is taxed at the section 121 rate up to 20%",
+      "claim_type": "percentage",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "על השבח הריאלי לאחר יום התחילה ועד למועד השינוי - בשיעור כאמור בסעיף 121 לפקודה עד 20%",
+      "confidence": "high"
+    },
+    {
+      "id": "lin-statute-director",
+      "claim": "Section 48A(b)(2): the director may permit in writing a lower rate on the real gain",
+      "claim_type": "feature",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "רשאי המנהל להתיר בכתב, חיוב במס על השבח הריאלי, בשיעור הנמוך",
+      "confidence": "high"
+    },
+    {
+      "id": "oleh-window",
+      "claim": "Olim: the relief applies to a purchase from one year before aliyah to 7 years after it; mandatory military or national service is not counted",
+      "claim_type": "date",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A2%D7%95%D7%9C%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "עולים שרוכשים בארץ נכס בתקופה שמתחילה שנה לפני עלייתם לארץ ומסתיימת 7 שנים אחרי העלייה",
+      "confidence": "high"
+    },
+    {
+      "id": "oleh-service",
+      "claim": "Periods of mandatory IDF or national-civic service are not counted in the 7 years",
+      "claim_type": "date",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A2%D7%95%D7%9C%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "תקופות של שירות חובה בצה\"ל או שירות לאומי-אזרחי לא יילקחו בחשבון בספירת 7 השנים",
+      "confidence": "high"
+    },
+    {
+      "id": "oleh-new-single",
+      "claim": "Olim from 15.08.2024: the relief is for an apartment the oleh will live in, provided it is their single apartment and its price does not exceed 20,183,565 ILS",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A2%D7%95%D7%9C%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "בתנאי שהיא דירתם היחידה (ראו הגדרה בהמשך ) ומחירה לא עולה על 20,183,565 ₪",
+      "confidence": "high"
+    },
+    {
+      "id": "oleh-new-rates",
+      "claim": "Oleh single-apartment rates from 15.08.2024 to 15.01.2028: 0% up to 1,978,745; 0.5% from 1,978,745 to 6,055,070; 8% from 6,055,070 to 20,183,565",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A2%D7%95%D7%9C%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "מ-15.08.2024 עד 15.01.2028 חלק השווי של הנכס שיעור המס עד 1,978,745 ₪ 0 מ-1,978,745 ₪ עד 6,055,070 ₪ 0.5% מ-6,055,070 ₪ עד 20,183,565 ₪ 8%",
+      "confidence": "high"
+    },
+    {
+      "id": "oleh-old-rates",
+      "claim": "Business-building rates for olim, 16.01.2024 to 15.01.2028: 0.5% up to 1,988,090 ILS, 5% above; olim who arrived before 15.08.2024 may choose this route for an apartment too",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A2%D7%95%D7%9C%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "עד 1,988,090 ₪ 0.5% מעל 1,988,090 ₪ 5%",
+      "confidence": "high"
+    },
+    {
+      "id": "oleh-old-choice",
+      "claim": "Olim who arrived before 15.08.2024 may choose the business-building route for an apartment, including one that is not their single apartment and without a price limit",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A2%D7%95%D7%9C%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "מי שעלו לארץ לפני 15.08.2024 יכולים לבחור במסלול זה גם לרכישת דירה (כולל דירה שאינה דירתם היחידה וללא הגבלה במחיר)",
+      "confidence": "high"
+    },
+    {
+      "id": "oleh-spouses",
+      "claim": "If spouses buy together and only one is eligible, the relief is given on the whole purchase",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A2%D7%95%D7%9C%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "אם בני זוג שרק אחד מהם זכאי להנחה רכשו במשותף את הנכס, ההנחה תינתן על כל סכום הרכישה כאילו רק הזכאי הוא הרוכש",
+      "confidence": "high"
+    },
+    {
+      "id": "oleh-once",
+      "claim": "The oleh relief is given once for an apartment and once for a business",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A2%D7%95%D7%9C%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "ניתן לקבל את ההנחה פעם אחת בלבד על דירת מגורים (או בית מגורים) ופעם אחת על עסק",
+      "confidence": "high"
+    },
+    {
+      "id": "dis-single",
+      "claim": "Disability relief: a single apartment worth up to 2,500,000 ILS bought from 06.12.2016: no tax up to 1,978,745 ILS, 0.5% on the rest",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "על החלק שנותר עד לסכום שוויה של הדירה (ועד 2,500,000 ₪), ישולם מס רכישה בשיעור 0.5% משווי אותו חלק",
+      "confidence": "high"
+    },
+    {
+      "id": "dis-other",
+      "claim": "Disability relief in other cases (not a single apartment, or above 2,500,000 ILS): 0.5% of the apartment's value",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "הזכאות היא לתשלום מס רכישה מופחת בשיעור 0.5% בלבד מערך הדירה",
+      "confidence": "high"
+    },
+    {
+      "id": "dis-groups",
+      "claim": "Kol Zchut lists further reduced-purchase-tax groups on separate pages: blind, IDF disabled, hostile-action victims, road-accident disabled, work-injury disabled, Holocaust survivors",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A0%D7%9B%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "הנחה במס רכישה לעיוורים ולקויי ראייה",
+      "confidence": "high"
+    },
+    {
+      "id": "form-2973",
+      "claim": "Form 2973 (טופס 2973): request for a partial exemption or relief in purchase tax under regulation 11 (disabled, blind, victims, families of fallen soldiers) or regulation 12 (olim)",
+      "claim_type": "feature",
+      "source_url": "https://www.gov.il/BlobFolder/service/real-estate-2973b/he/Service_Pages_Real_Estate_Taxation_misui2973.pdf",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "עפ\"י תקנה 11 או תקנה 12 לתקנות מיסוי מקרקעין",
+      "confidence": "high"
+    },
+    {
+      "id": "exp-broker-sale",
+      "claim": "Brokerage at sale deductible up to 2% of the price",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%9E%D7%95%D7%9B%D7%A8%D7%95%D7%AA_%D7%9C%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%91%D7%A2%D7%AA_%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A9%D7%91%D7%97",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "דמי תיווך במכירה, אך לא יותר מ-2% מהתמורה",
+      "confidence": "high"
+    },
+    {
+      "id": "exp-levy",
+      "claim": "Amounts paid as a betterment levy (היטל השבחה) are a deductible expense",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%9E%D7%95%D7%9B%D7%A8%D7%95%D7%AA_%D7%9C%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%91%D7%A2%D7%AA_%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A9%D7%91%D7%97",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "סכומים ששולמו כהיטל השבחה",
+      "confidence": "high"
+    },
+    {
+      "id": "exp-not-income-tax-kz",
+      "claim": "Expenses recognised for income tax and running maintenance expenses cannot be deducted for betterment tax",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%95%D7%A6%D7%90%D7%95%D7%AA_%D7%9E%D7%95%D7%9B%D7%A8%D7%95%D7%AA_%D7%9C%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%91%D7%A2%D7%AA_%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A9%D7%91%D7%97",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "לא ניתן להכיר בהוצאות שהוכרו לצורך מס הכנסה ובהוצאות שוטפות לצורך תחזוקת הנכס",
+      "confidence": "high"
+    },
+    {
+      "id": "ex-family-exceptions-kz",
+      "claim": "Household presumption for the seller excludes a married child, a spouse living permanently apart, and an orphaned child",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%97%D7%99%D7%A9%D7%95%D7%91_%D7%9E%D7%A1_%D7%A9%D7%91%D7%97",
+      "source_fetched_at": "2026-12-08T13:00:00Z",
+      "raw_snippet": "למעט ילד נשוי או בן/בת זוג שמתגוררים באופן קבוע בנפרד ולמעט ילד שהתייתם מהוריו או מאחד מהם",
+      "confidence": "high"
+    },
+    {
+      "id": "pt-oleh-prospective-resident",
+      "claim": "Section 9(c1c) (סעיף 9(ג1ג)): an Israeli resident includes one who becomes a first-time Israeli resident or a veteran returning resident within two years of the purchase, so an oleh who signs before aliyah is tested as a resident for the single-apartment brackets",
+      "claim_type": "feature",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T16:00:00Z",
+      "raw_snippet": "לרבות מי שבתוך שנתיים מיום רכישת הדירה היה לתושב ישראל לראשונה או לתושב חוזר ותיק",
+      "confidence": "high"
+    },
+    {
+      "id": "oleh-reg12-window",
+      "claim": "Regulation 12(b): the oleh purchase must fall in the period that starts one year before first entry to Israel and ends 7 years after it, mandatory service not counted",
+      "claim_type": "date",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T16:00:00Z",
+      "raw_snippet": "ובלבד שרכש אותה העולה תוך תקופה המתחילה שנה אחת לפני שנכנס לישראל לראשונה",
+      "confidence": "high"
+    },
+    {
+      "id": "oleh-reg12a-offplan",
+      "claim": "Regulation 12A: for an apartment bought off plan, the construction period is not counted, up to three years from the purchase to first entry, if the aliyah approval was given within a year of the purchase",
+      "claim_type": "date",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T16:00:00Z",
+      "raw_snippet": "ובלבד שלא יחלפו יותר משלוש שנים ממועד רכישת הדירה ועד שנכנס לישראל לראשונה",
+      "confidence": "high"
+    },
+    {
+      "id": "oleh-kz-resident",
+      "claim": "Kol Zchut, oleh single apartment: the apartment of one who became an Israeli resident within two years of the purchase counts as a single apartment",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%A2%D7%95%D7%9C%D7%99%D7%9D",
+      "source_fetched_at": "2026-12-08T16:00:00Z",
+      "raw_snippet": "או של מי שהפך להיות תושב ישראל בתוך שנתיים מרכישת הדירה",
+      "confidence": "high"
+    },
+    {
+      "id": "reg11-groups",
+      "claim": "Regulation 11 (תקנה 11): the 0.5% purchase tax, and the 0% / 0.5% single-apartment brackets up to 2,500,000 ILS, apply to the disabled, the blind, hostile-action victims and bereaved families of fallen soldiers",
+      "claim_type": "feature",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "מכירת זכות במקרקעין לנכה, לעיוור, לנפגע או לבן משפחה של חייל שנספה במערכה לשם שיכונם חייבת במס רכישה בשיעור של 0.5%",
+      "confidence": "high"
+    },
+    {
+      "id": "reg11-twice",
+      "claim": "Regulation 11 relief is given to one person twice only",
+      "claim_type": "feature",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "לא יינתן לאדם אחד אלא שתי פעמים בלבד",
+      "confidence": "high"
+    },
+    {
+      "id": "reg11-nifga-bereaved",
+      "claim": "Regulation 11: a hostile-action victim includes the bereaved family of one who died of the hostile action",
+      "claim_type": "feature",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "ואם נפטר הנפגע כתוצאה מפעולת האיבה",
+      "confidence": "high"
+    },
+    {
+      "id": "kz-bereaved-idf",
+      "claim": "Bereaved families of fallen soldiers and security forces pay reduced purchase tax (0.5%) on a home to live in",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%91%D7%A0%D7%99_%D7%9E%D7%A9%D7%A4%D7%97%D7%94_%D7%A9%D7%9B%D7%95%D7%9C%D7%99%D7%9D_%D7%A9%D7%9C_%D7%97%D7%9C%D7%9C%D7%99_%D7%A6%D7%94%22%D7%9C_%D7%95%D7%9B%D7%95%D7%97%D7%95%D7%AA_%D7%94%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "וכוחות הביטחון זכאים לתשלום מס רכישה מופחת (0.5% בלבד) בקניית דירה למגוריהם",
+      "confidence": "high"
+    },
+    {
+      "id": "kz-bereaved-idf-rates",
+      "claim": "Bereaved families of fallen soldiers and security forces: single apartment up to 2,500,000 ILS, 0% up to 1,978,745 and 0.5% on the rest",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%91%D7%A0%D7%99_%D7%9E%D7%A9%D7%A4%D7%97%D7%94_%D7%A9%D7%9B%D7%95%D7%9C%D7%99%D7%9D_%D7%A9%D7%9C_%D7%97%D7%9C%D7%9C%D7%99_%D7%A6%D7%94%22%D7%9C_%D7%95%D7%9B%D7%95%D7%97%D7%95%D7%AA_%D7%94%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "על חלק השווי שעד 1,978,745 ₪ לא ישולם מס רכישה",
+      "confidence": "high"
+    },
+    {
+      "id": "kz-bereaved-idf-other",
+      "claim": "Bereaved families of fallen soldiers and security forces: a non-single apartment, or one above 2,500,000 ILS, pays 0.5% of the whole value",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%91%D7%A0%D7%99_%D7%9E%D7%A9%D7%A4%D7%97%D7%94_%D7%A9%D7%9B%D7%95%D7%9C%D7%99%D7%9D_%D7%A9%D7%9C_%D7%97%D7%9C%D7%9C%D7%99_%D7%A6%D7%94%22%D7%9C_%D7%95%D7%9B%D7%95%D7%97%D7%95%D7%AA_%D7%94%D7%91%D7%99%D7%98%D7%97%D7%95%D7%9F",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "הזכאות היא לתשלום מס רכישה מופחת בשיעור 0.5% בלבד מערך הדירה",
+      "confidence": "high"
+    },
+    {
+      "id": "kz-bereaved-hostile",
+      "claim": "Bereaved families of hostile-action victims pay reduced purchase tax of 0.5% on a home to live in",
+      "claim_type": "feature",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%91%D7%A0%D7%99_%D7%9E%D7%A9%D7%A4%D7%97%D7%94_%D7%A9%D7%9C_%D7%97%D7%9C%D7%9C_%D7%A4%D7%A2%D7%95%D7%9C%D7%AA_%D7%90%D7%99%D7%91%D7%94",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "בני משפחה של חללי פעולת איבה, שרוכשים דירה למגוריהם, זכאים לתשלום מס רכישה מופחת בשיעור 0.5% בלבד משווי הדירה",
+      "confidence": "high"
+    },
+    {
+      "id": "kz-bereaved-hostile-rates",
+      "claim": "Bereaved families of hostile-action victims: single apartment up to 2,500,000 ILS, 0% up to 1,978,745 and 0.5% on the rest",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%91%D7%A0%D7%99_%D7%9E%D7%A9%D7%A4%D7%97%D7%94_%D7%A9%D7%9C_%D7%97%D7%9C%D7%9C_%D7%A4%D7%A2%D7%95%D7%9C%D7%AA_%D7%90%D7%99%D7%91%D7%94",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "על חלק השווי שעד 1,978,745 ₪ לא ישולם מס רכישה",
+      "confidence": "high"
+    },
+    {
+      "id": "kz-bereaved-hostile-other",
+      "claim": "Bereaved families of hostile-action victims: a non-single apartment, or one above 2,500,000 ILS, pays 0.5% of the whole value",
+      "claim_type": "percentage",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%A0%D7%97%D7%94_%D7%91%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94_%D7%9C%D7%91%D7%A0%D7%99_%D7%9E%D7%A9%D7%A4%D7%97%D7%94_%D7%A9%D7%9C_%D7%97%D7%9C%D7%9C_%D7%A4%D7%A2%D7%95%D7%9C%D7%AA_%D7%90%D7%99%D7%91%D7%94",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "הזכאות היא לתשלום מס רכישה מופחת בשיעור 0.5% בלבד מערך הדירה",
+      "confidence": "high"
+    },
+    {
+      "id": "surtax-home",
+      "claim": "Income Tax Ordinance section 121B(e) (סעיף 121ב(ה)): the gain on a home sale counts toward surtax only if the sale value exceeds 5,385,285 ILS (2025 and 2026)",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "רק אם שווי מכירתה עולה על 5,385,285 שקלים חדשים",
+      "confidence": "high"
+    },
+    {
+      "id": "surtax-not-exempt",
+      "claim": "Section 121B(e): an exempt home sale is not counted toward surtax",
+      "claim_type": "feature",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "והמכירה אינה פטורה ממס לפי כל דין",
+      "confidence": "high"
+    },
+    {
+      "id": "surtax-inflationary",
+      "claim": "Section 121B(e): taxable income for surtax excludes the inflationary amount under section 47 and includes the betterment gain",
+      "claim_type": "feature",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "וסכום אינפלציוני כהגדרתו בסעיף 47 לחוק מיסוי מקרקעין, ולרבות שבח",
+      "confidence": "high"
+    },
+    {
+      "id": "surtax-rates",
+      "claim": "Section 121B(a): surtax of 3% on taxable income above the yearly threshold",
+      "claim_type": "percentage",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "ראו לעיל), בשיעור של 3%",
+      "confidence": "high"
+    },
+    {
+      "id": "surtax-capital",
+      "claim": "Section 121B(a1): a further 2% on taxable capital income above the threshold",
+      "claim_type": "percentage",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "source_fetched_at": "2026-12-08T17:00:00Z",
+      "raw_snippet": "יהיה חייב במס נוסף על חלק הכנסתו החייבת ממקורות הוניים העולה על הסכום האמור, בשיעור של 2%",
+      "confidence": "high"
+    },
+    {
+      "id": "ex-49a-foreign",
+      "claim": "Section 49A(a) (סעיף 49א(א)): a foreign-resident seller is treated as owning a home in his country of residence until he produces a certificate from that country's tax authorities that he owns none",
+      "claim_type": "feature",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T18:00:00Z",
+      "raw_snippet": "יראו תושב חוץ כמי שיש לו דירת מגורים במדינה שבה הוא תושב, כל עוד לא המציא אישור משלטונות המס באותה מדינה כי אין לו דירה כאמור",
+      "confidence": "high"
+    },
+    {
+      "id": "reg1-19",
+      "claim": "Regulation 1: IDF or Nazi-war disabled qualify at a permanent degree of at least 19%",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T18:00:00Z",
+      "raw_snippet": "שדרגת נכותו לצמיתות כפי שנקבעה לו על פי אחד מהחוקים האמורים, אינה פחותה מ־19%",
+      "confidence": "high"
+    },
+    {
+      "id": "reg1-nazi-50",
+      "claim": "Regulation 1: Nazi-persecution disabled qualify at 50% and receiving benefits from the state",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T18:00:00Z",
+      "raw_snippet": "אינה פחותה מ־50% והוא זכאי לתגמולים מאוצר המדינה",
+      "confidence": "high"
+    },
+    {
+      "id": "reg1-work-50",
+      "claim": "Regulation 1: work-injury disabled qualify with a National Insurance pension or grant",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T18:00:00Z",
+      "raw_snippet": "נכה תאונת עבודה כמשמעותו",
+      "confidence": "high"
+    },
+    {
+      "id": "reg1-bl-75",
+      "claim": "Regulation 1: National Insurance general disability qualifies at 75% incapacity to earn a living",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T18:00:00Z",
+      "raw_snippet": "דרגת אי־כושר להשתכר כדי מחייתו בשיעור של 75% לפחות",
+      "confidence": "high"
+    },
+    {
+      "id": "reg1-road-50",
+      "claim": "Regulation 1: road-accident disabled qualify at a permanent degree of at least 50%",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T18:00:00Z",
+      "raw_snippet": "נכה תאונת דרכים שנקבעה לו לצמיתות, נכות שאינה פחותה מ־50%",
+      "confidence": "high"
+    },
+    {
+      "id": "reg1-para-50",
+      "claim": "Regulation 1: paralysis or amputation qualifies at a permanent degree of at least 50%",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T18:00:00Z",
+      "raw_snippet": "נכה משיתוק או קטוע יד או רגל שאחוז נכותו לצמיתות כתוצאה מפגימות אלה אינה פחותה מ־50%",
+      "confidence": "high"
+    },
+    {
+      "id": "reg1-100",
+      "claim": "Regulation 1: otherwise a permanent degree of 100%, or 90% across several organs by the special calculation",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T18:00:00Z",
+      "raw_snippet": "נכה שנקבעה לו נכות לצמיתות של 100% או נכות של 90% לפחות מחמת שלקה באיברים שונים",
+      "confidence": "high"
+    },
+    {
+      "id": "reg1-nifga-19",
+      "claim": "Regulation 1: a hostile-action victim qualifies at a permanent degree of at least 19%",
+      "claim_type": "threshold",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T18:00:00Z",
+      "raw_snippet": "אינו פחות מ־19%, ואם נפטר הנפגע כתוצאה מפעולת האיבה",
+      "confidence": "high"
+    },
+    {
+      "id": "reg1-bereaved",
+      "claim": "Regulation 1: a bereaved family member must be entitled to benefits, including parents and widow not entitled by age or income, and orphans up to age 50",
+      "claim_type": "feature",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T18:00:00Z",
+      "raw_snippet": "הזכאי לתגמולים, לרבות הורה של נספה ואלמנתו שאינם זכאים לתגמולים מחמת גילם או שיעורי הכנסותיהם ויתום עד גיל 50",
+      "confidence": "high"
+    },
+    {
+      "id": "oleh-once-reg",
+      "claim": "Regulations 12(d) and 12A(b): the oleh relief is given once only",
+      "claim_type": "feature",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%99%D7%A1%D7%95%D7%99_%D7%9E%D7%A7%D7%A8%D7%A7%D7%A2%D7%99%D7%9F_(%D7%A9%D7%91%D7%97_%D7%95%D7%A8%D7%9B%D7%99%D7%A9%D7%94)_(%D7%9E%D7%A1_%D7%A8%D7%9B%D7%99%D7%A9%D7%94)",
+      "source_fetched_at": "2026-12-08T18:00:00Z",
+      "raw_snippet": "חיוב במס רכישה לפי תקנה זו לא יינתן לעולה אלא פעם אחת",
+      "confidence": "high"
+    }
+  ]
+}

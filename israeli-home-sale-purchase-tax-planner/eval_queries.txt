@@ -1,0 +1,50 @@
+# Eval queries for israeli-home-sale-purchase-tax-planner (admin-creator Phases 2.7 + 2.8)
+# Format: one query per line under its section. Edge lines carry the expected routing after " => ".
+# Split: 70/30 per section, random.Random(20261208) shuffle; see optimization-log.json.
+
+# Positive (should trigger)
+P01 | אנחנו מוכרים דירה בחולון שקנינו ב-2012 וקונים דירה ברמת גן ב-4.8 מיליון. כדאי לחתום קודם על המכירה או על הקנייה, ומה יהיה מס השבח ומס הרכישה בכל מקרה?
+P02 | We bought a new apartment in January 2027 and haven't sold our old one yet. What is the last day we can sell it and still pay single-apartment purchase tax?
+P03 | קנינו דירה מקבלן שתימסר ב-2028 ויש לנו דירה קיימת. עד מתי צריך למכור את הישנה ומה קורה למס השבח עליה?
+P04 | Our old flat will sell for 6.2 million, above the exemption ceiling. Compare selling first versus buying first and show the betterment tax on the part above the ceiling.
+P05 | אשתי ירשה 40% מדירה של ההורים. אנחנו מוכרים את הדירה שלנו וקונים חדשה, האם נקבל פטור ממס שבח ואיזה מס רכישה נשלם?
+P06 | Help me build a deadline calendar and a question list for our lawyer: we sign the sale on 5 January and the purchase on 1 February.
+P07 | מכרנו את הדירה שלנו לפני שלושה חודשים בפטור, ועכשיו קונים דירה ב-3.2 מיליון. כמה מס רכישה נשלם?
+P08 | We've owned our apartment for only 14 months and want to sell it and buy a bigger one. Is the sale still exempt from mas shevach?
+P09 | לבן שלנו בן ה-15 יש חלק בדירה שסבתא רשמה על שמו. אנחנו מחליפים דירה, האם החלק שלו פוגע בפטור על המכירה?
+P10 | We sold an apartment two years ago with the single-apartment exemption. Now we're selling the current one to upgrade. Is this sale tax-free too?
+P11 | משפרי דיור: כמה זמן יש לי למכור את הדירה הקודמת אחרי שקניתי דירה חדשה ב-2026?
+P12 | How is betterment tax split under the linear method for a flat we bought in 1998 and are now selling to buy a larger one?
+P13 | מה עדיף מבחינת מסים, לחתום על המכירה ועל הקנייה באותו יום או לקנות קודם ולמכור אחר כך?
+P14 | We're upgrading from a 3-room to a 5-room flat in Modiin. Will we pay the additional-apartment purchase tax if the old one hasn't sold yet?
+P15 | תעשה לי טבלה של מס שבח ומס רכישה בשלושה תרחישים: מוכרים קודם, קונים קודם, או באותו יום.
+P16 | Old flat bought for 1.1M in 2009, selling for 3.4M, buying the new one for 4M, CPI ratio 1.62. What betterment and purchase tax do we face?
+P17 | ההורים העבירו לנו דירה במתנה לפני חמש שנים, ואנחנו רוצים למכור אותה ולקנות דירה גדולה יותר. מה עם תקופת הצינון ומס השבח?
+P18 | We made aliyah four years ago, own one flat, and are selling it and buying another. Which purchase tax track applies to the new one?
+P19 | האם תקרת הפטור לדירה יחידה חלה עלינו? אנחנו מוכרים ב-5.8 מיליון וקונים ב-7 מיליון.
+P20 | What tax questions should I bring to our real estate lawyer before we sign the sale of our home and the purchase of the next one?
+P21 | מה הדדליין האחרון למכירת הדירה הישנה כדי לקבל בחזרה את ההפרש במס הרכישה על הדירה החדשה?
+P22 | We sold our apartment last month and haven't bought yet. How long do we have to buy the next one and still get the single-apartment purchase tax rate?
+
+# Negative (should NOT trigger)
+N01 | כמה שווה הדירה שלי בגבעתיים לפי עסקאות באזור?
+N02 | What are the steps to buy an apartment in Israel, mortgage approval, lawyer, Tabu registration?
+N03 | Our company owns three commercial units; how is betterment tax computed when the company sells one?
+N04 | איזה תמהיל משכנתא הכי משתלם לדירה החדשה שלנו, פריים או קבועה לא צמודה?
+N05 | We need a bridging loan between selling our flat and buying the next one. Which bank gives the best terms?
+N06 | אבא נפטר והשאיר דירה לשלושה אחים. איך מחלקים אותה בינינו ומי מהאחים צריך לקנות את החלק של האחרים?
+N07 | How do we get a succession order for mom's apartment so the heirs can register it?
+N08 | היזם בפינוי בינוי מציע לנו דירה חדשה תמורת הישנה. האם חייבים לחתום ומה מגיע לנו לפי החוק?
+N09 | I'm a returning resident after 12 years abroad. How should I plan the tax on my foreign income and the flat I rent out in London?
+N10 | מה כתוב בנסח הטאבו הזה? יש עליו הערת אזהרה ומשכנתא, והדירה עוד לא שלי.
+N11 | עברנו לדירה החדשה בפתח תקווה, איך מבקשים הנחה בארנונה ומה התעריף למטר?
+N12 | Instead of selling our old apartment we'll rent it out. Which tax track is better for the rent, 10% or the exemption?
+N13 | איך מדווחים על הכנסה משכר דירה בדוח השנתי?
+
+# Edge (ambiguous; expected routing after =>)
+E01 | I sold an apartment with the single-apartment exemption 10 months ago and now want to sell another and buy a bigger one. Do I get the exemption again? => TRIGGER (prior exempt sale inside a sell-and-buy)
+E02 | קיבלנו את הדירה במתנה מההורים לפני שנתיים ולא גרנו בה. אם נמכור אותה עכשיו ונקנה דירה אחרת, מה המצב? => TRIGGER (gift cooling inside a sell-and-buy)
+E03 | הוועדה המקומית שלחה לנו דרישת היטל השבחה לקראת מכירת הדירה. אפשר לערער על הסכום? => NO TRIGGER (betterment levy belongs to israeli-property-appraisal, not mas shevach)
+E04 | We're buying our first apartment; we don't own anything and aren't selling. How much purchase tax will we pay? => NO TRIGGER (no sale, nothing interacts)
+E05 | We own two apartments, are selling one and buying a third. Which order of deals keeps the tax lowest? => TRIGGER (the skill reports that no order fixes the additional-apartment track)
+E06 | I inherited my father's apartment as the sole heir. I want to sell it and buy a new home for us. What about betterment tax? => TRIGGER (sell-and-buy; the skill flags the inherited route as a lawyer question)

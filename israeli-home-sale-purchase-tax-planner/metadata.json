@@ -1,0 +1,29 @@
+{
+  "display_name": {
+    "he": "מתכנן מס למכירת דירה וקניית דירה",
+    "en": "Home Sale and Purchase Tax Planner"
+  },
+  "display_description": {
+    "he": "אינו ייעוץ מס ואינו הצהרה שהוגשה. מתכנן את מס השבח ומס הרכישה כשמשפחה מוכרת דירה אחת וקונה אחרת. מקבל את הנתונים שלכם על שתי העסקאות ואת רשימת כל הדירות של המשפחה (כולל חלקים, בן או בת זוג וילדים קטינים), בודק את הפטור לדירה יחידה (18 חודשי החזקה, מכירה פטורה קודמת, חלון משפרי דיור, צינון במתנה, תקרת הפטור), מחשב לינאריות לפי יחס המדד שלכם ואת מסלול מס הרכישה (דירה יחידה, משפרי דיור או דירה נוספת), ומציב זה לצד זה קודם מוכרים, קודם קונים ובאותו יום, עם לוח מועדים ורשימת שאלות ומסמכים לעורך הדין של העסקה. מתי להשתמש: כשמתלבטים אם למכור קודם או לקנות קודם, כשרוצים לדעת עד מתי צריך למכור את הדירה הישנה, או כמה יעלו שני המסים בעסקאות שלכם. למה זה חשוב: שני הפטורים משפיעים זה על זה, וחלון שהוחמץ עולה בשיעור של דירה נוספת ולפעמים גם במס שבח מלא. ההצהרות מוגשות על ידי עורך הדין; זה גיליון תכנון בלבד. לא מיועד להערכת שווי דירה או להיטל השבחה (לזה יש את israeli-property-appraisal), לשאלות כלליות על תהליך קניית דירה (israeli-real-estate), למשכנתאות והלוואות (israeli-mortgage-comparator), לקריאת נסח טאבו, לחלוקת ירושה או לצו ירושה, להתחדשות עירונית, לתכנון מס של תושב חוזר, לארנונה, למס על הכנסה משכירות, או לנכסים מסחריים, תיק השקעות או נכס של חברה.",
+    "en": "Not tax advice and not a filed declaration. Plans betterment tax and purchase tax when a household sells one apartment and buys another. It takes your own figures for both deals and the family's full apartment list (including shares, spouse and minor children), checks the single-apartment exemption (18-month holding, prior exempt sale, replacement window, gift cooling, exemption ceiling), computes the linear split from your CPI ratio and the purchase-tax track (single apartment, replacement relief or additional apartment), and sets sell-first, buy-first and same-day side by side with a deadline calendar and a list of questions and documents for the deal lawyer. Use when you are deciding whether to sell or buy first, need the last day to sell the old home, or want both taxes on your own deals. Why it matters: the two exemptions depend on each other, and a missed window costs the additional-apartment rate and sometimes full betterment tax. The lawyer files the declarations; this is a planning sheet only. Not for property valuation or a betterment levy (use israeli-property-appraisal), the general buying process (israeli-real-estate), mortgages or loans (israeli-mortgage-comparator), reading a Tabu extract, dividing an inheritance or a succession order, urban renewal, a returning resident's tax plan, arnona, tax on rental income, or commercial, investment-only or company-held property."
+  },
+  "tags": {
+    "he": ["מס שבח", "מס רכישה", "משפרי דיור", "דירה יחידה", "נדל\"ן", "מיסוי מקרקעין"],
+    "en": ["betterment-tax", "purchase-tax", "home-upgrade", "single-apartment", "real-estate", "property-tax"]
+  },
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "tax-and-finance",
+  "supported_agents": ["claude-code","cursor","github-copilot","windsurf","opencode","codex","openclaw","antigravity","gemini-cli","grok-build","chatgpt","claude-ai","claude-desktop","manus","gemini-spark","grok"],
+  "openclaw": true,
+  "requires_filesystem": false,
+  "volatility": "legislative",
+  "authoritative_sources": [
+    "https://www.gov.il/BlobFolder/generalpage/guide-for-seller-right-in-land/he/Guides_knowrightinland_2026.pdf",
+    "https://www.gov.il/BlobFolder/policy/inst-01-2025-3/he/realestate_inst-01-2025-3.pdf",
+    "https://www.gov.il/BlobFolder/policy/inst-02-2026-1/he/realestate_inst-02-2026.pdf",
+    "https://www.gov.il/he/pages/pa281026-1",
+    "https://www.kolzchut.org.il/he/חישוב_מס_רכישה"
+  ],
+  "domain_checklist_version": 1
+}
