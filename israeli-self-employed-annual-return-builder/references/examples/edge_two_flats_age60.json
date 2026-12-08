@@ -1,0 +1,16 @@
+{
+  "tax_year": 2025,
+  "sex": "male",
+  "age_60_or_over": true,
+  "business_income": 150000,
+  "business_turnover": 190000,
+  "vat_status": "murshe",
+  "pension_self_deposits": 9000,
+  "btl_paid_on_business": 14000,
+  "advances_paid": 9000,
+  "rentals": [
+    {"name": "Flat A", "monthly_rent": 5500, "months": 12, "expenses_annual": 4000, "depreciation_annual": 15000},
+    {"name": "Flat B", "monthly_rent": 3500, "months": 12, "expenses_annual": 3000, "depreciation_annual": 9000}
+  ],
+  "rental_10pct_paid": 0
+}

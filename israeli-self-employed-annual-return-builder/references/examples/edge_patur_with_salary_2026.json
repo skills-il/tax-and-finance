@@ -1,0 +1,19 @@
+{
+  "tax_year": 2026,
+  "sex": "female",
+  "child_column": "mother",
+  "children": [{"birth_year": 2026}],
+  "discharged_soldier": {"discharge_year": 2024, "discharge_month": 8, "full_service": true},
+  "vat_status": "patur",
+  "business_turnover": 131000,
+  "business_income": 95000,
+  "salary": 84000,
+  "forms_106": [{"employer": "A", "gross": 84000, "tax": 2100}],
+  "tax_withheld_106": 2100,
+  "insured_salary": 84000,
+  "employee_pension_deposits": 5040,
+  "employer_pension_deposits": 5460,
+  "pension_self_deposits": 6000,
+  "btl_paid_on_business": 9000,
+  "advances_paid": 0
+}

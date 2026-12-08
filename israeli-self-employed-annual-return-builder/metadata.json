@@ -1,0 +1,63 @@
+{
+  "display_name": {
+    "he": "בונה הדוח השנתי לעצמאים",
+    "en": "Self-Employed Annual Return Builder"
+  },
+  "display_description": {
+    "he": "אינו ייעוץ מס ואינו דוח שהוגש. מכין לעצמאי את הדוח השנתי (טופס 1301) מהמסמכים שלו: דוח רווח והפסד או ייצוא מתוכנת החשבוניות, טופסי 106 ו-867, אישורי פנסיה, קרן השתלמות וביטוח לאומי, קבלות על תרומות, שכר דירה ומקדמות. הסקיל מוצא אילו מסמכים חסרים, משבץ כל סכום בשורה ובקוד השדה שלו בטופס, משווה בין פטור, מסלול 10% ומסלול רגיל על השכרת דירה, ומריץ סקריפט אופליין שמחשב נקודות זיכוי, מדרגות, ניכוי וזיכוי על פנסיה וקרן השתלמות, ניכוי ביטוח לאומי וזיכוי תרומות, ומוריד מס שנוכה ומקדמות עד יתרה משוערת לתשלום או להחזר, עם כל שורת חשבון. בסוף מקבלים דף מילוי, רשימת מסמכים חסרים ושאלות לרואה החשבון. מתי להשתמש: עוסק פטור או מורשה, אולי גם שכיר או משכיר דירה, שמכין בעצמו את הדוח לשנת 2025 או 2026. למה זה חשוב: החלוקה בין ניכוי לזיכוי בפנסיה ובחירת מסלול השכירות יכולות להזיז אלפי שקלים, ובטופס עצמו אין הסבר איפה כל מספר שלכם נכנס. לא מיועד לשאלות כלליות על טפסי מס (israeli-tax-returns), להחזר מס לשכירים בלבד בטופס 135 (israeli-employee-tax-refund), לדוחות מע\"מ (israeli-vat-reporting), לדוחות של חברות (טופס 1214), לחישוב שכר, לתיאום מס בין שני משלמים, למעקב אחרי מועדי הגשה, לפתיחת עסק או לבחירה בין עוסק פטור למורשה, לרווחי הון מניירות ערך או מקריפטו, להכנסה מחו\"ל או למס בארה\"ב, להשכרה לטווח קצר כמו Airbnb, או למס על מכירה או קנייה של דירה.",
+    "en": "Not tax advice and not a filed return. Prepares a self-employed person's annual return (Form 1301) from their own documents: the P&L or invoicing-app export, Forms 106 and 867, pension, keren hishtalmut and Bituach Leumi certificates, donation receipts, rent and advances paid. It finds which documents are missing, places every figure on its line and field code, compares the exemption, 10% and regular rental tracks, and runs an offline script for credit points, brackets, the pension and keren deduction and credit, the Bituach Leumi deduction and the donations credit, then subtracts withholding and advances to reach an estimated balance due or refund, with every line of arithmetic. You get a fill sheet, a missing-documents list and questions for your accountant. Use when an osek patur or osek murshe, maybe also salaried or a landlord, prepares their own 2025 or 2026 return. Why it matters: the pension split and the rental track can move the result by thousands, and the form never says where your own numbers go. Not for general tax-form questions (israeli-tax-returns), salaried-only refunds via Form 135 (israeli-employee-tax-refund), VAT reports (israeli-vat-reporting), company returns (Form 1214), payroll, tax coordination between two payers, tracking filing deadlines, opening a business or choosing osek patur or murshe, capital gains on securities or crypto, foreign income or US tax, Airbnb and other short-term rentals, or tax on selling or buying a home."
+  },
+  "tags": {
+    "he": [
+      "דוח שנתי",
+      "עצמאים",
+      "טופס 1301",
+      "מס הכנסה",
+      "החזר מס",
+      "השכרת דירה"
+    ],
+    "en": [
+      "annual-return",
+      "self-employed",
+      "form-1301",
+      "income-tax",
+      "tax-refund",
+      "rental-income"
+    ]
+  },
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "tax-and-finance",
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "github-copilot",
+    "windsurf",
+    "opencode",
+    "codex",
+    "openclaw",
+    "antigravity",
+    "gemini-cli",
+    "grok-build",
+    "chatgpt",
+    "claude-ai",
+    "claude-desktop",
+    "manus",
+    "gemini-spark",
+    "grok"
+  ],
+  "openclaw": true,
+  "requires_filesystem": false,
+  "volatility": "legislative",
+  "authoritative_sources": [
+    "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+    "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+    "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+    "https://www.gov.il/he/service/reporting-and-payment-2025-annual-tax-report-for-individuals",
+    "https://he.wikisource.org/wiki/פקודת_מס_הכנסה",
+    "https://www.kolzchut.org.il/he/ניכוי_מס_הכנסה_מדמי_שכירות_של_דירה_למגורים",
+    "https://www.kolzchut.org.il/he/הטבות_במס_הכנסה_בגין_הפקדות_עצמאיות_לביטוח_פנסיוני",
+    "https://www.kolzchut.org.il/he/עוסק_פטור"
+  ],
+  "domain_checklist_version": 1
+}

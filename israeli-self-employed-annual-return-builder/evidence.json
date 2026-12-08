@@ -1,0 +1,1761 @@
+{
+  "skill_slug": "israeli-self-employed-annual-return-builder",
+  "schemaVersion": "1.0",
+  "generated_at": "2026-12-08T14:00:00Z",
+  "claims": [
+    {
+      "claim_id": "brackets-2025-1",
+      "claim": "2025 income tax brackets on personal-exertion income: 10% up to 84,120 NIS, 14% to 120,720, 20% to 193,800, 31% to 269,280, 35% to 560,280, 47% on every additional shekel (2025 yearly deductions booklet). (quote 1 of 6)",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "10% עד84,120 -",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "brackets-2025-2",
+      "claim": "2025 income tax brackets on personal-exertion income: 10% up to 84,120 NIS, 14% to 120,720, 20% to 193,800, 31% to 269,280, 35% to 560,280, 47% on every additional shekel (2025 yearly deductions booklet). (quote 2 of 6)",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "14% 120,720 עד- מ84,121 -",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "brackets-2025-3",
+      "claim": "2025 income tax brackets on personal-exertion income: 10% up to 84,120 NIS, 14% to 120,720, 20% to 193,800, 31% to 269,280, 35% to 560,280, 47% on every additional shekel (2025 yearly deductions booklet). (quote 3 of 6)",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "20% 193,800 עד- מ120,721 -",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "brackets-2025-4",
+      "claim": "2025 income tax brackets on personal-exertion income: 10% up to 84,120 NIS, 14% to 120,720, 20% to 193,800, 31% to 269,280, 35% to 560,280, 47% on every additional shekel (2025 yearly deductions booklet). (quote 4 of 6)",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "31% 269,280 עד- מ193,801 -",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "brackets-2025-5",
+      "claim": "2025 income tax brackets on personal-exertion income: 10% up to 84,120 NIS, 14% to 120,720, 20% to 193,800, 31% to 269,280, 35% to 560,280, 47% on every additional shekel (2025 yearly deductions booklet). (quote 5 of 6)",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "35% 560,280 עד- מ269,281 -",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "brackets-2025-6",
+      "claim": "2025 income tax brackets on personal-exertion income: 10% up to 84,120 NIS, 14% to 120,720, 20% to 193,800, 31% to 269,280, 35% to 560,280, 47% on every additional shekel (2025 yearly deductions booklet). (quote 6 of 6)",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "47% מכל שקל נוסף",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "brackets-2026-20",
+      "claim": "2026: the 20% bracket now runs from 120,721 NIS to 228,000 NIS (Economic Efficiency Law published 31.3.2026, applied from 1.1.2026).",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "raw_snippet": ".1על כל שקל חדש מ 120,721 -ש\"ח עד 228,000ש\"ח - יחול שיעור מס . 20%",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "brackets-2026-31",
+      "claim": "2026: the 31% bracket runs from 228,001 NIS to 301,200 NIS.",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "raw_snippet": ".2על כל שקל חדש מ 228,001 -ש\"ח עד 301,200ש\"ח - יחול שיעור מס . 31%",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "brackets-2026-law-1",
+      "claim": "The 2026 monthly booklet was republished after the Economic Efficiency Law was published on 31.3.2026, which widened the brackets (chapter 3). (quote 1 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "raw_snippet": "חוברת זו מפורסמת בשנית וזאת לאחר שב 31.3.2026 -פורסם חוק ההתייעלות הכלכלית",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "brackets-2026-law-2",
+      "claim": "The 2026 monthly booklet was republished after the Economic Efficiency Law was published on 31.3.2026, which widened the brackets (chapter 3). (quote 2 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "raw_snippet": "א .חוק ההתייעלות הכלכלית - 2026פרק ג' :ריווח מדרגות מס הכנסה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "credit-point-2025",
+      "claim": "Credit point value 2025: 2,904 NIS a year.",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "לשנה 2,904 נקודת זיכוי 33א",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "credit-point-2026",
+      "claim": "Credit point value 2026: 242 NIS a month (2,904 NIS a year).",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "raw_snippet": "לחודש 242 נקודת זיכוי 33א",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "surtax",
+      "claim": "Surtax (Section 121B, סעיף 121ב): 3% on the part of taxable income above 721,560 NIS, 2024-2027.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "בשנים 2024-2027, 721,560 ש״ח) , יהיה חייב במס נוסף על חלק הכנסתו החייבת העולה על 640,000 שקלים חדשים (נקוב לשנת 2017; ראו לעיל) , בשיעור של 3%.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "surtax-booklet",
+      "claim": "2025 booklet: an individual whose taxable income in the tax year exceeded 721,560 NIS is liable to the surtax under section 121B.",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "על פי סעיף 121ב לפקודה ,יחיד אשר הכנסתו החייבת בשנת המס עלתה על ₪ 721,560",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47-q1-q2-1",
+      "claim": "Section 47(a)(1) (סעיף 47): qualifying income ceiling 116,400 NIS for an individual with work income only and 164,400 NIS for an individual with no work income, 2024-2027. (quote 1 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "לגבי יחיד שהיתה לו רק הכנסת עבודה - עד לסכום של 84,000 שקלים חדשים לשנה (נקוב לשנת 2004; בשנת 2023, 112,800 ש״ח; בשנים 2024-2027, 116,400 ש״ח)",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47-q1-q2-2",
+      "claim": "Section 47(a)(1) (סעיף 47): qualifying income ceiling 116,400 NIS for an individual with work income only and 164,400 NIS for an individual with no work income, 2024-2027. (quote 2 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "לגבי יחיד שלא היתה לו הכנסת עבודה - עד לסכום של 118,800 שקלים חדשים לשנה (נקוב לשנת 2004; בשנת 2023, 159,600 ש״ח; בשנים 2024-2027, 164,400 ש״ח)",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "work-income-def",
+      "claim": "In the Ordinance \"work income\" (הכנסת עבודה) is income under section 2(2), i.e. salary, so business income counts as income that is not work income for Section 47.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "”הכנסת עבודה“ - הכנסה לפי סעיף 2(2) ;",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47-mutav-1",
+      "claim": "Section 47(a)(7): a \"mutav member\" is one for whom pension deposits in the year were at least 16% of the average wage: 24,069 NIS in 2024-2025 and 26,436 NIS in 2026. (quote 1 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "בסכום שלא פחת מ־16% מסך כל השכר הממוצע במשק באותה שנת מס",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47-mutav-2",
+      "claim": "Section 47(a)(7): a \"mutav member\" is one for whom pension deposits in the year were at least 16% of the average wage: 24,069 NIS in 2024-2025 and 26,436 NIS in 2026. (quote 2 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "בשנים 2024-2025, 24,069 ש״ח; בשנת 2026, 26,436 ש״ח",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47-mutav-booklets",
+      "claim": "Mutav threshold in the booklets: 24,069 NIS (2025), 26,436 NIS (2026).",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-monthly-deductions-booklet/he/generalInformation_income-tax-monthly-deductions-booklet_monthly-deductions-booklet-2026.pdf",
+      "raw_snippet": "לשנה 26,436 עמית מוטב (47א)()7",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47-mutav-2025-booklet-1",
+      "claim": "2025 booklet: mutav member 24,069 NIS a year; self-employed member income ceiling 116,400 NIS; additional income ceiling 291,000 NIS. (quote 1 of 3)",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "לשנה 24,069 עמית מוטב (47א)()7",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47-mutav-2025-booklet-2",
+      "claim": "2025 booklet: mutav member 24,069 NIS a year; self-employed member income ceiling 116,400 NIS; additional income ceiling 291,000 NIS. (quote 2 of 3)",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "לשנה 116,400 תקרת הכנסה לעמית עצמאי (47א)()3",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47-mutav-2025-booklet-3",
+      "claim": "2025 booklet: mutav member 24,069 NIS a year; self-employed member income ceiling 116,400 NIS; additional income ceiling 291,000 NIS. (quote 3 of 3)",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "לשנה 291,000 תקרת הכנסה נוספת (47א)()2()5",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47-b1-1",
+      "claim": "Section 47(b1): a mutav member deducts up to 11% of income as a self-employed member, plus 7% of additional income, and a further 4% for the part of deposits above 12% of additional income. (quote 1 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "בשל סכומים ששולמו כאמור - 11% מההכנסה לעמית עצמאי;",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47-b1-2",
+      "claim": "Section 47(b1): a mutav member deducts up to 11% of income as a self-employed member, plus 7% of additional income, and a further 4% for the part of deposits above 12% of additional income. (quote 2 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "בשל סכומים ששולמו כאמור ושבשלם לא הותר ניכוי לפי פסקה (1) - 7% מההכנסה הנוספת; ואולם אם הסכומים ששולמו כאמור עולים על 12% מהכנסתו הנוספת, יותר לו בשל החלק העולה על 12% כאמור, ניכוי נוסף שלא יעלה על 4% מההכנסה הנוספת",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47-b1-16",
+      "claim": "Section 47(b1)(2) ends with a limb barring the deduction for deposits that do not exceed 16% of the average wage.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "והכל בלבד שלא יינתן ניכוי לפי פסקה זו בשל סכומים שהופקדו בעד העמית המוטב שסכומם אינו עולה על 16% מהשכר הממוצע במשק.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47-b",
+      "claim": "Section 47(b): someone who is not a mutav member deducts up to 7% of qualifying income that is not work income, plus up to 4% for the part above 12%.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "7% מהכנסתו המזכה שאיננה הכנסת עבודה; ואולם אם שילם סכום העולה על 12% מהכנסתו כאמור, יותר לו, בשל החלק העולה על 12% כאמור, ניכוי נוסף עד ל־4% מאותה הכנסה;",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47-c",
+      "claim": "Section 47(c): an amount deducted under 47(b) or (b1) is not counted for the Section 45A credit.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "סכום שנוכה לפי סעיף קטן (ב) או (ב1) לא יובא בחשבון לצורך סעיף 45א .",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s45a-35",
+      "claim": "Section 45A(b) (סעיף 45א): a 35% credit on amounts paid to a pension fund.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "יחיד יזוכה ממס ב־35% מן הסכומים ששילמו הוא או בן זוגו בשנת המס לקופת גמל לקיצבה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s45a-d-1",
+      "claim": "Section 45A(d): for someone who is not a mutav member the credit base is the higher of 2,268 NIS (2024-2027) or the lower of the amounts paid and 5% of qualifying income (no work income) or 7% (with work income). (quote 1 of 3)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "בשנים 2024-2027, 2,268 ש״ח) ;",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s45a-d-2",
+      "claim": "Section 45A(d): for someone who is not a mutav member the credit base is the higher of 2,268 NIS (2024-2027) or the lower of the amounts paid and 5% of qualifying income (no work income) or 7% (with work income). (quote 2 of 3)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "לעניין יחיד שלא היתה לו בשנת המס הכנסת עבודה - 5% מהכנסתו המזכה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s45a-d-3",
+      "claim": "Section 45A(d): for someone who is not a mutav member the credit base is the higher of 2,268 NIS (2024-2027) or the lower of the amounts paid and 5% of qualifying income (no work income) or 7% (with work income). (quote 3 of 3)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "לעניין יחיד שהיתה לו בשנת המס הכנסת עבודה - 7% מהכנסתו המזכה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s45a-e",
+      "claim": "Section 45A(e)(2)(b)(1): a mutav member with no insured income gets the credit on up to 5% of taxable income up to twice the 47(a)(1)(1) amount (232,800 NIS).",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "לענין עמית מוטב שלא היתה לו בשנת המס הכנסה מבוטחת - 5% מהכנסתו החייבת עד לסכום השווה לפעמיים הסכום האמור בפסקה (1) להגדרה ”הכנסה מזכה“",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s45a-232800-1",
+      "claim": "2025 booklet: ceiling for the credit for insurance and pension payments 232,800 NIS; minimum amount 2,268 NIS. (quote 1 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "לשנה תקרת הסכום לזיכוי בעד דמי ביטוח ותגמולים 232,800",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s45a-232800-2",
+      "claim": "2025 booklet: ceiling for the credit for insurance and pension payments 232,800 NIS; minimum amount 2,268 NIS. (quote 2 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "לשנה תקרת הסכום לזיכוי בעד דמי ביטוח ותגמולים 45א(ד) 2,268",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s45a-f",
+      "claim": "Section 45A(f): someone who did not deduct disability insurance under 32(14)(b) gets a further 35% credit on self-employed pension deposits up to 0.5% of business income (not the 5% base), counted up to twice the 47(a)(1)(1) amount (232,800) minus insured income.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "יחיד שלא נוכו לו סכומים בעד רכישת ביטוח מועדף מפני אבדן כושר עבודה לפי סעיף 32(14)(ב) , יזוכה ממס בשיעור של 35% מן הסכומים שהפקיד לקופת גמל לקצבה בעבור עצמו כעמית עצמאי ולא זוכה בשלהם ממס לפי סעיף קטן (ב), עד לשיעור של 0.5% מהכנסתו מעסק או ממשלח יד",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "kz-selfpension-1",
+      "claim": "Kol-Zchut: deduction up to 11% of income and at most 25,608 NIS a year (2026); credit 35% on deposits up to 12,804 NIS for a mutav member; deduction and credit may be combined, deduction up to 11% and credit up to 5.5%. (quote 1 of 3)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%98%D7%91%D7%95%D7%AA_%D7%91%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%91%D7%92%D7%99%D7%9F_%D7%94%D7%A4%D7%A7%D7%93%D7%95%D7%AA_%D7%A2%D7%A6%D7%9E%D7%90%D7%99%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99",
+      "raw_snippet": "הטבה זו מוגבלת להפקדות של עד 11% מההכנסה אך לא יותר מ-25,608 ₪ בשנה, נכון לשנת 2026.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "kz-selfpension-2",
+      "claim": "Kol-Zchut: deduction up to 11% of income and at most 25,608 NIS a year (2026); credit 35% on deposits up to 12,804 NIS for a mutav member; deduction and credit may be combined, deduction up to 11% and credit up to 5.5%. (quote 2 of 3)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%98%D7%91%D7%95%D7%AA_%D7%91%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%91%D7%92%D7%99%D7%9F_%D7%94%D7%A4%D7%A7%D7%93%D7%95%D7%AA_%D7%A2%D7%A6%D7%9E%D7%90%D7%99%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99",
+      "raw_snippet": "בשיעור של 35% מסכום ההפקדה העצמאית ועד מקסימום הפקדות של 12,804 ₪ לשנה לעובד שהוא \"עמית מוטב\"",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "kz-selfpension-3",
+      "claim": "Kol-Zchut: deduction up to 11% of income and at most 25,608 NIS a year (2026); credit 35% on deposits up to 12,804 NIS for a mutav member; deduction and credit may be combined, deduction up to 11% and credit up to 5.5%. (quote 3 of 3)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%94%D7%98%D7%91%D7%95%D7%AA_%D7%91%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%91%D7%92%D7%99%D7%9F_%D7%94%D7%A4%D7%A7%D7%93%D7%95%D7%AA_%D7%A2%D7%A6%D7%9E%D7%90%D7%99%D7%95%D7%AA_%D7%9C%D7%91%D7%99%D7%98%D7%95%D7%97_%D7%A4%D7%A0%D7%A1%D7%99%D7%95%D7%A0%D7%99",
+      "raw_snippet": "המבוטח יכול לשלב בין ההטבות לפי בחירתו (הניכוי והזיכוי), ובלבד שהניכוי לא יעלה על 11% מסכום ההכנסות, והזיכוי לא יעלה על 5.5% ולא יותר מהתקרות לעיל.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s17-5a-1",
+      "claim": "Section 17(5a) (סעיף 17): keren hishtalmut deposits of the self-employed are deductible up to 4.5% of determining income, which is business income up to 293,397 NIS (2024-2027). (quote 1 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "סכומים ששילם יחיד לקרן השתלמות לעצמאים לא יעלו על 4.5% מהכנסתו הקובעת;",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s17-5a-2",
+      "claim": "Section 17(5a) (סעיף 17): keren hishtalmut deposits of the self-employed are deductible up to 4.5% of determining income, which is business income up to 293,397 NIS (2024-2027). (quote 2 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "”הכנסה קובעת“ - הכנסתו החייבת של היחיד מעסק או ממשלח יד, לפני הניכוי לפי פסקה זו, ועד לסכום של 156,000 שקלים חדשים בשנה (נקוב לשנת 1995; בשנת 2023, 283,905 ש״ח; בשנים 2024-2027, 293,397 ש״ח)",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "keren-booklet",
+      "claim": "2025 booklet: keren hishtalmut for the self-employed ceiling 293,397 NIS.",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "לשנה 293,397 קרן השתלמות לעצמאים",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47a-1",
+      "claim": "Section 47A (סעיף 47א): 52% of national insurance dues paid on income that is not work income is deductible, not above taxable income; from 2025 net of refunds received. (quote 1 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "בשל הכנסה שאינה הכנסת עבודה, יותר לו ניכוי של 52% מהסכום ששילם, למעט תוספת לפי סעיף 179(א) לחוק הביטוח , ובלבד שהניכוי לא יעלה על הכנסתו החייבת שלפני הניכוי.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s47a-2",
+      "claim": "Section 47A (סעיף 47א): 52% of national insurance dues paid on income that is not work income is deductible, not above taxable income; from 2025 net of refunds received. (quote 2 of 2)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "(יחול על בירור הכנסתו החייבת של יחיד החל משנת המס 2025 ואילך)",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s46-1",
+      "claim": "Section 46 (סעיף 46): a 35% credit on donations above 207 NIS (2024-2027), capped at the lower of 30% of taxable income or 10,354,816 NIS; the excess carries forward three tax years. (quote 1 of 4)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "בשנים 2024-2027, 207 ש״ח) לקרן לאומית,",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s46-2",
+      "claim": "Section 46 (סעיף 46): a 35% credit on donations above 207 NIS (2024-2027), capped at the lower of 30% of taxable income or 10,354,816 NIS; the excess carries forward three tax years. (quote 2 of 4)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "יזוכה מהמס שהוא חייב בו באותה שנה בשיעור של 35% מסכום התרומה - אם הוא יחיד",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s46-3",
+      "claim": "Section 46 (סעיף 46): a 35% credit on donations above 207 NIS (2024-2027), capped at the lower of 30% of taxable income or 10,354,816 NIS; the excess carries forward three tax years. (quote 3 of 4)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "בשל סכום כולל של תרומות העולה על 30% מההכנסה החייבת של הנישום באותה שנה או על 9,000,000 שקלים חדשים (נקוב לשנת 2012; בשנת 2023, 10,019,808 ש״ח; בשנים 2024-2027, 10,354,816 ש״ח)",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s46-4",
+      "claim": "Section 46 (סעיף 46): a 35% credit on donations above 207 NIS (2024-2027), capped at the lower of 30% of taxable income or 10,354,816 NIS; the excess carries forward three tax years. (quote 4 of 4)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "יזוכה מהמס בהתאם להוראות סעיף זה בשלוש שנות המס הבאות",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-exempt-1",
+      "claim": "Residential rent exemption: full exemption when total rent in a month is not above 5,654 NIS; partial exemption between 5,654 and 11,308 NIS a month; the remainder is taxed on the regular track (2026 figures). (quote 1 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "אם סך כל ההכנסות משכר דירה בחודש מסוים לא עולה על 5,654 ₪ (נכון ל-2026), המשכיר יוכל לקבל פטור מלא ממס על כל שכר הדירה שקיבל באותו חודש.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-exempt-2",
+      "claim": "Residential rent exemption: full exemption when total rent in a month is not above 5,654 NIS; partial exemption between 5,654 and 11,308 NIS a month; the remainder is taxed on the regular track (2026 figures). (quote 2 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "אם סך כל ההכנסות משכר דירה עולה על 5,654 ₪ ונמוך מ-11,308 ₪ לחודש (נכון ל-2026) ניתן לקבל פטור על חלק מהסכום.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-exempt-2025",
+      "claim": "2025 booklet: rental income ceiling for the exemption 5,654 NIS a month (same in the 2026 booklet).",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "לחודש 5,654 תקרת הכנסה משכר דירה -פטור ממס",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-example-1",
+      "claim": "Kol-Zchut example: rent of 7,000 NIS a month leaves 4,308 NIS exempt and 2,692 NIS taxed on the regular track. (quote 1 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "המשכיר יהיה פטור ממס על ההכנסות בסך 4,308 ₪ לחודש",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-example-2",
+      "claim": "Kol-Zchut example: rent of 7,000 NIS a month leaves 4,308 NIS exempt and 2,692 NIS taxed on the regular track. (quote 2 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "על יתרת ההכנסה משכירות בסך 2,692 ₪ (4,308 - 7,000) הוא ישלם מס הכנסה לפי מסלול מס מלא .",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-10-1",
+      "claim": "10% track: tax of 10% on all the rent regardless of its amount; no 10% track on an apartment that used a partial exemption; tax for 2025 due by 30.01.2026 and for 2026 by 30.01.2027. (quote 1 of 4)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "במסלול זה משלם המשכיר מס בשיעור 10% על כל ההכנסה משכירות, בלי קשר לגובה דמי השכירות.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-10-2",
+      "claim": "10% track: tax of 10% on all the rent regardless of its amount; no 10% track on an apartment that used a partial exemption; tax for 2025 due by 30.01.2026 and for 2026 by 30.01.2027. (quote 2 of 4)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "לא ניתן לבחור במסלול מס מופחת על דירה שלגביה ניתן פטור חלקי.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-10-3",
+      "claim": "10% track: tax of 10% on all the rent regardless of its amount; no 10% track on an apartment that used a partial exemption; tax for 2025 due by 30.01.2026 and for 2026 by 30.01.2027. (quote 3 of 4)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "את המס המופחת על שנת המס 2025 יש לשלם לכל המאוחר עד 30.01.2026.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-10-4",
+      "claim": "10% track: tax of 10% on all the rent regardless of its amount; no 10% track on an apartment that used a partial exemption; tax for 2025 due by 30.01.2026 and for 2026 by 30.01.2027. (quote 4 of 4)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "את המס המופחת על שנת המס 2026 יש לשלם לכל המאוחר עד 30.01.2027.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-regular-1",
+      "claim": "Regular track: rent is taxed at the brackets for income not from personal exertion, stacked on top of exertion income; the first bracket is 31% under age 60 and 10% from age 60; some expenses are deductible on this track. (quote 1 of 3)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "במסלול זה משלם המשכיר מס לפי מדרגות מס להכנסה שלא מיגיעה אישית.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-regular-2",
+      "claim": "Regular track: rent is taxed at the brackets for income not from personal exertion, stacked on top of exertion income; the first bracket is 31% under age 60 and 10% from age 60; some expenses are deductible on this track. (quote 2 of 3)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "במסלול זה חלק מההוצאות על הדירה מוכרות כ הוצאה מותרת בניכוי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-regular-3",
+      "claim": "Regular track: rent is taxed at the brackets for income not from personal exertion, stacked on top of exertion income; the first bracket is 31% under age 60 and 10% from age 60; some expenses are deductible on this track. (quote 3 of 3)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "מדרגת המס הראשונה (10% למי שעברו את גיל 60, או 31% לכל השאר).",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-business",
+      "claim": "Renting 10 apartments or more is treated as a business; with 5 apartments or fewer the special tracks can be used; 6 to 10 are examined case by case.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "אדם המשכיר 10 דירות ומעלה נחשב למי שמפעיל עסק להשכרת דירות ויחויב במס הכנסה לפי מדרגות מס הכנסה . בהשכרה של 5 דירות או פחות ניתן לנצל את המסלולים המיוחדים המפורטים בדף זה.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rent-no-expenses",
+      "claim": "When the rent is fully exempt, expenses on the flat are not deductible (a partial exemption is different, see rent-partial-expenses).",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A4%D7%98%D7%95%D7%A8_%D7%9E%D7%9E%D7%A1_%D7%A2%D7%9C_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%94%D7%A9%D7%9B%D7%A8%D7%AA_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "כאשר מנצלים את הפטור ממס על השכרת דירה למגורים, לא ניתן לקבל הנחה במס בשל הוצאות שהמשכירים הוציאו על הדירה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "osek-patur",
+      "claim": "Osek patur turnover ceiling: 120,000 NIS in 2025 and 122,833 NIS in 2026 (turnover, not profit).",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%95%D7%A1%D7%A7_%D7%A4%D7%98%D7%95%D7%A8",
+      "raw_snippet": "כדי להיות עוסק פטור אסור שמחזור העסקאות השנתי (ולא הרווח!) בעסק יעבור את הסכום של 122,833 ₪ (נכון לשנת 2026) (120,000 ₪ בשנת 2025).",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-resident",
+      "claim": "Israeli residents get 2.25 credit points.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%AA%D7%95%D7%A9%D7%91_%D7%99%D7%A9%D7%A8%D7%90%D7%9C",
+      "raw_snippet": "תושבי ישראל זכאים ל-2.25 נקודות זיכוי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-woman",
+      "claim": "Women get an additional half credit point.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%A0%D7%A9%D7%99%D7%9D",
+      "raw_snippet": "נשים זכאיות לחצי נקודת זיכוי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-children-1",
+      "claim": "Children credit points by the age the child reaches in the tax year, mother / father columns: birth year 2.5 / 2.5 (from 2024); ages 1 and 2: 4.5 / 4.5; age 3: 3.5 / 3.5; ages 4-5: 2.5 / 2.5; ages 6-12 and 13-17: 2 / 1; age 18: 1/2 / none. (quote 1 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%94%D7%95%D7%A8%D7%99%D7%9D_%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D_%D7%91%D7%92%D7%99%D7%9C_17-6",
+      "raw_snippet": "השנה שבה ימלאו לילד שנתיים 4.5 החל מ-2024 (2.5 בשנים קודמות) 4.5 החל מ-2024 (2.5 בשנים קודמות) השנה שבה ימלאו לילד 3 3.5 החל מ-2024 (2.5 בשנים קודמות) 3.5 החל מ-2024 (2.5 בשנים קודמות) השנים שבהן ימלאו לילד 5-4 2.5 2.5 השנים שבהן ימלאו לילד 12-6 2 החל מ-2022 (1 בשנים קודמות) 1 החל מ-2022 (0 בשנים קודמות) השנים שבהן ימלאו לילד 17-13 2 החל מ-2024 (1 בשנים קודמות) 1 החל מ-2024 (0 בשנים קודמות) השנה שבה ימלאו לילד 18 1/2",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-children-2",
+      "claim": "Children credit points by the age the child reaches in the tax year, mother / father columns: birth year 2.5 / 2.5 (from 2024); ages 1 and 2: 4.5 / 4.5; age 3: 3.5 / 3.5; ages 4-5: 2.5 / 2.5; ages 6-12 and 13-17: 2 / 1; age 18: 1/2 / none. (quote 2 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%94%D7%95%D7%A8%D7%99%D7%9D_%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D_%D7%91%D7%92%D7%99%D7%9C_17-6",
+      "raw_snippet": "שנת הלידה 2.5 החל מ-2024 (1.5 בשנים קודמות) 1.5 אם האימא בוחרת לדחות נקודה לשנה הבאה 2.5 החל מ-2024 (1.5 בשנים קודמות) השנה שבה ימלאו לילד שנה 4.5 החל מ-2024 (2.5 בשנים קודמות) 5.5 אם האימא דחתה את קבלת הנקודה מהשנה שעברה 4.5 החל מ-2024 (2.5 בשנים קודמות)",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-children-defer-1",
+      "claim": "The mother may defer one birth-year point to the next year (1.5 in the birth year, 5.5 the next year). (quote 1 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%94%D7%95%D7%A8%D7%99%D7%9D_%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D_%D7%91%D7%92%D7%99%D7%9C_17-6",
+      "raw_snippet": "1.5 אם האימא בוחרת לדחות נקודה לשנה הבאה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-children-defer-2",
+      "claim": "The mother may defer one birth-year point to the next year (1.5 in the birth year, 5.5 the next year). (quote 2 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%94%D7%95%D7%A8%D7%99%D7%9D_%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D_%D7%91%D7%92%D7%99%D7%9C_17-6",
+      "raw_snippet": "5.5 אם האימא דחתה את קבלת הנקודה מהשנה שעברה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-children-selfemp",
+      "claim": "Self-employed people claim the child points in the annual return and attach a copy of the ID appendix.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%94%D7%95%D7%A8%D7%99%D7%9D_%D7%9C%D7%99%D7%9C%D7%93%D7%99%D7%9D_%D7%91%D7%92%D7%99%D7%9C_17-6",
+      "raw_snippet": "עצמאים ימלאו את הפרטים הרלוונטיים כאשר יגישו בסוף השנה את הדוח השנתי למס הכנסה ויצרפו צילום של ספח תעודת הזהות.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-soldier-1",
+      "claim": "Discharged soldiers: men 23 months or more = 2 points, 12 to 23 months = 1; women 22 months or more = 2, 12 to 22 = 1; national service 24 months = 2, 12 months = 1; from the month after discharge for 36 months. (quote 1 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%97%D7%99%D7%99%D7%9C%D7%99%D7%9D_%D7%9E%D7%A9%D7%95%D7%97%D7%A8%D7%A8%D7%99%D7%9D_%D7%95%D7%9E%D7%A1%D7%99%D7%99%D7%9E%D7%99_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%90%D7%96%D7%A8%D7%97%D7%99",
+      "raw_snippet": "החל מהחודש שלאחר חודש השחרור, במשך 36 החודשים הראשונים.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-soldier-2",
+      "claim": "Discharged soldiers: men 23 months or more = 2 points, 12 to 23 months = 1; women 22 months or more = 2, 12 to 22 = 1; national service 24 months = 2, 12 months = 1; from the month after discharge for 36 months. (quote 2 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%97%D7%99%D7%99%D7%9C%D7%99%D7%9D_%D7%9E%D7%A9%D7%95%D7%97%D7%A8%D7%A8%D7%99%D7%9D_%D7%95%D7%9E%D7%A1%D7%99%D7%99%D7%9E%D7%99_%D7%A9%D7%99%D7%A8%D7%95%D7%AA_%D7%9C%D7%90%D7%95%D7%9E%D7%99-%D7%90%D7%96%D7%A8%D7%97%D7%99",
+      "raw_snippet": "חיילים 23 חודשים ומעלה 2 חיילים בין 12 ל- 23 חודשים 1 חיילות 22 חודשים ומעלה 2 חיילות בין 12 ל- 22 חודשים 1 בני ובנות השירות הלאומי 24 חודשים 2 בני ובנות השירות הלאומי 12 חודשים 1",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-ba-1",
+      "claim": "Bachelor degree: completed in 2023 or later, 1 point a year for as many years as study years, at most 3; completed 2014-2022, 1 point for one year (the year after completion or the one after it). (quote 1 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%91%D7%92%D7%99%D7%9F_%D7%AA%D7%95%D7%90%D7%A8_%D7%A8%D7%90%D7%A9%D7%95%D7%9F",
+      "raw_snippet": "מי שסיימו את הלימודים בשנת 2023 או מאוחר יותר, זכאים לנקודת זיכוי אחת בכל שנה למשך מספר שנים כמספר שנות הלימודים, ולא יותר מ-3 שנים.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-ba-2",
+      "claim": "Bachelor degree: completed in 2023 or later, 1 point a year for as many years as study years, at most 3; completed 2014-2022, 1 point for one year (the year after completion or the one after it). (quote 2 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%91%D7%92%D7%99%D7%9F_%D7%AA%D7%95%D7%90%D7%A8_%D7%A8%D7%90%D7%A9%D7%95%D7%9F",
+      "raw_snippet": "מי שסיימו את הלימודים בשנים 2022-2014 זכאים לנקודת זיכוי אחת למשך שנה אחת .",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-ma-1",
+      "claim": "Master degree: completed 2023 or later, half a point a year for as many years as study years, at most 2; completed 2014-2022, half a point for one year. (quote 1 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%91%D7%92%D7%99%D7%9F_%D7%AA%D7%95%D7%90%D7%A8_%D7%A9%D7%A0%D7%99",
+      "raw_snippet": "מי שסיימו את הלימודים בשנת 2023 או מאוחר יותר זכאים לחצי נקודת זיכוי בשנה למשך מספר שנים כמספר שנות הלימודים, ולא יותר משנתיים.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-ma-2",
+      "claim": "Master degree: completed 2023 or later, half a point a year for as many years as study years, at most 2; completed 2014-2022, half a point for one year. (quote 2 of 2)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%91%D7%92%D7%99%D7%9F_%D7%AA%D7%95%D7%90%D7%A8_%D7%A9%D7%A0%D7%99",
+      "raw_snippet": "מי שסיימו את הלימודים בשנים 2022-2014 זכאים לחצי נקודת זיכוי למשך שנה אחת.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-oleh-1",
+      "claim": "New immigrants: 42 or 54 months depending on aliyah date; arrivals from 2022: 1/12 point a month for 12 months, 1/4 for 18, 1/6 for 12, 1/12 for 12; before 2022: 1/4 for 18, 1/6 for 12, 1/12 for 12. (quote 1 of 4)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%A2%D7%95%D7%9C%D7%94_%D7%97%D7%93%D7%A9",
+      "raw_snippet": "משך הזכאות הוא 42 או 54 חודשים - בהתאם למועד העלייה לארץ",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-oleh-2",
+      "claim": "New immigrants: 42 or 54 months depending on aliyah date; arrivals from 2022: 1/12 point a month for 12 months, 1/4 for 18, 1/6 for 12, 1/12 for 12; before 2022: 1/4 for 18, 1/6 for 12, 1/12 for 12. (quote 2 of 4)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%A2%D7%95%D7%9C%D7%94_%D7%97%D7%93%D7%A9",
+      "raw_snippet": "במשך כל אחד מ-18 החודשים הראשונים מאז עלייתם זכאים העולים ל-1/4 נקודת זיכוי שנתית",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-oleh-3",
+      "claim": "New immigrants: 42 or 54 months depending on aliyah date; arrivals from 2022: 1/12 point a month for 12 months, 1/4 for 18, 1/6 for 12, 1/12 for 12; before 2022: 1/4 for 18, 1/6 for 12, 1/12 for 12. (quote 3 of 4)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%A2%D7%95%D7%9C%D7%94_%D7%97%D7%93%D7%A9",
+      "raw_snippet": "במשך כל אחד מ-12 החודשים הבאים זכאים העולים ל-1/6 נקודת זיכוי שנתית",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "pts-oleh-4",
+      "claim": "New immigrants: 42 or 54 months depending on aliyah date; arrivals from 2022: 1/12 point a month for 12 months, 1/4 for 18, 1/6 for 12, 1/12 for 12; before 2022: 1/4 for 18, 1/6 for 12, 1/12 for 12. (quote 4 of 4)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%A2%D7%95%D7%9C%D7%94_%D7%97%D7%93%D7%A9",
+      "raw_snippet": "במשך כל אחד מ-12 החודשים הראשונים מאז עלייתם זכאים העולים ל-1/12 נקודת זיכוי שנתית",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-title",
+      "claim": "Form 1301 (טופס 1301) is the 2025 annual report for an individual; the rules say an improperly completed return may be treated as not filed (section 131).",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "עפ\"י סעיף 131לפקודת מס הכנסה ,רשאי פקיד השומה לראות מי שהגיש דוח שלא מולא כראוי או שלא צורפו אליו המסמכים המתאימים ,כמי שלא הגיש דוח.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-150",
+      "claim": "Form 1301 2025, line 1: income from personal exertion from a business or profession, fields 150 (registered spouse) / 170 (spouse).",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "170 150 .1מיגיעה אישית מעסק או משלח יד",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-250-1",
+      "claim": "Line 2a: taxable Bituach Leumi payments for self-employed income, fields 250 / 270; line 2b, as an employee not on Form 106, fields 194 / 196. (quote 1 of 2)",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "270 \"בן הזוג הרשום\" 250 .2א .תקבולים והחזרים חייבי מס מהמוסד לביטוח לאומי בגין הכנסתך כעצמאי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-250-2",
+      "claim": "Line 2a: taxable Bituach Leumi payments for self-employed income, fields 250 / 270; line 2b, as an employee not on Form 106, fields 194 / 196. (quote 2 of 2)",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "196 \"בן הזוג הרשום\" 194 ב .תקבולים והחזרים חייבי מס מהמוסד לביטוח לאומי בגין הכנסתך כשכיר ,שאינם כלולים בטופס 106",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-158",
+      "claim": "Line 3: salary, fields 158 / 172.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "172 158 .3ממשכורת/משכר עבודה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-059",
+      "claim": "Line 8: income from a property at regular rates. Field 059 sits in the column headed 'income of both spouses'; 201 / 301 are the 'year before marriage / inheritance' columns, not the ordinary ones.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "301 201 059 .8מנכס בית",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-222",
+      "claim": "Line 24: residential rent at 10%. Field 222 is the ordinary (both-spouses) column; 284 / 344 are the 'year before marriage / inheritance' columns.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "344 284 .24הכנסה משכר דירה למגורים/חוק אנרגיות מתחדשות -מס בשיעור של 222 10%",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-332",
+      "claim": "Line 42: exempt residential rental income, field 332.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "332 .42הכנסות פטורות משכ\"ד למגורים",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-238",
+      "claim": "Line 36: total turnover from business or profession excluding VAT, fields 238 / 239.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "239 238 .36סך מחזור מעסק או משלח יד",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-112",
+      "claim": "Line 49: loss-of-earning-capacity insurance paid as self-employed, fields 112 / 113.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "113 112 .49לביטוח מפני אבדן כושר עבודה ששילם היחיד בשל הכנסה כעצמאי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-136",
+      "claim": "Line 51: keren hishtalmut for the self-employed, fields 136 / 137.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "137 136 .51לקרן השתלמות לעצמאים",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-135",
+      "claim": "Line 53: pension fund as a self-employed member (deduction), fields 135 / 180.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "180 135 .53לקופת גמל לקצבה \"כעמית עצמאי\"",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-030",
+      "claim": "Line 54: national insurance paid on income that is not work income, fields 030 / 089.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "089 030 .54לדמי ביטוח לאומי ששולמו בגין הכנסה שאינה הכנסת עבודה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-045-1",
+      "claim": "Line 75: pension as a salaried member (credit), fields 045 / 086; line 76 as a self-employed member, fields 268 / 269. (quote 1 of 2)",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "086 045 .75לקצבה כ\"עמית שכיר\"",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-045-2",
+      "claim": "Line 75: pension as a salaried member (credit), fields 045 / 086; line 76 as a self-employed member, fields 268 / 269. (quote 2 of 2)",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "269 268 .76לקצבה כ\"עמית עצמאי\"",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-037",
+      "claim": "Line 78a: donations in the tax year to institutions in Israel, fields 037 / 237.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "237 037 .78תרומות למוסדות ציבור או לקרן לאומית :א .תרומות בשנת המס למוסדות בישראל בלבד",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-042",
+      "claim": "Line 84: income tax withheld from salary, wages and pensions, field 042 (Forms 106 attached).",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": ".84מס הכנסה שנוכה במקור ממשכורת ,משכר עבודה ומקצבאות 042 טופסי (106 )מצ\"ב",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-040",
+      "claim": "Line 87: total withheld at source from other income (for example client withholding on Form 857), without advances, field 040.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": ".87סה\"כ הסכומים שנוכו במקור )ללא מקדמות וללא מס ששולם בחו\"ל( 040 אישורים( מהכנסות אחרות הכלולות בדוח זה )מצ\"ב",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-294",
+      "claim": "Line 83: turnover for advances from all businesses, field 294.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "294 מכל העסקים ,בארץ ובחו\"ל ,בשנת המס",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-119",
+      "claim": "Line 72: completion of an academic degree, code taken from Form 119 (טופס 119), attached.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "יש לרשום קוד מטופס 119",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-116d",
+      "claim": "Line 64: a mother may ask to defer points for children born in the tax year with Form 116D (טופס 116ד).",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "מבקשת דחייה עבור __ ילדים שנולדו בשנת המס .מצ״ב טופס 116ד",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1301-721560",
+      "claim": "Form 1301 asks whether taxable income under section 121B exceeded 721,560 NIS.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "בשנת המס היתה לי או לבן/בת זוגי הכנסה חייבת כהגדרתה בסעיף 121ב)ה( לפקודה העולה על 721,560 ש”ח",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1320",
+      "claim": "Form 1320 (טופס 1320) is appendix A, the profit and loss statement for the self-employed, published for 2025 on the annual report service page.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/he/service/reporting-and-payment-2025-annual-tax-report-for-individuals",
+      "raw_snippet": "טופס 1320 (נספח א') - דוח רווח והפסד לבעלי עסק עצמאי לשנת 2025",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z",
+      "verified_via": "Playwright browser read of the gov.il service page (curl and WebFetch get 403); list of attached files read on 2026-12-08",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "claim_id": "svc-deadlines",
+      "claim": "2025 annual return deadlines: paper filers by 29.5.2026, online filers by 30.6.2026.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/he/service/reporting-and-payment-2025-annual-tax-report-for-individuals",
+      "raw_snippet": "יחידים החייבים בהגשת דוח שאינו מקוון יגישו עד 29.5.2026. יחידים החייבים בהגשת דוח מקוון יגישו עד 30.6.2026.",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z",
+      "verified_via": "Playwright browser read of the gov.il service page on 2026-12-08",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "claim_id": "svc-135-1",
+      "claim": "The same page lists Form 135 (טופס 135), the shortened annual report for 2025, and Form 1301. (quote 1 of 2)",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/he/service/reporting-and-payment-2025-annual-tax-report-for-individuals",
+      "raw_snippet": "טופס 135 - דין וחשבון שנתי מקוצר לשנת המס 2025",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z",
+      "verified_via": "Playwright browser read of the gov.il service page on 2026-12-08",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "claim_id": "svc-135-2",
+      "claim": "The same page lists Form 135 (טופס 135), the shortened annual report for 2025, and Form 1301. (quote 2 of 2)",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/he/service/reporting-and-payment-2025-annual-tax-report-for-individuals",
+      "raw_snippet": "טופס 1301 - דו\"ח הכנסות 2025",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z",
+      "verified_via": "Playwright browser read of the gov.il service page on 2026-12-08",
+      "verified_at": "2026-12-08"
+    },
+    {
+      "claim_id": "f106-line85",
+      "claim": "Form 106 (טופס 106) is the employer certificate attached to line 84; line 85 covers tax withheld from interest, with the certificates attached.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": ".85ניכוי במקור מריבית )מהכנסות שכלולות בסעיפים 22 ,21ו 23-בדוח זה, 043 אישורים( לפני החזרים ממס הכנסה .מצ\"ב",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f867-1322",
+      "claim": "Form 867 (טופס 867, Forms 867A and 867B) is the certificate issued by the withholding agents (banks, brokers) that the annual report figures are taken from.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_1322-2025-ACC.pdf",
+      "raw_snippet": "יילקח מטופס 867א+ב המתקבלים מהמנכים",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f867-regs",
+      "claim": "The payer of interest gives the recipient a Form 0867 certificate for the previous tax year, on request, by 20 March.",
+      "claim_type": "statutory",
+      "source_url": "https://www.nevo.co.il/law_html/law01/999_549.htm",
+      "raw_snippet": "על פי בקשתו, לא יאוחר מיום 20 במרס של כל שנה, לגבי שנת המס הקודמת, אישור לפי טופס 0867",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "f1214",
+      "claim": "Form 1214 (טופס 1214) is the annual return of a company.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/policy/professional-directives-250126-1/he/IncomeTax_professional-directives-250126-1.pdf",
+      "raw_snippet": "נספח 2ב  -יצורף כנספח לטופס  1214של חברת המעטים",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "miluim-2026",
+      "claim": "Combat reservists who served at least 30 days in 2025 get credit points starting in tax year 2026, so they do not affect the 2025 return.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%9C%D7%95%D7%97%D7%9E%D7%99_%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D",
+      "raw_snippet": "לוחמי מילואים ששירתו לפחות 30 ימים בשנת 2025 זכאים לנקודות זיכוי במס הכנסה בשנת המס 2026",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "rep-extension",
+      "claim": "ITA arrangement for representatives, tax year 2025, individuals: 10% of clients by 31.8.2026, 50% by 30.11.2026, 100% by 28.2.2027.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-280426-1/he/IncomeTax_represent-info-280426-1.pdf",
+      "raw_snippet": "יחידים א. שלב א יום ב' 31.8.2026 מכסה 10% שלב ב יום ב' 30.11.2026 מכסה 50% שלב ג יום א' 28.2.2027 מכסה 100%",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "surtax-capital",
+      "claim": "An additional 2% surtax applies to taxable income from capital sources above the section 121B amount (not modelled by the skill).",
+      "claim_type": "statutory",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "2%על הכנסה חייבת ממקורות הוניים העולה על הסכום הקבוע בסעיף",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T10:00:00Z"
+    },
+    {
+      "claim_id": "s66-a2",
+      "claim": "Section 66(a)(2): the non-exertion taxable income of both spouses is added to the spouse whose exertion income is higher; with no exertion income, to the registered spouse. (סעיף 66)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "לענין חישוב המס תיווסף ההכנסה החייבת שאינה מיגיעה אישית של בני הזוג להכנסה החייבת של בן הזוג שהכנסתו החייבת מיגיעה אישית גבוהה יותר",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s66-c4",
+      "claim": "Section 66(c)(4): a woman's child points (granted in addition to her half point) act against the tax on her personal-exertion income.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "נקודת זיכוי לפי סעיף 36א, ובנוסף וכנגד המס החל על הכנסתה מיגיעה אישית",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s66-c5",
+      "claim": "Section 66(c)(5): a man's child points act against the tax on his personal-exertion income.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "הגבר יהא זכאי, כנגד המס החל על הכנסתו מיגיעה אישית, לנקודות זיכוי בעד כל אחד מילדיו",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-points-vs-rent",
+      "claim": "On the regular rental track, the resident's credit points are deducted from the total tax.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "מסכום המס הכולל יופחתו לו 2.25 נקודות זיכוי כתושב ישראל",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "exlaw-2a-spouse",
+      "claim": "Rental Exemption Law s.2(a): the rent of a spouse living with the individual, or of a child under 18, counts as the individual's income for the ceiling.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%28%D7%A4%D7%98%D7%95%D7%A8_%D7%9E%D7%9E%D7%A1_%D7%A2%D7%9C_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%94%D7%A9%D7%9B%D7%A8%D7%AA_%D7%93%D7%99%D7%A8%D7%AA_%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D%29",
+      "raw_snippet": "יראו כהכנסת היחיד גם הכנסה של דמי שכירות של בן זוגו המתגורר עמו או של ילדו שעד גיל שמונה עשרה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "rent-monthly-1",
+      "claim": "The exemption ceiling is tested month by month, not on the annual rent.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A4%D7%98%D7%95%D7%A8_%D7%9E%D7%9E%D7%A1_%D7%A2%D7%9C_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%94%D7%A9%D7%9B%D7%A8%D7%AA_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "הפטור ניתן עבור כל חודש בנפרד ולא מחשבים את שכר הדירה השנתי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "rent-monthly-2",
+      "claim": "Rental tax is computed on a monthly basis.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "חישוב המס על דמי שכירות נעשה על בסיס חודשי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "rent-partial-expenses",
+      "claim": "With a partial exemption, part of the flat's expenses is recognised against the tax paid at the full rate on the rest.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A4%D7%98%D7%95%D7%A8_%D7%9E%D7%9E%D7%A1_%D7%A2%D7%9C_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%94%D7%A9%D7%9B%D7%A8%D7%AA_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "אם נוצל פטור חלקי (על חלק מדמי השכירות) ועל החלק האחר שולם מס מלא, ניתן להכיר בחלק מההוצאות שהוצאו על הדירה כהוצאות מוכרות, כנגד המס ששולם בשיעור מלא",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "rent-partial-no-10",
+      "claim": "A partly exempt flat cannot also take the 10% track; one flat's rent cannot be split between tracks in the same year.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A4%D7%98%D7%95%D7%A8_%D7%9E%D7%9E%D7%A1_%D7%A2%D7%9C_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%94%D7%A9%D7%9B%D7%A8%D7%AA_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "שימו לב אין אפשרות לפצל באותה שנה לכמה מסלולי מיסוי את ההכנסות משכר דירה שמקורן באותה דירה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "rent-10-due",
+      "claim": "The 10% track tax is paid once for the whole year, by 30 January of the following year.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "במסלול זה יש לשלם את המס פעם אחת על כל השנה וזאת עד 30 בינואר של השנה העוקבת",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "rent-10-late",
+      "claim": "Paying the 10% track tax after that date carries interest and linkage.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%93%D7%9E%D7%99_%D7%A9%D7%9B%D7%99%D7%A8%D7%95%D7%AA_%D7%A9%D7%9C_%D7%93%D7%99%D7%A8%D7%94_%D7%9C%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D",
+      "raw_snippet": "תשלום אחרי המועד שצוין יחייב את המשכיר בתשלום ריבית והצמדה על חוב המס",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "exlaw-5-dep",
+      "claim": "Rental Exemption Law s.5: a person who took the exemption is not covered by the residential-flat depreciation-rate regulations.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%97%D7%95%D7%A7_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%28%D7%A4%D7%98%D7%95%D7%A8_%D7%9E%D7%9E%D7%A1_%D7%A2%D7%9C_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9E%D7%94%D7%A9%D7%9B%D7%A8%D7%AA_%D7%93%D7%99%D7%A8%D7%AA_%D7%9E%D7%92%D7%95%D7%A8%D7%99%D7%9D%29",
+      "raw_snippet": "לא יחולו לגביו תקנות מס הכנסה (שיעור פחת לדירה מושכרת למגורים)",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1301-both-col",
+      "claim": "Form 1301 (2025): the regular-rate column for line 8 is headed 'income of both spouses'.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "הכנסות שני בני הזוג",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1301-078",
+      "claim": "Line 21: interest on deposits and savings plans at 15%, field 078 (with 217/317).",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "ריבית על פקדונות ותוכניות חיסכון - מס בשיעור של )15% לפני פטורים 317 217 078",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1301-126",
+      "claim": "Line 22: interest on deposits and savings plans at up to 20%, field 126.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "ריבית על פקדונות ותוכניות חיסכון - מס בשיעור שלא יעלה על 20% 326 226 126",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1301-142",
+      "claim": "Line 23: interest on deposits and savings plans at up to 25%, field 142.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "ריבית על פקדונות ותוכניות חיסכון - מס בשיעור שלא יעלה על 25% 342 242 142",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1301-036",
+      "claim": "Line 73: life insurance credit, fields 036 (registered spouse) / 081 (spouse).",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "081 036 .73 לביטוח חיים",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1301-026",
+      "claim": "Line 65: parent in a single-parent family with the children in custody and receiving child allowance, field 026 (a box to tick).",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "026 .65 הורה במשפחה חד-הורית שהילדים בחזקתו ומקבל בגינם קצבת ילדים",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1301-joint-household",
+      "claim": "Line 65 asks, under the 026 tick box, whether the parent runs a joint household with another individual, answered 2 = yes or 1 = no.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "כן 2 לא 1 ההורה מנהל משק בית משותף עם יחיד אחר",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1301-023",
+      "claim": "Line 68: number of children with a disability for whom points are claimed, fields 023 / 131.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "131 023 .68 מספר ילדים עם מוגבלות",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1301-micro-box",
+      "claim": "Form 1301 section A has a box for a micro-business owner claiming the 30% expense deduction, and an opt-out box.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "הנני בעל עסק זעיר העומד בתנאים לקבלת ניכוי הוצאות בגובה 30%",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1301-micro-optout",
+      "claim": "Opt-out box for a registered micro-business owner.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "למרות שנרשמתי כבעל עסק זעיר, אבקש בשנת מס זו שלא להחיל עליי את כללי בעל עסק זעיר",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1301-war-comp",
+      "claim": "Line 1 includes Swords of Iron indirect-damage compensation.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "מיגיעה אישית מעסק או משלח יד )כולל פיצוי בגין נזק עקיף חרבות ברזל(",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f857-annual",
+      "claim": "Clients who withheld tax must give the business an annual certificate; the annual certificates are attached to the return. (טופס 857)",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%91%D7%9E%D7%A7%D7%95%D7%A8_%D7%A2%D7%9C-%D7%99%D7%93%D7%99_%D7%9C%D7%A7%D7%95%D7%97_%D7%A9%D7%9C_%D7%A2%D7%A1%D7%A7_%D7%A2%D7%A6%D7%9E%D7%90%D7%99",
+      "raw_snippet": "כל לקוח אשר ניכה במקור מס מתשלומים ששילם לבעל העסק, חייב לתת לבעל העסק אישור על הניכוי ואישור שנתי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f857-gov",
+      "claim": "ITA service: annual certificate of income-tax withholding from payments that require withholding (Forms 806/857). (טופס 857)",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/he/service/itc806",
+      "raw_snippet": "אישור שנתי על ניכוי מס הכנסה מתשלומים המחייבים ניכוי מס במקור",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1342",
+      "claim": "Form 1342 lists the assets for which depreciation can be claimed (2025 annual-return appendix).",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/he/service/reporting-and-payment-2025-annual-tax-report-for-individuals",
+      "raw_snippet": "טופס 1342 - פרטים על נכסים שניתן לתבוע עבורם פחת 2025",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s87b-ceiling",
+      "claim": "Section 87B/87D: a micro-business owner deducts 30% of turnover instead of actual expenses; s.17-27 do not apply (except 17(5a)) and s.47A does not apply.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "ינוכה מהכנסתו מהעסק או ממשלח היד סכום השווה ל־30% ממחזור העסקאות שלו באותה שנה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s87d-no47a",
+      "claim": "Section 87D(a): s.47A does not apply to a micro-business owner.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "וכן לא תחול הוראת סעיף 47א לעניין תשלומי ביטוח לאומי ומס מקביל",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-micro-2026",
+      "claim": "A micro-business is a self-employed person with annual turnover up to 122,833 NIS (2026).",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%A1%D7%A7_%D7%96%D7%A2%D7%99%D7%A8",
+      "raw_snippet": "בעל עסק זעיר הוא עצמאי, שמחזור העסקים השנתי שלו לא עולה על 122,833 ₪ (נכון לשנת 2026)",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-micro-exclusions",
+      "claim": "Exclusions: employees, inadmissible books, non-exertion business income, income from one's employer, transparent company, over 25% from a relative or recent employer, controlling shareholder in a closely held company.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%A1%D7%A7_%D7%96%D7%A2%D7%99%D7%A8",
+      "raw_snippet": "הוא מעסיק עובדים; הוא אינו מנהל פנקסים קבילים (ספרי החשבונות שהגיש בשנים קודמות לא אושרו על ידי פקיד השומה); הייתה בעסק בשנת המס הכנסה שלא מיגיעה אישית ; חלק מהכנסת העסק התקבלה מאדם שהוא מעסיקו של העוסק בשנת המס; חלק מהכנסת העסק יוחס אליו מ\"תאגיד שקוף\" (חברה שכל הכנסותיה והוצאותיה מיוחסות לבעלי מניותיה); יותר מ־25% מהכנסות העסק התקבלו מקרוב של העוסק או ממי שהיה מעסיקו במהלך שלוש שנות המס הקודמות; הוא בעל שליטה ב\"חברת מעטים\" (חברה שנשלטת על ידי עד 5 בני אדם).",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-micro-deadline",
+      "claim": "The 2025 micro-business report can be filed until 31.08.2026.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%A1%D7%A7_%D7%96%D7%A2%D7%99%D7%A8",
+      "raw_snippet": "את הדיווח של שנת המס 2025 ניתן להגיש עד 31.08.2026",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-micro-70",
+      "claim": "On the micro-business report the system computes taxable income as 70% of annual turnover.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%A1%D7%A7_%D7%96%D7%A2%D7%99%D7%A8",
+      "raw_snippet": "המערכת תחשב את ההכנסה החייבת (70% מהמחזור השנתי)",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-micro-full-report",
+      "claim": "A micro-business owner who does not report actual turnover by 31.03 of the following year becomes a regular business and must file a full return.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%A1%D7%A7_%D7%96%D7%A2%D7%99%D7%A8",
+      "raw_snippet": "עוסק זעיר שלא ידווח על המחזור בפועל עד ה-31.03 של השנה העוקבת, יועבר להיות עסק רגיל, ויהיה חייב בהגשת דו\"ח שנתי מלא",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-micro-salaried",
+      "claim": "A salaried micro-business owner who skips the tax coordination files a regular return and marks the micro-business status on the form.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%A1%D7%A7_%D7%96%D7%A2%D7%99%D7%A8",
+      "raw_snippet": "בטופס הדו\"ח עליו לציין את היותו עסק זעיר במקומות המיועדים לכך בטופס",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-micro-war",
+      "claim": "War compensation counts as part of a micro-business owner's turnover.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%A1%D7%A7_%D7%96%D7%A2%D7%99%D7%A8",
+      "raw_snippet": "פיצויי מלחמה נחשבים כחלק מהמחזור",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "gov-micro-2025",
+      "claim": "gov.il: for tax year 2025 the micro-business report and payment were extended to 31.8.2026.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/he/service/report-and-payment-for-micro-business-owner",
+      "raw_snippet": "לצורך הדיווח והתשלום בגין שנת 2025 בלבד, ניתנה אורכה עד ליום 31.8.2026 לכלל העסקים בסוג תיק זה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "rep-micro",
+      "claim": "In the representatives' arrangement a micro-business (file type 44) summary report counts as filed if transmitted by the statutory filing date; otherwise a full return is required.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/dynamiccollectorresultitem/represent-info-280426-1/he/IncomeTax_represent-info-280426-1.pdf",
+      "raw_snippet": "בעלי סוג תיק 44 שלא יגישו את הדיווח המסכם עד מועד זה ידרשו להגיש דוח שנתי למס",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s40-b1b",
+      "claim": "Section 40(b)(1b): in a single-parent family where the child has one parent, that parent gets one extra point against exertion income.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "תובא בחשבון כנגד הכנסתו מיגיעה אישית של אותו הורה, נקודת זיכוי אחת נוספת",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s40-b2",
+      "claim": "Section 40(b)(2): separated parents: the parent entitled under (1) gets one extra point; the other parent sharing the upkeep gets up to one point by share.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "יקבל ההורה שאינו זכאי לנקודת זיכוי על פי פסקה (1) נקודת זיכוי אחת או חלק ממנה לפי חלקו בהוצאות הכלכלה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-div-1",
+      "claim": "Divorced or separated parents raising their children get one credit point regardless of the number of children.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%94%D7%95%D7%A8%D7%94_%D7%92%D7%A8%D7%95%D7%A9_%D7%90%D7%95_%D7%A4%D7%A8%D7%95%D7%93_%D7%A2%D7%91%D7%95%D7%A8_%D7%92%D7%99%D7%93%D7%95%D7%9C_%D7%99%D7%9C%D7%93%D7%99%D7%95",
+      "raw_snippet": "אמהות ואבות שהתגרשו או חיים בנפרד מההורה השני ומגדלים את ילדיהם זכאים ל נקודת זיכוי אחת, ללא קשר למספר הילדים",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-div-all-income",
+      "claim": "The separated-parent point applies against all taxable income, not only exertion income.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%94%D7%95%D7%A8%D7%94_%D7%92%D7%A8%D7%95%D7%A9_%D7%90%D7%95_%D7%A4%D7%A8%D7%95%D7%93_%D7%A2%D7%91%D7%95%D7%A8_%D7%92%D7%99%D7%93%D7%95%D7%9C_%D7%99%D7%9C%D7%93%D7%99%D7%95",
+      "raw_snippet": "הטבה זו ניתנת על כלל ההכנסות שחייבות במס ולא רק על הכנסה מיגיעה אישית",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-div-remarried",
+      "claim": "A custodial parent who remarries loses the point; a part year counts proportionally.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%94%D7%95%D7%A8%D7%94_%D7%92%D7%A8%D7%95%D7%A9_%D7%90%D7%95_%D7%A4%D7%A8%D7%95%D7%93_%D7%A2%D7%91%D7%95%D7%A8_%D7%92%D7%99%D7%93%D7%95%D7%9C_%D7%99%D7%9C%D7%93%D7%99%D7%95",
+      "raw_snippet": "אם ההורה שמקבל את קצבת הילדים נישא מחדש, הוא לא יהיה זכאי יותר לנקודת הזיכוי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s45-disabled-child",
+      "claim": "Section 45(a): two credit points for each paralysed, blind or developmentally disabled child.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "שתי נקודות זיכוי בשל כל ילד כאמור",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s45a-life",
+      "claim": "Section 45A(a)(1): 25% credit on life-insurance premiums.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "יחיד יזוכה ממס ב־25% מן הסכומים ששילמו הוא או בן זוגו בשנת המס",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s45a-life-def",
+      "claim": "Section 45A: life insurance means cover for the risk of death without a savings component.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "ביטוח מפני הסיכון למקרה מוות של המבוטח, בלא מרכיב החיסכון שאינו כולל תשלומי פנסיה לשאירים",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s32-14b",
+      "claim": "Section 32(14)(b): disability (loss of earning capacity) insurance is deductible up to 3.5% of business income, subject to an income ceiling.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "יותרו ניכויים בשל הוצאה לרכישת הביטוח המועדף שהיא בסכום של עד 3.5% מההכנסה לפי סעיף 2(1)",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s47a-b1-excess",
+      "claim": "Section 47A(b1): when the Bituach Leumi refund received exceeds the dues paid in the year, 52% of the difference is business income.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "עלה סכום ההחזר שקיבל יחיד בשנת מס מסוימת על סכום דמי הביטוח ששילם באותה שנת מס, יראו 52% מההפרש",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s47a-dues-only",
+      "claim": "Section 47A(a): the deduction is on dues under the National Insurance Law (and parallel tax), so health insurance is outside it.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "יחיד שבשנת מס שילם דמי ביטוח לפי חוק הביטוח הלאומי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s188-fine",
+      "claim": "Section 188(a): a fine for every month a return is late. (סעיף 188)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "לא הגיש אדם דו״ח במועד שנקבע בסעיף 132, יוטל עליו בעד כל חודש של פיגור קנס",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s187-interest",
+      "claim": "Section 187(a)(1): tax not paid by the end of the tax year carries linkage differences and interest from the end of the year to payment. (סעיף 187)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "על סכומי מס לשנת מס פלונית, שלא שולמו עד תום שנת המס, יוטלו על הנישום בעד התקופה שמתום שנת המס ועד ליום התשלום, הפרשי הצמדה וריבית",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-mil-table",
+      "claim": "2026-2027 reservist points: 30-39 days 0.5, 40-49 days 0.75, 50-54 days 1, then 0.25 per 5 more days up to 4 points at 110 days or more.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%9C%D7%95%D7%97%D7%9E%D7%99_%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D",
+      "raw_snippet": "מספר נקודות הזיכוי שיינתנו בשנות המס 2027-2026",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-mil-all-income",
+      "claim": "Reservist points act against all taxable income; the self-employed attach the army certificate to the annual return.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%9C%D7%95%D7%97%D7%9E%D7%99_%D7%9E%D7%99%D7%9C%D7%95%D7%90%D7%99%D7%9D",
+      "raw_snippet": "עצמאים ימלאו את הפרטים הרלוונטיים ויצרפו את האישור מצה\"ל כאשר יגישו בסוף שנת המס את הדוח השנתי למס הכנסה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-div-4440",
+      "claim": "Separated parents attach a Tax Office approval; the Tax Office may ask for a declaration on Form 4440.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A0%D7%A7%D7%95%D7%93%D7%95%D7%AA_%D7%96%D7%99%D7%9B%D7%95%D7%99_%D7%9E%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%D7%9C%D7%94%D7%95%D7%A8%D7%94_%D7%92%D7%A8%D7%95%D7%A9_%D7%90%D7%95_%D7%A4%D7%A8%D7%95%D7%93_%D7%A2%D7%91%D7%95%D7%A8_%D7%92%D7%99%D7%93%D7%95%D7%9C_%D7%99%D7%9C%D7%93%D7%99%D7%95",
+      "raw_snippet": "טופס 4440 - תצהיר בדבר נשואים החיים בנפרד",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s87e-b-lockin",
+      "claim": "Section 87E(b): a micro-business owner who took the 30% deduction and did not take it the next year cannot take it in the two following tax years either.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "ולא ניכה את סכום הניכוי, לא יוכל לנכות את סכום הניכוי גם בשתי שנות המס שלאחר אותה שנת מס",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s87c-register",
+      "claim": "Section 87C(a): an osek patur is registered as a micro-business owner without applying; others apply by the return's filing date or within the return.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "ואולם אם היה היחיד עוסק פטור כהגדרתו בחוק מס ערך מוסף, ירשום אותו פקיד השומה כבעל עסק זעיר אף בלא הגשת בקשה כאמור",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-micro-miluim",
+      "claim": "Reserve-duty payments do not count toward the micro-business turnover ceiling.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%A1%D7%A7_%D7%96%D7%A2%D7%99%D7%A8",
+      "raw_snippet": "תשלומי המילואים לא נחשבים להכנסה לצורך חישוב התקרה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "kz-micro-maternity",
+      "claim": "Maternity pay does not count toward the micro-business turnover ceiling.",
+      "claim_type": "secondary",
+      "source_url": "https://www.kolzchut.org.il/he/%D7%A2%D7%A1%D7%A7_%D7%96%D7%A2%D7%99%D7%A8",
+      "raw_snippet": "דמי לידה לא נחשבים להכנסה לצורך חישוב התקרה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s45-c-s44",
+      "claim": "Section 45(c): the disabled-child points are not given for a child for whom a credit under section 44 (סעיף 44) was received.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "יחיד יהיה זכאי לנקודות הזיכוי על פי סעיף קטן (א) רק אם לא קיבל זיכוי ממס עבור אותו ילד על פי סעיף 44",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s28-a-same-year",
+      "claim": "Section 28(a): a business loss of the tax year is offset against the person's total taxable income from other sources in the same tax year. (סעיף 28)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "הפסד שהיה לאדם בעסק או במשלח־יד בשנת המס ושאילו היה ריווח היה נישום לפי פקודה זו, ניתן לקיזוז כנגד סך כל הכנסתו החייבת של אותו אדם ממקורות אחרים באותה שנת מס",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s28-b-carry",
+      "claim": "Section 28(b): a loss that could not be offset in the year is carried forward to the following years. (סעיף 28)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "מקום שלא ניתן לקזז את כל ההפסד בשנת מס כאמור, יועבר סכום ההפסד שלא קוזז לשנים הבאות בזו אחר זו",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s122-c-no-offset",
+      "claim": "Section 122(c): an individual who chose the 10% rent track is not entitled to an offset, credit or exemption against that rent or the tax on it. (סעיף 122)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "ולא יהא זכאי לקיזוז, לזיכוי או לפטור מההכנסה מדמי השכירות או מהמס החל עליה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s159a-refund",
+      "claim": "Section 159A(c): a refund of an overpayment is made with linkage differences and interest from the end of the tax year or the payment date, whichever is later. (סעיף 159א)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "ההחזר לגבי יתרה בתקופה שמתום שנת המס או מיום התשלום, לפי המאוחר, ועד ליום ההחזר, ייעשה בתוספת הפרשי הצמדה וריבית",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s40-b1-no-limit",
+      "claim": "Section 40(b)(1): the single parent's points are counted in the computation of their tax, with no limit to personal-exertion income. (סעיף 40)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "בחישוב המס של יחיד תושב ישראל שהוא הורה במשפחה חד־הורית שהיו לו ילדים שבשנת המס טרם מלאו להם תשע־עשרה שנה ושכלכלתם היתה עליו",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s40-b1a-exertion",
+      "claim": "Section 40(b)(1a): a father of a child in a single-parent family who is not entitled under paragraph (1) gets points against the tax on his personal-exertion income only. (סעיף 40)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "יובאו בחשבון, כנגד המס החל על הכנסתו מיגיעה אישית, בשל כל ילד כאמור",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s45-once",
+      "claim": "Section 45(a): the disabled-child points are counted in the tax computation of the parent or of the spouse, two points per child, with no limit to personal-exertion income. (סעיף 45)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "יובאו בחשבון בחישוב המס שלו או של בן זוגו שתי נקודות זיכוי בשל כל ילד כאמור",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1301-279",
+      "claim": "Form 1301 for 2025, line 47c: business loss offset against this year's income, field 279.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "הפסד עסקי שקוזז מהכנסות השנה 279",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "f1301-079",
+      "claim": "Form 1301 for 2025, line 48a: business losses carried to tax year 2026 (excluding abroad), field 079.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/service/reporting-and-payment-2025-annual-tax-report-for-individuals/he/Service_Pages_Income_tax_annual-report-2026_itc1301-2025.pdf",
+      "raw_snippet": "יתרות להעברה לשנת מס 2026 079 א. הפסדים מעסק וממשלח יד",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s40-b1b-second-limb",
+      "claim": "Section 40(b)(1b), second limb: the parent of a child with one parent also gets the paragraph (1a) points for each child, set against that parent's income. (סעיף 40)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "וכן יובאו בחשבון כנגד הכנסתו של ההורה כאמור, על אף הוראות פסקה (1א), גם נקודות הזיכוי לפי אותה פסקה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s40-b1a-schedule",
+      "claim": "Section 40(b)(1a)(c): the (1a) schedule gives one point a child from the year the child turns 6 until the year before maturity, the father-column figure. (סעיף 40)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "נקודת זיכוי אחת בשל כל ילד החל בשנת המס שבה מלאו לו שש שנים ועד לשנת המס שקדמה לשנת בגרותו",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s1-work-income",
+      "claim": "Section 1: work income means income under section 2(2), employment, so Bituach Leumi dues on business income are dues on income that is not work income (line 54). (סעיף 1)",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "\"הכנסת עבודה\" - הכנסה לפי סעיף 2(2)",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T14:00:00Z"
+    },
+    {
+      "claim_id": "s45a-f-not-credited",
+      "claim": "Section 45A(f) (סעיף 45א): the extra 0.5% credit is on deposits not credited under 45A(b); the section itself does not say the deposits must be ones no deduction could take.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "ולא זוכה בשלהם ממס לפי סעיף קטן (ב), עד לשיעור של 0.5% מהכנסתו מעסק או ממשלח יד",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T16:00:00Z"
+    },
+    {
+      "claim_id": "s47-c-no-double",
+      "claim": "Section 47(c) (סעיף 47): an amount deducted under 47(b) or (b1) is not taken into account for section 45A, so a deposit is either deducted or credited.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "סכום שנוכה לפי סעיף קטן (ב) או (ב1) לא יובא בחשבון לצורך סעיף 45א",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T16:00:00Z"
+    },
+    {
+      "claim_id": "guide-extra-unused",
+      "claim": "ITA guide to the 2025 return: the additional credit for self-employed pension deposits is given only if no disability insurance was deducted, on the lower of the deposits not used (no deduction or credit received for them) and 0.5% of business income.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "raw_snippet": "זיכוי נוסף בגין הפקדות לקופת גמל לקצבה לעצמאים...הנמוך מבין ההפקדות שלא נוצלו...שלא התקבלו בגינן ניכוי או זיכוי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T16:00:00Z"
+    },
+    {
+      "claim_id": "guide-extra-not-entitled",
+      "claim": "ITA guide to the 2025 return also defines the excess deposits as deposits not entitled to a tax benefit, deduction or credit (the narrower reading, routed to the accountant).",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "raw_snippet": "עודף הפקדות...שלא זכאי לגביהם להטבת מס, ניכוי או זיכוי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T16:00:00Z"
+    },
+    {
+      "claim_id": "s47-d-regs",
+      "claim": "Section 47(d) (סעיף 47): the Minister of Finance, with Knesset Finance Committee approval, may set higher deduction rates than those in 47(b) for a class of people.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%A4%D7%A7%D7%95%D7%93%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94",
+      "raw_snippet": "רשאי לקבוע ניכויים בשיעורים גבוהים מהאמורים בסעיף קטן (ב) לסוג מסויים של בני",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T16:00:00Z"
+    },
+    {
+      "claim_id": "reg2-age50",
+      "claim": "Regulation 2 (תקנה 2) of the Income Tax (Deduction of Payments for Provident or Annuity) Regulations 1980: the s.47(b) deduction rate is raised for an individual who was 50 at the start of the tax year.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%28%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D_%D7%91%D7%A2%D7%93_%D7%AA%D7%92%D7%9E%D7%95%D7%9C%D7%99%D7%9D_%D7%90%D7%95_%D7%A7%D7%99%D7%A6%D7%91%D7%94%29",
+      "raw_snippet": "שזכאי לו יחיד שמלאו לו בתחילת שנת המס 50 שנה, יהיה",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T16:00:00Z"
+    },
+    {
+      "claim_id": "reg2-rate-105",
+      "claim": "Regulation 2(a)(1): 10.5% of qualifying income under s.47(b)(1), within the deduction ceiling.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%28%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D_%D7%91%D7%A2%D7%93_%D7%AA%D7%92%D7%9E%D7%95%D7%9C%D7%99%D7%9D_%D7%90%D7%95_%D7%A7%D7%99%D7%A6%D7%91%D7%94%29",
+      "raw_snippet": "10.5% מהכנסתו המזכה, שחל עליה סעיף 47(ב)(1) לפקודה ובלבד שסכום הניכוי לא יעלה על תקרת הניכוי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T16:00:00Z"
+    },
+    {
+      "claim_id": "reg2-rate-6",
+      "claim": "Regulation 2(a)(2): deposits above the 10.5% amount plus 5% of qualifying income get a further deduction of up to 6% of that income, the total within the deduction ceiling.",
+      "claim_type": "statutory",
+      "source_url": "https://he.wikisource.org/wiki/%D7%AA%D7%A7%D7%A0%D7%95%D7%AA_%D7%9E%D7%A1_%D7%94%D7%9B%D7%A0%D7%A1%D7%94_%28%D7%A0%D7%99%D7%9B%D7%95%D7%99_%D7%AA%D7%A9%D7%9C%D7%95%D7%9E%D7%99%D7%9D_%D7%91%D7%A2%D7%93_%D7%AA%D7%92%D7%9E%D7%95%D7%9C%D7%99%D7%9D_%D7%90%D7%95_%D7%A7%D7%99%D7%A6%D7%91%D7%94%29",
+      "raw_snippet": "מאותה הכנסה, ובלבד שהסכום הכולל של הניכוי לא יעלה על תיקרת הניכוי",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T16:00:00Z"
+    },
+    {
+      "claim_id": "guide-age50",
+      "claim": "ITA guide to the 2025 return: someone who turned 50 on or before 1.1.2025 gets increased deduction rates on income that is not salary, up to 10.5% instead of 7%.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "raw_snippet": "ניכוי מוגדל לגיל 50...מלאו לך 50 שנה...אתה זכאי בשל הכנסה שאינה ממשכורת...בשיעורים מוגדלים...עד 10.5% במקום 7%",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T16:00:00Z"
+    },
+    {
+      "claim_id": "guide-age50-caps",
+      "claim": "ITA guide to the 2025 return: the increased age-50 deduction stays within the maximum amounts 11,508 or 18,084 NIS.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-guide-knowyourright/he/Guides_IncomeTax_da-2025.pdf",
+      "raw_snippet": "לסכומים המרביים...11,508...18,084",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T16:00:00Z"
+    },
+    {
+      "claim_id": "booklet-mutav-election",
+      "claim": "2025 deductions booklet: a taxpayer may take the section 47 deduction and the section 45A credit as a mutav member or as a non-mutav, whichever is better for him.",
+      "claim_type": "official",
+      "source_url": "https://www.gov.il/BlobFolder/generalpage/income-tax-annual-deductions-booklet/he/generalInformation_income-tax-yearly-deductions-booklet_yearly-deductions-booklet-2025.pdf",
+      "raw_snippet": "בהתאם לאפשרות המטיבה עמו",
+      "confidence": "high",
+      "fetched_at": "2026-12-08T16:00:00Z"
+    }
+  ]
+}

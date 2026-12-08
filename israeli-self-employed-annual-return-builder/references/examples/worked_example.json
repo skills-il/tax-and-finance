@@ -1,0 +1,21 @@
+{
+  "tax_year": 2025,
+  "sex": "male",
+  "child_column": "father",
+  "children": [{"birth_year": 2015}, {"birth_year": 2022}],
+  "degrees": [{"kind": "BA", "completion_year": 2023, "study_years": 3}],
+  "vat_status": "murshe",
+  "business_turnover": 340000,
+  "vat_reported_turnover": 352000,
+  "business_income": 260000,
+  "pension_self_deposits": 36000,
+  "keren_hishtalmut_deposits": 11700,
+  "btl_paid_on_business": 30000,
+  "donations": 2000,
+  "advances_paid": 30000,
+  "rentals": [{"name": "Petah Tikva flat", "monthly_rent": 7000, "months": 12,
+               "expenses_annual": 8000, "depreciation_annual": 12000}],
+  "fixed_rate_income": [{"source": "bank deposit interest, Form 867", "amount": 4000, "rate": 0.25, "withheld": 1000}],
+  "has_bank_interest_or_securities": true,
+  "forms_867_received": true
+}
