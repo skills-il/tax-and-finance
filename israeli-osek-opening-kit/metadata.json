@@ -1,0 +1,68 @@
+{
+  "display_name": {
+    "he": "ערכת פתיחת תיק עוסק",
+    "en": "Osek Opening Kit"
+  },
+  "display_description": {
+    "he": "אינו ייעוץ מס ואינו דוח שהוגש. למי שעומד להתחיל לעבוד כעצמאי, כפרילנסר או עם עסק קטן, ורוצה לפתוח תיק בלי לנחש. עונים על כמה שאלות: מה תעשו, כמה אתם צפויים להכניס, מי הלקוחות, האם אתם גם שכירים, מתי מתחילים, איפה תעבדו ואיזה ציוד תקנו. הסקיל בודק אם העיסוק שלכם ברשימת העיסוקים שחייבים להירשם כעוסק מורשה, מחשב את המחזור השנתי כמו שהחוק מחשב לעסק חדש, ומשווה לתקרת עוסק פטור של השנה. בסוף מקבלים חבילה אחת: סיכום קצר שאומר אם עוסק מורשה הוא חובה ולמה, וכשהוא לא חובה מציג את שני המסלולים, כולל מסלול עסק זעיר, פנסיה חובה ומע\"מ אפס ללקוח בחו\"ל, רשימה מסודרת לפתיחת התיק במע\"מ, במס הכנסה ובביטוח לאומי עם הקישור, המסמכים ומה מקבלים בחזרה, דף פרטים שכבר מולא מהתשובות שלכם, ולוח מועדים לשנה הראשונה שאפשר לייבא ליומן בטלפון. למה זה חשוב: הבחירה בין פטור למורשה קובעת את החשבוניות, את הדיווחים ואת התזרים שלכם לכל השנה, והמועדים הראשונים מגיעים כבר ביום הפתיחה. לא מיועד לניהול עסק שכבר פועל, לדוח השנתי, להגשת דוחות מע\"מ שוטפים או לפתיחת חברה.",
+    "en": "Not tax advice and not a filed return. For anyone about to start working for themselves, as a freelancer or with a small business, who wants to open their file without guessing. Answer a few questions: what you will do, how much you expect to bring in, who your clients are, whether you also have a salaried job, when you start, where you will work and what equipment you will buy. The skill checks whether your occupation is on the list that must register as osek murshe, works out your annual turnover the way the law does for a new business, and compares it with this year's osek patur ceiling. You get one pack: a short summary saying whether osek murshe is mandatory and why, with both paths when it is not, including the micro-business track, the mandatory pension deposit and zero-rated VAT for a client abroad, an ordered checklist for opening your file with VAT, income tax and Bituach Leumi with the link, the documents and what you get back, a details sheet already filled from your answers, and a first-year deadline calendar you can import to your phone. Why it matters: the patur or murshe choice sets your invoices, your reports and your cash flow for the whole year, and the first deadlines start on opening day. Not for running an existing business, the annual return, filing regular VAT reports or opening a company."
+  },
+  "tags": {
+    "he": [
+      "עוסק פטור",
+      "עוסק מורשה",
+      "פתיחת תיק",
+      "עצמאים",
+      "ביטוח לאומי",
+      "מע\"מ"
+    ],
+    "en": [
+      "osek-patur",
+      "osek-murshe",
+      "business-registration",
+      "self-employed",
+      "bituach-leumi",
+      "vat"
+    ]
+  },
+  "author": "skills-il",
+  "version": "1.0.0",
+  "category": "tax-and-finance",
+  "supported_agents": [
+    "claude-code",
+    "cursor",
+    "github-copilot",
+    "windsurf",
+    "opencode",
+    "codex",
+    "openclaw",
+    "antigravity",
+    "gemini-cli",
+    "grok-build",
+    "chatgpt",
+    "claude-ai",
+    "claude-desktop",
+    "manus",
+    "gemini-spark",
+    "grok"
+  ],
+  "openclaw": true,
+  "requires_filesystem": false,
+  "volatility": "legislative",
+  "authoritative_sources": [
+    "https://www.gov.il/he/pages/vat-rate-amount-new",
+    "https://www.gov.il/he/service/request-open-exempt-dealer-via-internet",
+    "https://www.gov.il/he/service/vat-821",
+    "https://www.gov.il/he/service/itc5329",
+    "https://www.gov.il/he/pages/vat-to-the-new-dealer",
+    "https://www.gov.il/he/pages/income-tax-guide-open-business",
+    "https://www.gov.il/he/pages/pa151025-2",
+    "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף_(רישום)",
+    "https://www.btl.gov.il/Insurance/Rates/Pages/לעצמאים.aspx",
+    "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/howtoregister.aspx",
+    "https://www.gov.il/he/pages/pa131026-1",
+    "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+    "https://he.wikisource.org/wiki/חוק_מס_ערך_מוסף"
+  ],
+  "domain_checklist_version": 1
+}

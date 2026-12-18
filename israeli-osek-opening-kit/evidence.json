@@ -1,0 +1,2358 @@
+{
+ "skill_slug": "israeli-osek-opening-kit",
+ "schemaVersion": "1.0",
+ "generated_at": "2026-12-17T22:30:00Z",
+ "claims": [
+  {
+   "claim_id": "patur-ceiling-2026",
+   "claim": "The osek patur turnover ceiling under section 1 of the VAT Law is NIS 122,833 from 1.1.2026 (ITA amounts table).",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-rate-amount-new",
+   "raw_snippet": "סעיף 1 לחוק \"עוסק פטור\" - עוסק שמחזור עסקאותיו אינו עולה על 1.1.2026 1.1.2026 122,833",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "patur-ceiling-2026-def",
+   "claim": "Statutory definition: an osek patur is a dealer whose turnover in all his businesses does not exceed NIS 122,833 a year.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-rate-amount-new",
+   "raw_snippet": "''עוסק פטור'' - עוסק שמחזור העסקאות שלו בכל עסקיו אינו עולה על 122,833 שקלים חדשים לשנה",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "patur-ceiling-2026-svc",
+   "claim": "Online patur opening requires expected annual turnover not above the ceiling for that year, 122,833 in 2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/request-open-exempt-dealer-via-internet",
+   "raw_snippet": "מחזור העסקאות השנתי הצפוי לא יעלה על הסכום הקבוע לאותה שנה, כפי שקבוע בהוראות חוק המע\"מ לעניין עוסק פטור (בשנת 2026 - 122,833 ₪).",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "patur-ceiling-annual-update",
+   "claim": "The determining amount is updated once a year; as of January 2026 it is NIS 122,833.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=4",
+   "raw_snippet": "(הסכום מתעדכן פעם בשנה, נכון לינואר 2026 הסכום הקובע הינו 122,833 ₪).",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "patur-ceiling-2025",
+   "claim": "The ceiling was NIS 120,000 in 2025 and NIS 122,833 in 2026 (Kol Zchut, secondary).",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עוסק_פטור",
+   "raw_snippet": "יעבור את הסכום של 122,833 ₪ (נכון לשנת 2026) (120,000 ₪ בשנת 2025).",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "patur-salaried-business-only",
+   "claim": "A salaried person with a patur business keeps patur status if business income alone is under the ceiling; salary does not count toward the VAT ceiling but is reported for income tax.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עוסק_פטור",
+   "raw_snippet": "העוסק שומר על מעמדו כעוסק פטור מבחינת מע\"מ, ללא קשר לגובה השכר שהוא מקבל בעבודתו כשכיר",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "turnover-annualise-new",
+   "claim": "Regulation 14(b): a dealer who has not started or operated under a month before registration has turnover computed on the estimated amount for the coming tax year as if operating the whole year.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף_(רישום)",
+   "raw_snippet": "ואם טרם החל בעסקיו או פעל פחות מחודש קודם הרישום - על פי הסכום המשוער בשנת המס הבאה כאילו יפעל בכל אותה שנה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "turnover-midyear-rule",
+   "claim": "Turnover definition: if during the current year it becomes clear that current-year turnover exceeds or will exceed the prior figure, the higher amount is treated as the turnover from that day to year end; equipment sales are excluded.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-rate-amount-new",
+   "raw_snippet": "יראו מאותו יום ועד לתום שנת המס את הסכום הגבוה יותר כמחזור העסקאות של העוסק לענין זה, \"עסקאות\" - למעט מכירת ציוד;",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "midyear-crossing-switch",
+   "claim": "If a patur expects to cross the ceiling mid-year, notify the Tax Authority and switch to murshe, preferably before the crossing payment; input VAT from the patur period cannot be claimed retroactively.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עוסק_פטור",
+   "raw_snippet": "כדאי לעשות פעולה זו לפני קבלת התשלום שחוצה את התקרה השנתית.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "midyear-no-retro",
+   "claim": "No retroactive input-VAT credit for expenses incurred while patur.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עוסק_פטור",
+   "raw_snippet": "חשוב לדעת שאי אפשר לדרוש רטרואקטיבית קיזוז מע\"מ על הוצאות שהיו לעסק מתחילת השנה כאשר היה מוגדר כעוסק פטור",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "patur-over-ceiling-office",
+   "claim": "A patur whose turnover exceeds the determining amount must go to a regional VAT office to change classification to murshe.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=4",
+   "raw_snippet": "אם סווגת כ״עוסק פטור״ אך מחזור העסקאות שלך גבוה מ״הסכום הקובע״, עליך לגשת למשרד אזורי של מע״מ על מנת לשנות את סיווגך ל״עוסק מורשה״.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "reg13-intro",
+   "claim": "Regulation 13: a dealer in the listed groups is registered as osek murshe even if by turnover he would be a small dealer.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף_(רישום)",
+   "raw_snippet": "עוסק הנמנה על אחת מהקבוצות המנויות להלן ירשום אותו המנהל כעוסק מורשה גם אם על פי סכום מחזור עסקותיו או מספר המועסקים בעסק הוא היה נחשב כעוסק זעיר",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "reg13-1",
+   "claim": "Regulation 13(1) list of liberal professions, plus 6A-type services for those services only.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף_(רישום)",
+   "raw_snippet": "בעל מקצוע חפשי שהוא: אגרונום, אדריכל, הנדסאי, חוקר פרטי, טוען רבני, טכנאי, טכנאי שיניים, יועץ לארגון, יועץ לניהול, יועץ מדעי, יועץ מס, כלכלן, מהנדס, מודד, מנהל חשבונות, מתורגמן, סוכן ביטוח, עורך דין, רואה חשבון או שמאי, בעל מעבדה כימית או רפואית, וכן עוסקים שעיסוקם מתן שירותים מהסוגים המפורטים בתקנה 6א לתקנות מס ערך מוסף, תשל״ו-1976, ולגבי אותם שירותים בלבד;",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "reg13-2",
+   "claim": "Regulation 13(2): physician, including psychologist, physiotherapist, veterinarian, dentist or dental practitioner.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף_(רישום)",
+   "raw_snippet": "רופא, לרבות פסיכולוג, פיזיותרפיסט, רופא וטרינר, רופא שיניים או מרפא שיניים;",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "reg13-3",
+   "claim": "Regulation 13(3): owner of a driving school.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף_(רישום)",
+   "raw_snippet": "בעל בית ספר לנהיגה על פי רשיון שניתן לפי סעיף 15 לפקודת התעבורה;",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "reg13-4",
+   "claim": "Regulation 13(4): school owner incl. kindergarten (not a non-profit), and vocational/arts/sports instruction to groups of at least five, except incidental instruction of up to thirty days a year.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף_(רישום)",
+   "raw_snippet": "לקבוצות שבכל אחת מהן לא פחות מחמישה תלמידים, להוציא הדרכה מקרית של לא יותר משלושים ימי הדרכה בכל קבוצות התלמידים אשר הופעלו באותה שנת מס;",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "reg13-4a",
+   "claim": "Regulation 13(4) opening words: owner of a school including kindergarten that is not a non-profit.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף_(רישום)",
+   "raw_snippet": "בעל בית ספר לרבות גן ילדים, שבו לומדים או מתחנכים תלמידים באופן שיטתי ושאיננו מלכ״ר",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "reg13-5",
+   "claim": "Regulation 13(5): real-estate dealer or broker.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף_(רישום)",
+   "raw_snippet": "סוחר מקרקעין או מתווך מקרקעין;",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "reg13-6",
+   "claim": "Regulation 13(6): vehicle dealer and vehicle broker.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף_(רישום)",
+   "raw_snippet": "סוחר רכב ומתווך רכב;",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "reg13-7-8",
+   "claim": "Regulation 13(7)-(8): a company and a cooperative society.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף_(רישום)",
+   "raw_snippet": "חברה הרשומה כדין לפי פקודת החברות;",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "reg13-govil",
+   "claim": "ITA guide: anyone in a regulation-13 occupation such as doctor, architect, technician, rabbinical pleader or bookkeeper must register as murshe regardless of turnover.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=4",
+   "raw_snippet": "אם אתה בעל עיסוק/מקצוע הנמנה בתקנה 13 לתקנות מס ערך מוסף (רישום) התשל\"ו 1976 כגון: רופא, אדריכל, טכנאי, טוען רבני ומנהל חשבונות, עליך להירשם כעוסק מורשה (וזאת ללא כל קשר לגובה מחזור העסקאות השנתי הצפוי).",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "reg13-online-bar",
+   "claim": "The online patur service is only for businesses not listed in regulation 13 (e.g. liberal professions such as lawyers and accountants).",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/request-open-exempt-dealer-via-internet",
+   "raw_snippet": "העסק אינו נמנה על העיסוקים המפורטים בתקנה 13 לתקנות מס ערך מוסף (רישום), הקובעת סוגי עיסוק המחייבים פתיחת תיק עוסק מורשה",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "salaried-6a-exception",
+   "claim": "Service providers whose main income is salary, pension or allowance and who serve a business, non-profit or financial institution in listed services (lecturing, teaching, translation, writing or editing, artistic performance, insurance agent and others) need not register as murshe; VAT from the first shekel falls on the recipient.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עוסק_פטור",
+   "raw_snippet": "אינם חייבים להירשם כעוסק מורשה, והחבות לשלם את המע\"מ, החל מהשקל הראשון, חלה על מקבל השירות.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "salaried-6a-list",
+   "claim": "List of services under the salaried-provider rule.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עוסק_פטור",
+   "raw_snippet": "מופע אמנותי (לרבות הנחיה במופע) בניית תפאורה או הכנתה, הכנה ופיקוח על מבחנים, הרצאה, הוראה, הדרכה או תרגול או השתתפות במופע שאינו מופע אמנותי, כתבנות או קצרנות, תרגום בכתב או בעל פה, כתיבה או עריכה, פישור, חברות בוועדות שהוקמו על פי דין, וכן סוכן ביטוח.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "mixed-activities",
+   "claim": "If one of several activities requires murshe registration, the whole business registers as murshe.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עוסק_פטור",
+   "raw_snippet": "מספיק שאחד מהתחומים מחייב רישום כעוסק מורשה כדי לרשום את העסק ככזה.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "export-zero-rate",
+   "claim": "Services to clients abroad only are export at a zero VAT rate; registering as murshe lets the business reclaim VAT on its Israeli expenses, so murshe may be worthwhile below the ceiling.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עוסק_פטור",
+   "raw_snippet": "ייתכן שבמקרים של ייצוא שירותים, יהיה כדאי להירשם כעוסק מורשה גם אם מחזור ההכנסות נמוך מהתקרה השנתית.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "export-zero-rate-0",
+   "claim": "Export services carry VAT at the rate of zero (0%).",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עוסק_פטור",
+   "raw_snippet": "חל עליהן מע\"מ בשיעור אפס (0%)",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "patur-no-tax-invoice",
+   "claim": "A patur may not issue tax invoices, only receipts.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=4",
+   "raw_snippet": "אינך רשאי להוציא חשבוניות מס אלא רק קבלות בגין התקבולים בשל עסקאותיך.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "patur-no-input-vat",
+   "claim": "A patur may not deduct input VAT on tax invoices issued to him.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=4",
+   "raw_snippet": "אינך רשאי לנכות מס תשומות הכלול בחשבוניות המס שהוצאו לך.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "patur-annual-declaration",
+   "claim": "A patur declares once a year, by 31 January, the turnover of the previous calendar year.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=4",
+   "raw_snippet": "אתה נדרש להגיש אחת לשנה (עד ה- 31 בינואר) הצהרה על מחזור העסקאות שלך בשנה הקלנדרית שחלפה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "patur-declaration-reg15",
+   "claim": "Regulation 15: the exempt dealer declares by 31 January each year the turnover of the previous year on the Director's form.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף_(רישום)",
+   "raw_snippet": "יצהיר עד ה־31 בינואר בכל שנה על מחזור עסקאותיו בשנה שחלפה לפי טופס שקבע המנהל.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "patur-online-service",
+   "claim": "The online service opens an osek patur file in both VAT and income tax.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/request-open-exempt-dealer-via-internet",
+   "raw_snippet": "שירות זה מאפשר להגיש בקשה לפתיחת תיק עוסק פטור במערכי המס - מע\"מ ומס הכנסה באופן מקוון.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "patur-online-btl",
+   "claim": "Data entered decides whether a BTL file is needed; if so, the Tax Authority notifies BTL automatically and the user need not contact BTL separately.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/request-open-exempt-dealer-via-internet",
+   "raw_snippet": "אם יש צורך בפתיחת תיק תועבר הודעה אוטומטית ממערכות רשות המסים למערכות הביטוח הלאומי ואין צורך לפנות לביטוח לאומי בנפרד.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "deductions-file",
+   "claim": "If the business employs workers or rents premises for the business, a withholding (deductions) file must also be opened.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/request-open-exempt-dealer-via-internet",
+   "raw_snippet": "אם העוסקים מעסיקים עובדים או שוכרים נכס לצורך פעילותם העסקית, יש לפתוח גם תיק ניכויים לדיווח על התשלום לעובדים או עבור השכירות.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "patur-attach-4440",
+   "claim": "Married couples living separately who apply separately attach Form 4440 signed by a lawyer.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/request-open-exempt-dealer-via-internet",
+   "raw_snippet": "זוגות נשואים החיים בנפרד ומעוניינים להגיש בקשה בנפרד - יצרפו טופס 4440 חתום על ידי עורך דין.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "patur-attach-bank",
+   "claim": "Attachment: bank account confirmation.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/request-open-exempt-dealer-via-internet",
+   "raw_snippet": "אישור ניהול חשבון בנק",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "patur-free",
+   "claim": "The service is free of charge.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/request-open-exempt-dealer-via-internet",
+   "raw_snippet": "השירות ניתן ללא עלות",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "f821-what",
+   "claim": "Form 821 service: request to open an osek murshe file in VAT.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/vat-821",
+   "raw_snippet": "שירות זה מאפשר להגיש בקשה לפתיחת תיק עוסק מורשה במע\"מ.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "f821-print",
+   "claim": "Print Form 821, fill and sign it, attach documents and submit by one of the listed routes.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/vat-821",
+   "raw_snippet": "יש להדפיס את טופס בקשה לפתיחת תיק עוסק מורשה (טופס 821), למלא אותו ולחתום.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "f821-physical",
+   "claim": "Physical route: come to the regional office nearest the business with the documents.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/vat-821",
+   "raw_snippet": "פיזית - יש להגיע פיזית למשרד האזורי הקרוב למקום העסק עם המסמכים.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "f821-rep",
+   "claim": "Representative route: the file can be opened through a representative.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/vat-821",
+   "raw_snippet": "מייצג - ניתן לפתוח את התיק באמצעות מייצג",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "f821-check",
+   "claim": "Attachment option: a cancelled cheque from the business current account.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/vat-821",
+   "raw_snippet": "צילום צ'ק מבוטל מחשבון עובר ושב של העסק.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "f821-get",
+   "claim": "You receive confirmation of registration as a VAT dealer and a user code and password for VAT reporting and payment.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/vat-821",
+   "raw_snippet": "אישור על רישומכם כעוסק מע\"מ. קוד משתמש וסיסמה לדיווח ולתשלום המע\"מ.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "f821-patur-too",
+   "claim": "Form 821 is the VAT file-opening request for a murshe or patur dealer.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/vat-821",
+   "raw_snippet": "טופס 821 - בקשה לפתיחת תיק מע\"מ לעוסק מורשה או פטור",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "vg3-docs",
+   "claim": "Documents for an individual: signed Form 821, ID, purchase or lease contract for the premises, bank account proof, proof of expected activity.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=3",
+   "raw_snippet": "הוכחת פעילות צפויה, המעידים על הקמת העסק ופעילותו לפי העניין, חשבוניות רכישת ציוד, הסכמי התקשרות, התרי בניה, תעודות מקצוע וכדומה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "vg3-821",
+   "claim": "Registration form fully filled and signed (Form 821).",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=3",
+   "raw_snippet": "טופס רישום מלא וחתום על כל פרטיו (טופס 821)",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "vg3-frequency",
+   "claim": "At the end of registration you are told whether you report monthly or bimonthly, by declared turnover.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=3",
+   "raw_snippet": "בתום הליך הרישום תקבל הסבר לגבי מועד הדיווח - פעם אחת לחודש או פעם אחת לחודשיים (לפי גובה מחזור העסקאות המוצהר).",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "vg3-cert",
+   "claim": "After registration you receive a temporary confirmation on the spot and in the personal area; the osek murshe certificate is mailed later.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=3",
+   "raw_snippet": "לאחר ביצוע הרישום תקבל אישור זמני על כך בו במקום וכן גם באזור האישי",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "murshe-before-activity",
+   "claim": "Registration with VAT is required before starting business activity and before issuing the first invoice.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עוסק_מורשה",
+   "raw_snippet": "חובה להירשם במשרדי המע\"מ לפני תחילת הפעילות העסקית ולפני הפקת החשבונית הראשונה.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "it-notify",
+   "claim": "Notify the assessing officer in writing no later than the day the business opens.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/income-tax-guide-open-business",
+   "raw_snippet": "עליכם להודיע על כך בכתב לפקיד השומה באזור בו מתנהל העסק, לא יאוחר מיום פתיחת העסק או תחילת העיסוק במשלח היד.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "it-fields",
+   "claim": "Details the notice must include.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/income-tax-guide-open-business",
+   "raw_snippet": "בהודעה לפקיד השומה יש למסור את הפרטים הבאים: שם מלא, מספר זהות, כתובת פרטית, מהות העיסוק, כתובת העסק, מספר הטלפון, תאריך פתיחת העסק, שם העסק ומספר עוסק במע\"מ.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "it-5329",
+   "claim": "You may fill Form 5329 (personal details and declaration of income sources) at the assessing office.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/income-tax-guide-open-business",
+   "raw_snippet": "באפשרותכם לפנות למשרד השומה באזור העסק ולמלא את טופס 5329 - דוח פרטים אישיים והצהרה על מקורות הכנסה",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "f5329-online",
+   "claim": "Form 5329 can be submitted online through the public-inquiries system: print, fill and attach it.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/itc5329",
+   "raw_snippet": "ניתן להגיש בקשה מקוונת באמצעות מערכת פניות הציבור. יש להדפיס את טופס 5329, למלא אותו ולצרף לפנייה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "f5329-106",
+   "claim": "Attachments to 5329 include Form 106 (annual salary).",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/itc5329",
+   "raw_snippet": "טופס 106 - משכורת שנתית",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "f5329-857",
+   "claim": "Attachments include Form 857 for the last two tax years.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/itc5329",
+   "raw_snippet": "טופס 857 לשתי שנות המס האחרונות",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "f5329-4435",
+   "claim": "Attachment: Form 4435, declaration choosing the registered spouse.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/itc5329",
+   "raw_snippet": "טופס 4435 - הצהרה בדבר בחירת בן זוג רשום",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "it-books",
+   "claim": "A patur or small VAT dealer is not exempt from keeping books for income tax unless exempted in writing.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/income-tax-guide-open-business?chapterIndex=2",
+   "raw_snippet": "עוסק פטור או עוסק זעיר במע''מ אינו פטור מחובת ניהול פנקסים למס הכנסה, אלא אם קיבל פטור או הקלה בכתב מפקיד השומה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "it-receipts",
+   "claim": "Record every receipt in the books immediately on receipt.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/income-tax-guide-open-business?chapterIndex=2",
+   "raw_snippet": "יש לרשום כל תקבול (כגון: מזומן, שיק, שיק דחוי, מקדמה על חשבון, כרטיס אשראי, אפליקציית תשלום) בספרי העסק מיד עם קבלתו.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "it-booklet",
+   "claim": "After the file opens the assessing officer sends an advances booklet.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/income-tax-guide-open-business?chapterIndex=3",
+   "raw_snippet": "לאחר שייפתח תיקכם במשרד השומה, פקיד השומה ישלח אליכם פנקס מקדמות.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "it-advance-15",
+   "claim": "Report turnover and pay the advance on the 15th of each month at the booklet rate.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/income-tax-guide-open-business?chapterIndex=3",
+   "raw_snippet": "באמצעות השוברים עליכם לדווח בכל 15 לחודש על מחזור העסקאות ולשלם מקדמה על חשבון המס על פי השיעור שייקבע בפנקס.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "it-no-booklet",
+   "claim": "If no advances booklet arrives within a month of notifying the assessing officer, contact the office.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/income-tax-guide-open-business?chapterIndex=3",
+   "raw_snippet": "אם לא קיבלתם פנקס מקדמות תוך חודש מיום הודעתכם לפקיד השומה על פתיחת העסק, עליכם לפנות למשרד השומה לבירור העניין.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "it-rate-binding",
+   "claim": "Until a reduction request is decided, the set rate is binding.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/income-tax-guide-open-business?chapterIndex=3",
+   "raw_snippet": "עד לקבלת החלטה בפנייתכם, מחייב השיעור שנקבע.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "adv-new-business",
+   "claim": "For a new business the advance rate follows expected turnover, set by sector and the owner's estimate.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/תשלום_מקדמות_של_עסק_עצמאי_למס_הכנסה",
+   "raw_snippet": "לעסק חדש נקבע שיעור המקדמות בהתאם למחזור העסקי (ההכנסות) הצפוי של העסק. המחזור העסקי הצפוי נקבע בהתאם לענף שבעל העסק משתייך אליו ולפי השערה של בעל העסק.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "adv-from-revenue",
+   "claim": "Advances are computed on revenue, not profit.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/תשלום_מקדמות_של_עסק_עצמאי_למס_הכנסה",
+   "raw_snippet": "את שיעור המקדמות יש לחשב מתוך ההכנסות (הסכומים שנרשמו בכל הקבלות שהוציא בעל העסק מאז הדיווח האחרון) ולא מתוך הרווחים (הכנסות בניכוי הוצאות).",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "it-annual-apr30",
+   "claim": "The annual return is due by 30 April after the tax year.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/income-tax-guide-open-business?chapterIndex=5",
+   "raw_snippet": "עליכם למלא ולהגיש דו\"ח שנתי על הכנסותיכם והוצאותיכם לשנת המס שהסתיימה, עד ה-30 לאפריל לאחר תום שנת המס.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "it-annual-may31",
+   "claim": "Only those REQUIRED to file online (חייבים בהגשת דוח באופן מקוון) or who keep double-entry books may file by 31 May of the following year; everyone else files by 30 April. Filing online voluntarily does not move the deadline.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/income-tax-guide-open-business?chapterIndex=5",
+   "raw_snippet": "אם הנכם חייבים בהגשת דוח באופן מקוון או מנהלים מערכת ספרים בשיטת החשבונאות הכפולה תוכלו להגיש את הדו\"ח עד 31 למאי, בשנה שלאחר תום שנת המס.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "micro-auto-patur",
+   "claim": "Section 87C (סעיף 87ג לפקודת מס הכנסה): an exempt dealer is registered as a micro-business owner by the assessing officer even without a request, and may ask to cancel it.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/פקודת_מס_הכנסה",
+   "raw_snippet": "ואולם אם היה היחיד עוסק פטור כהגדרתו בחוק מס ערך מוסף, ירשום אותו פקיד השומה כבעל עסק זעיר אף בלא הגשת בקשה כאמור",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "micro-ceiling",
+   "claim": "Micro-business: patur or murshe with annual turnover up to the legal ceiling, about 122,833 in 2026, meeting all other conditions.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/request-transfer-to-micro-business-owner",
+   "raw_snippet": "עוסק פטור או עוסק מורשה, שמחזור העסקאות השנתי שלו הוא עד התקרה שנקבעה בחוק, שנכון לשנת 2026 היא כ-122,833 ₪, ועומד בנוסף בכל התנאים שנקבעו בחוק.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "micro-report-0331",
+   "claim": "The micro-business shortened annual report is due by 31.3 of the following year.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/report-and-payment-for-micro-business-owner",
+   "raw_snippet": "יש להגיש עד ה-31.3 של השנה העוקבת.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "micro-report-30pct",
+   "claim": "The shortened report applies a 30% expense deduction from turnover.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/report-and-payment-for-micro-business-owner",
+   "raw_snippet": "ולקבל ניכוי הוצאות של 30% מהמחזור.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "micro-coord-2512",
+   "claim": "A micro-business owner must do tax coordination online each year, by 25.12 of that year.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עסק_זעיר",
+   "raw_snippet": "יש לבצע את התיאום עד 25.12 באותה שנה.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "micro-no-advances",
+   "claim": "In most cases a micro-business owner is not required to pay income tax advances.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עסק_זעיר",
+   "raw_snippet": "ברוב המקרים, בעל עסק זעיר לא יידרש לשלם מקדמות למס הכנסה",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "micro-exclusions",
+   "claim": "Exclusions from micro-business status include employing workers and income from one's employer.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עסק_זעיר",
+   "raw_snippet": "הוא מעסיק עובדים;",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "micro-exclusions-employer",
+   "claim": "Exclusion: part of the business income came from a person who is the dealer's employer in the tax year.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עסק_זעיר",
+   "raw_snippet": "חלק מהכנסת העסק התקבלה מאדם שהוא מעסיקו של העוסק בשנת המס;",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "micro-exclusions-25",
+   "claim": "Exclusion: more than 25% of income from a relative or from an employer in the previous three tax years.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עסק_זעיר",
+   "raw_snippet": "יותר מ־25% מהכנסות העסק התקבלו מקרוב של העוסק או ממי שהיה מעסיקו במהלך שלוש שנות המס הקודמות;",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "vat-rate-18",
+   "claim": "VAT rate is 18% as of January 2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=5",
+   "raw_snippet": "(נכון לינואר 2026 שיעור המע״מ הוא 18%)",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "books-7y",
+   "claim": "Keep books and business records for seven years.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=5",
+   "raw_snippet": "את פנקסי החשבונות, הרישומים ומסמכים אחרים הקשורים לניהול העסק עליך לשמור במשך שבע שנים.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "bimonthly-2026",
+   "claim": "Dealers with turnover up to NIS 1,775,000 (as of 1/1/2026) report bimonthly.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=9",
+   "raw_snippet": "עוסקים שמחזור עסקאותיהם בשנה הקובעת הינו עד 1,775,000 ₪ (נכון ל - 1/1/2026) ידווחו את הדו\"ח למע\"מ אחת לחודשיים.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "bimonthly-2026-table",
+   "claim": "Section 67A(2) bimonthly threshold 1,775,000 from 1.1.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-rate-amount-new",
+   "raw_snippet": "סעיף 67 א(2) קביעת תקופת דיווח על פי מחזור העסקאות של העוסק- דיווח דו-חודשי למחזור עד 1.1.2026 1.1.2026 1,775,000",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "bimonthly-2027",
+   "claim": "From 01.01.2027 the determining turnover is NIS 1,805,000 (Kol Zchut, secondary).",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/הגשת_דו\"חות_תקופתיים_ותשלום_מס_ערך_מוסף",
+   "raw_snippet": "החל מיום 01.01.2027 יעמוד סכום מחזור העסקאות הקובע על סך של 1,805,000 ₪ כך שעוסק שמחזור עסקאותיו הוא עד 1,805,000 ₪ יגיש את הדו\"ח למע\"מ אחת לחודשיים",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "vat-15-days",
+   "claim": "File the periodic report within 15 days of the end of the period.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=9",
+   "raw_snippet": "עליך להגיש את הדו״ח בתוך 15 יום מתום תקופת הדיווח.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "vat-online-19",
+   "claim": "Dealers who report and pay online may pay by the 19th of the month.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=9",
+   "raw_snippet": "עוסקים אשר ידווחו וישלמו באופן מקוון יהיו רשאים לשלם את המס הנובע מהדו\"ח עד ה - 19 לחודש.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "vat-late-fine-252",
+   "claim": "Late-filing fine of NIS 252 per two weeks or part (section 94) from 1.7.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-rate-amount-new",
+   "raw_snippet": "לא הגיש החייב במס במועד דו\"ח שיש להגישו לפי חוק זה, יהא חייב בקנס פיגורים של 252 ש\"ח לכל שבועיים או חלק מהם.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "alloc-5000",
+   "claim": "From 01.06.2026 a tax invoice above NIS 5,000 before VAT requires a 9-digit allocation number.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=14",
+   "raw_snippet": "01.06.2026 הנפקת חשבונית בסכום העולה על 5,000 ₪ (ללא מע\"מ) תחייב קבלת מספר הקצאה בן 9 ספרות מרשות המסים.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-15th",
+   "claim": "The 15th of each month is the statutory reporting and payment date for VAT periodic reports and income tax advances.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "ב-15 לכל חודש חל מועד הדיווח והתשלום לדוחות התקופתיים למע\"מ ולמקדמות מס הכנסה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-weekend",
+   "claim": "When the statutory date falls on Friday, Saturday or Sunday it is postponed to the next business day (Monday).",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "ביום שישי, שבת או ראשון, אזי מועד הדיווח והתשלום התקופתי ידחה ליום העסקים שבא לאחר יום המנוחה השבועי.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-2026-16.2.2026",
+   "claim": "2026 table: period ינואר, VAT periodic report and income tax advance due 16.2.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "ינואר 16.2.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-2026-16.3.2026",
+   "claim": "2026 table: period פברואר, VAT periodic report and income tax advance due 16.3.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "פברואר 16.3.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-2026-27.4.2026",
+   "claim": "2026 table: period מרץ, VAT periodic report and income tax advance due 27.4.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "מרץ 27.4.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-2026-18.5.2026",
+   "claim": "2026 table: period אפריל, VAT periodic report and income tax advance due 18.5.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "אפריל 18.5.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-2026-15.6.2026",
+   "claim": "2026 table: period מאי, VAT periodic report and income tax advance due 15.6.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "מאי 15.6.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-2026-15.7.2026",
+   "claim": "2026 table: period יוני, VAT periodic report and income tax advance due 15.7.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "יוני 15.7.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-2026-17.8.2026",
+   "claim": "2026 table: period יולי, VAT periodic report and income tax advance due 17.8.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "יולי 17.8.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-2026-24.9.2026",
+   "claim": "2026 table: period אוגוסט, VAT periodic report and income tax advance due 24.9.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "אוגוסט 24.9.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-2026-19.10.2026",
+   "claim": "2026 table: period ספטמבר, VAT periodic report and income tax advance due 19.10.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "ספטמבר 19.10.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-2026-16.11.2026",
+   "claim": "2026 table: period אוקטובר, VAT periodic report and income tax advance due 16.11.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "אוקטובר 16.11.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-2026-15.12.2026",
+   "claim": "2026 table: period נובמבר, VAT periodic report and income tax advance due 15.12.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "נובמבר 15.12.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "dates-2026-18.1.2027",
+   "claim": "2026 table: period דצמבר, VAT periodic report and income tax advance due 18.1.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "דצמבר 18.1.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "btl-register-start",
+   "claim": "Notify BTL immediately when you start working as self-employed.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/howtoregister.aspx",
+   "raw_snippet": "אם אתה מתחיל לעבוד כעצמאי, עליך להודיע לנו על כך מיד עם תחילת העבודה, כדי שתהיה מבוטח כעצמאי.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-one-process",
+   "claim": "When opening a file on the Tax Authority site, tick the option to open a BTL file too; available also for patur.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/howtoregister.aspx",
+   "raw_snippet": "כשאתה פותח תיק באתר רשות המסים, תסמן שברצונך לפתוח גם תיק בביטוח הלאומי, תמלא את הפרטים הנדרשים, בקשתך תועבר למערכות הביטוח הלאומי ונפתח לך תיק. השירות מיועד גם למי שרוצה לפתוח תיק עוסק פטור.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-6101-route",
+   "claim": "If the tax file is already open and only BTL remains, fill the multi-year report form online or by hand.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/howtoregister.aspx",
+   "raw_snippet": "אם כבר פתחת תיק ברשות המסים ואתה צריך לפתוח תיק רק בביטוח הלאומי - עליך למלא טופס דין וחשבון רב שנתי.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-6101-number",
+   "claim": "The BTL multi-year report form (דין וחשבון רב שנתי) is Form 6101 (טופס 6101).",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/טפסים%20ואישורים/forms/insurance_forms/Pages/default.aspx",
+   "raw_snippet": "דין וחשבון רב שנתי (6101)",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-estimate",
+   "claim": "The form asks for personal details and expected scope of work; contributions follow the declared estimate.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/howtoregister.aspx",
+   "raw_snippet": "בטופס עליך למלא פרטים אישיים, ופרטים על היקף העבודה הצפוי.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-change-quarterly",
+   "claim": "The income declaration can be changed once every three months.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/howtoregister.aspx",
+   "raw_snippet": "ניתן לשנות את ההצהרה על ההכנסות פעם בשלושה חודשים",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-entitlement",
+   "claim": "Benefit entitlement is checked only for those registered as self-employed who pay on time; work-injury benefit requires registration before the injury.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/howtoregister.aspx",
+   "raw_snippet": "עצמאיים - זכאות לדמי פגיעה בעבודה מותנית ברישום כעצמאי/ת לפני הפגיעה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-def-20h",
+   "claim": "Self-employed definition: works in the occupation at least 20 hours a week on average.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/default.aspx",
+   "raw_snippet": "עוסק במשלח ידו 20 שעות בשבוע בממוצע לפחות.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-def-6885",
+   "claim": "Or average monthly income at least 50% of the average wage, 6,885 from 01.01.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/default.aspx",
+   "raw_snippet": "הכנסתו החודשית הממוצעת ממשלח ידו שווה או עולה על 50% מהשכר הממוצע - 6,885 (החל ב- 01.01.2026)",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-def-12h",
+   "claim": "Or at least 12 hours a week and income at least 15% of the average wage, NIS 2,065 from 01.01.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/default.aspx",
+   "raw_snippet": "עוסק במשלח ידו 12 שעות בשבוע בממוצע לפחות, והכנסתו החודשית הממוצעת ממשלח ידו שווה או עולה על 15% מהשכר הממוצע - 2,065 ש\"ח (החל ב- 01.01.2026).",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-def-else",
+   "claim": "Otherwise treated as having income not from work.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/default.aspx",
+   "raw_snippet": "עובד עצמאי שאינו עונה על אף אחד מהתנאים האלה, ייחשב כבעל הכנסה שלא מעבודה לעניין תשלום דמי ביטוח וזכאות לקצבאות.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-rate-reduced",
+   "claim": "Reduced rate on monthly income up to NIS 7,703: national insurance 4.47% plus health 3.23%, total 7.7%.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/לעצמאים.aspx",
+   "raw_snippet": "על הכנסה חודשית 7,703 ש\"ח - (שיעור מופחת)",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-rate-full",
+   "claim": "Full rate on monthly income above NIS 7,703 up to the maximum of NIS 51,910: 12.83% plus 5.17%, total 18%.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/לעצמאים.aspx",
+   "raw_snippet": "על הכנסה חודשית מעל 7,703 ש\"ח ועד ההכנסה המרבית החייבת בדמי ביטוח בסך 51,910 ש\"ח לחודש - (שיעור רגיל)",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-rate-numbers",
+   "claim": "Rates table: NI 4.47% and 12.83%; health 3.23% and 5.17%; totals 7.7% and 18%.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/לעצמאים.aspx",
+   "raw_snippet": "דמי ביטוח לאומי 4.47% 12.83% דמי ביטוח בריאות 3.23% 5.17% סך הכול 7.7% 18%",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-min-income",
+   "claim": "Anyone with income below NIS 3,442 a month pays on the minimum income.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/לעצמאים.aspx",
+   "raw_snippet": "מי שהכנסתו נמוכה מ- 3,442 ש\"ח לחודש, ישלם דמי ביטוח מהכנסה מזערית.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-circ-min-income",
+   "claim": "2026 circular: minimum monthly income for a self-employed person NIS 3,442.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/HozrimBituah/Hozrim/_מקדמות_ודמי_ביטוח_לעצמאים_2026__.pdf",
+   "raw_snippet": "סכום הכנסה מינימלית חודשית לעובד עצמאי ₪ 3,442",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-circ-min-adv",
+   "claim": "2026 circular: minimum monthly advance for a self-employed person NIS 265.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/HozrimBituah/Hozrim/_מקדמות_ודמי_ביטוח_לעצמאים_2026__.pdf",
+   "raw_snippet": "מקדמה חודשית מינימלית לעובד עצמאי ₪ 265",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-circ-max-adv",
+   "claim": "2026 circular: maximum monthly advance for a self-employed person NIS 8,550.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/HozrimBituah/Hozrim/_מקדמות_ודמי_ביטוח_לעצמאים_2026__.pdf",
+   "raw_snippet": "מקדמה חודשית מקסימלית לעובד עצמאי ₪ 8,550",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-circ-max",
+   "claim": "The maximum income for contributions in 2026 is NIS 51,910 a month.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/HozrimBituah/Hozrim/_מקדמות_ודמי_ביטוח_לעצמאים_2026__.pdf",
+   "raw_snippet": "התקרה המירבית לתשלום דמי ביטוח בשנת 2026 היא ₪ 51,910 לחודש",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-52pct",
+   "claim": "Section 345: income for contributions is reduced by 52% of the national insurance contributions owed (excluding health), so actual contributions are slightly below a flat calculation.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/hishov.dmey.bituach.aspx",
+   "raw_snippet": "52% מסכום דמי הביטוח הלאומי שחייב המבוטח (לא כולל דמי ביטוח בריאות).",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-standing-22",
+   "claim": "Standing-order payments are charged on the 22nd of each month for the previous month.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/howtopay.aspx",
+   "raw_snippet": "התשלום מתבצע ב-22 לכל חודש עבור החודש הקודם.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-salaried-band",
+   "claim": "For someone also salaried, salary fills the reduced band first; self-employed income above the band is charged at 18% (Kol Zchut example).",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/דמי_ביטוח_לאומי_לעצמאי_עם_מקורות_הכנסה_נוספים",
+   "raw_snippet": "כל הכנסתו כעצמאי היא חלק מההכנסה שעולה על מדרגת הגבייה הראשונה (7,703 ₪) ולכן היא תחויב בשיעור המירבי לעצמאים - 18%.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-salaried-max",
+   "claim": "Salary counts toward the monthly maximum of NIS 51,910 before self-employed income.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/דמי_ביטוח_לאומי_לעצמאי_עם_מקורות_הכנסה_נוספים",
+   "raw_snippet": "כעובד שכיר יחויב המבוטח עד לגובה ההכנסה המירבית לחודש (51,910 ₪, נכון ל-2026).",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "vat-bimonthly-pairs",
+   "claim": "Bimonthly periods are two-month pairs; the guide example says the 03/2026-04/2026 report covers 01/03/2026 to 30/04/2026 and is due by 15/05/2026. That example uses the statutory 15th and ignores the published shift: the binding 2026 table gives 18.5.2026 for the April period (claim dates-2026-18.5.2026), and the published table wins.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=9",
+   "raw_snippet": "לדוגמה: דו״ח 04/2026-03/2026 יכלול את כל העסקאות שבוצעו בין 01/03/2026 ועד 30/04/2026, ויוגש לא יאוחר מיום 15/05/2026.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "btl-standing-28900",
+   "claim": "A bank standing order can be set up online to beneficiary code 28900.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/howtopay.aspx",
+   "raw_snippet": "להקים הרשאה לחיוב חשבון לקוד מוטב 28900 באמצעות אתר האינטרנט של הבנק.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-standing-shift",
+   "claim": "The 22nd may shift for Shabbat and holidays.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/howtopay.aspx",
+   "raw_snippet": "תאריך זה יכול להשתנות בהתאם לשבתות וחגים",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-injury-declared",
+   "claim": "Work-injury benefit may follow the income declared, even if actual income was higher.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/National%20Insurance/type_list/Self_Employed/Pages/howtoregister.aspx",
+   "raw_snippet": "דמי הפגיעה מעבודה שתקבל עשויים להיות בהתאם להכנסות שעליהן הצהרת, גם אם ההכנסות שלך היו גבוהות יותר.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "micro-2025-extension",
+   "claim": "For tax year 2025 only, the shortened report was extended to 31.8.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/report-and-payment-for-micro-business-owner",
+   "raw_snippet": "לצורך הדיווח והתשלום בגין שנת 2025 בלבד, ניתנה אורכה עד ליום 31.8.2026 לכלל העסקים בסוג תיק זה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "btl-def-6885-nis",
+   "claim": "Self-employed for BTL: average monthly income of at least NIS 6,885 (50% of the average wage, 2026) (Kol Zchut, secondary; BTL page gives the same figure).",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עובד_עצמאי_(לפי_הגדרת_המוסד_לביטוח_לאומי)",
+   "raw_snippet": "הכנסתו החודשית הממוצעת ממשלח ידו שווה או עולה על 6,885 ₪ (50% מהשכר הממוצע לפי סעיף 2, נכון ל-2026).",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "vat-guide-base",
+   "claim": "The Tax Authority VAT guide for the new dealer (מדריך לעוסק החדש, https://www.gov.il/he/pages/vat-to-the-new-dealer), chapter 4, explains patur classification and the determining amount.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=4",
+   "raw_snippet": "תוכל להיות מסווג כ״עוסק פטור״ כאשר סכום מחזור העסקאות השנתי הצפוי שלך נמוך מ״הסכום הקובע״ בחקיקה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-15.2.2027",
+   "claim": "2027 table (published 13.10.2026): period ינואר, VAT periodic report and income tax advance due 15.2.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "ינואר 15.2.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-18.3.2027",
+   "claim": "2027 table (published 13.10.2026): period פברואר, VAT periodic report and income tax advance due 18.3.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "פברואר 18.3.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-15.4.2027",
+   "claim": "2027 table (published 13.10.2026): period מרץ, VAT periodic report and income tax advance due 15.4.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "מרץ 15.4.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-24.5.2027",
+   "claim": "2027 table (published 13.10.2026): period אפריל, VAT periodic report and income tax advance due 24.5.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "אפריל 24.5.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-17.6.2027",
+   "claim": "2027 table (published 13.10.2026): period מאי, VAT periodic report and income tax advance due 17.6.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "מאי 17.6.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-15.7.2027",
+   "claim": "2027 table (published 13.10.2026): period יוני, VAT periodic report and income tax advance due 15.7.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "יוני 15.7.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-16.8.2027",
+   "claim": "2027 table (published 13.10.2026): period יולי, VAT periodic report and income tax advance due 16.8.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "יולי 16.8.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-15.9.2027",
+   "claim": "2027 table (published 13.10.2026): period אוגוסט, VAT periodic report and income tax advance due 15.9.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "אוגוסט 15.9.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-28.10.2027",
+   "claim": "2027 table (published 13.10.2026): period ספטמבר, VAT periodic report and income tax advance due 28.10.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "ספטמבר 28.10.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-15.11.2027",
+   "claim": "2027 table (published 13.10.2026): period אוקטובר, VAT periodic report and income tax advance due 15.11.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "אוקטובר 15.11.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-15.12.2027",
+   "claim": "2027 table (published 13.10.2026): period נובמבר, VAT periodic report and income tax advance due 15.12.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "נובמבר 15.12.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-17.1.2028",
+   "claim": "2027 table (published 13.10.2026): period דצמבר, VAT periodic report and income tax advance due 17.1.2028.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "דצמבר 17.1.2028",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-published",
+   "claim": "The Tax Authority published the 2027 reporting and payment dates on 13.10.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "קביעת מועדי הדיווח והתשלום - דוחות תקופתיים מע\"מ, מקדמות מס הכנסה וניכויים מס הכנסה - שנת המס 2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "dates-2027-pubdate",
+   "claim": "Publication date of the 2027 table.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "תאריך פרסום: 13.10.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "pension-duty",
+   "claim": "Since 2017 a self-employed person must deposit into pension savings at the set rates, by the end of the tax year.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+   "raw_snippet": "החל משנת 2017 עובד עצמאי חייב להפקיד באופן עצמאי סכומי כסף לצורך חיסכון פנסיוני, בשיעורים המפורטים בערך זה, וזאת עד תום שנת המס",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "pension-low",
+   "claim": "Rate 4.45% on income up to half the average wage, NIS 82,614 a year (2026).",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+   "raw_snippet": "עבור חלק מההכנסה שעד חצי מהשכר הממוצע השנתי במשק (כלומר עבור 82,614 ₪ הראשונים בשנת המס, נכון ל-2026) יש להפקיד 4.45% מההכנסה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "pension-high",
+   "claim": "Rate 12.55% on the rest of income up to the average wage, NIS 165,228 a year (2026).",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+   "raw_snippet": "עבור יתרת ההכנסה ועד גובה השכר הממוצע השנתי במשק (כלומר עד 165,228 ₪ בשנה, נכון ל-2026) - יש להפקיד 12.55%.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "pension-above",
+   "claim": "No duty to deposit on income above the average wage.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+   "raw_snippet": "אין חובה להפקיד לביטוח פנסיוני",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "pension-ages",
+   "claim": "Applies to a self-employed person aged 21 to 60 who is registered as a VAT dealer for at least 6 months.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+   "raw_snippet": "הוא בין הגילאים 60-21. הוא רשום כעוסק במס ערך מוסף לפחות 6 חודשים.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "pension-until-60",
+   "claim": "The duty applies until age 60.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+   "raw_snippet": "החובה להפקיד לביטוח פנסיוני כעצמאי חלה עד גיל 60.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "pension-6months",
+   "claim": "A business opened from July is exempt for that year; one opened by the end of June must deposit for that year.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+   "raw_snippet": "עסק שנפתח מחודש יולי ואילך חל עליו הפטור, וחובת ההפקדה לביטוח הפנסיוני עבור הכנסותיו כעצמאי תיכנס לתוקף החל משנת המס הבאה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "pension-6months-b",
+   "claim": "A business opened by the end of June must deposit for the same tax year.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+   "raw_snippet": "עסק שנפתח עד סוף חודש יוני, לא חל עליו הפטור, והוא חייב בהפקדות לביטוח הפנסיוני עוד באותה שנת מס.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "pension-salaried",
+   "claim": "Someone also salaried deposits as self-employed only if payslip deposits (employee and employer) fall short, up to the shortfall.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+   "raw_snippet": "צריך להפקיד בעצמו לביטוח הפנסיוני, רק אם הסכום שמופרש עבורו כשכיר (הפרשות המעסיק והפרשות העובד) נמוך מהסכום שעליו להפריש כעצמאי בגין הכנסותיו מהעסק, ועד לסכום זה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "pension-fine",
+   "claim": "Fine of NIS 500 (indexed) after a notice and 90 days, for self-employed with income above NIS 77,326.2 a year (2026).",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+   "raw_snippet": "רשות המסים עלולה להטיל קנסות על עצמאים שהכנסתם עולה על 77,326.2 ₪ בשנה (נכון לשנת 2026)",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "pension-fine-500",
+   "claim": "The fine is NIS 500 if the shortfall is not deposited within 90 days of the notice.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+   "raw_snippet": "יוטל קנס בסך 500 ₪ (הסכום יעודכן מדי שנה בהתאם לשיעור שינוי המדד).",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "pension-fine-90",
+   "claim": "Notice gives 90 days to complete the deposit.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+   "raw_snippet": "לפיה אם לא יפקידו תוך 90 יום את ההפרשות החסרות כדין לביטוח הפנסיוני, יוטל עליהם קנס.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "pension-patur-murshe",
+   "claim": "Both osek patur and osek murshe must deposit.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ביטוח_פנסיוני_לעובד_עצמאי",
+   "raw_snippet": "לא, גם עוסק מורשה וגם עוסק פטור חייבים להפקיד לפנסיה כעצמאיים.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "zero-rate-s30a5",
+   "claim": "VAT Law section 30(a)(5) (סעיף 30): a service to a foreign resident is zero-rated, except a service the Minister of Finance excluded; it is not treated as given to a foreign resident where the agreement is in fact to serve, besides the foreign resident, also an Israeli resident in Israel, a partnership most of whose rights belong to Israeli-resident partners, or a company treated as Israeli-resident under the Income Tax Ordinance.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/חוק_מס_ערך_מוסף",
+   "raw_snippet": "מתן שירות לתושב חוץ, למעט שירות ששר האוצר קבע לענין זה; לא יראו שירות כניתן לתושב חוץ כאשר נושא ההסכם הוא מתן השירות בפועל, נוסף על תושב החוץ, גם לתושב ישראל בישראל, לשותפות שרוב הזכויות בה הן של שותפים תושבי ישראל או לחברה שלענין פקודת מס הכנסה רואים אותה כתושבת ישראל",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "zero-rate-resident-def",
+   "claim": "Section 30(c): for zero rating, a foreign resident is one located outside Israel with no business or activity in Israel.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/חוק_מס_ערך_מוסף",
+   "raw_snippet": "תושב חוץ כהגדרתו בסעיף 1 כשהוא נמצא מחוץ לישראל ואין לו עסקים או פעילות בישראל",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "zero-rate-patur-rule",
+   "claim": "Section 30(b): a person subject to zero-rate VAT is treated as liable to tax (a registered dealer).",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/חוק_מס_ערך_מוסף",
+   "raw_snippet": "מי שחל עליו מס בשיעור אפס, דינו לענין חוק זה והתקנות על פיו כדין חייב במס.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "zero-rate-reg12a",
+   "claim": "VAT regulation 12A (תקנה 12א): no zero rate under section 30(a)(5) for a service given in connection with an asset located in Israel.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף",
+   "raw_snippet": "לענין סעיף 30(א)(5) לחוק לא יחול שיעור אפס על שירות שניתן לגבי נכס המצוי בישראל",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "withhold-clients",
+   "claim": "Certain clients must by law withhold tax from payments to the business owner.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ניכוי_מס_הכנסה_במקור_על-ידי_לקוח_של_עסק_עצמאי",
+   "raw_snippet": "החוק קובע כי לקוחות מסוימים חייבים לנכות את המס (או חלק ממנו) שבעל העסק צריך להעביר למס הכנסה, וזאת מתוך התשלום שהם עצמם משלמים לבעל העסק.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "withhold-rate",
+   "claim": "The withholding rate is set by the assessing officer for each dealer.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ניכוי_מס_הכנסה_במקור_על-ידי_לקוח_של_עסק_עצמאי",
+   "raw_snippet": "שיעור ניכוי מס במקור נקבע על ידי פקיד שומה לכל עוסק ואו חברה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "withhold-reduce",
+   "claim": "A business owner may ask the assessing officer to reduce the withholding rate or exempt him.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ניכוי_מס_הכנסה_במקור_על-ידי_לקוח_של_עסק_עצמאי",
+   "raw_snippet": "יכול לפנות לפקיד השומה במס הכנסה כדי להפחית את שיעור המס המנוכה במקור או לפטור אותו לגמרי מהניכוי.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "withhold-credit",
+   "claim": "Amounts withheld are credited against the annual tax.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ניכוי_מס_הכנסה_במקור_על-ידי_לקוח_של_עסק_עצמאי",
+   "raw_snippet": "יובאו בחשבון הסכומים שנוכו במקור ויופחתו מגובה המס שעל בעל העסק להעביר למס הכנסה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "withhold-advances",
+   "claim": "Amounts withheld can be deducted from the income tax advances.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ניכוי_מס_הכנסה_במקור_על-ידי_לקוח_של_עסק_עצמאי",
+   "raw_snippet": "ניתן להפחית את סכום המס שנוכה במקור מהסכום שבעל העסק חייב לשלם למס הכנסה במסגרת המקדמות.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "withhold-patur-2017",
+   "claim": "Since September 2017 new income tax files classified as osek patur receive an exemption from withholding.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/ניכוי_מס_הכנסה_במקור_על-ידי_לקוח_של_עסק_עצמאי",
+   "raw_snippet": "בספטמבר 2017 החליטה רשות המיסים להעניק אישור לפטור מניכוי מס במקור לבעלי תיק חדש במס הכנסה, שסווגו במע\"מ כעוסק פטור.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "withhold-cert-service",
+   "claim": "Tax Authority service: information on withholding-at-source and bookkeeping certificates, for payers and payees.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/itc-gmishurim",
+   "raw_snippet": "שירות זה מספק מידע על אודות שיעורי המס שיש לנכות במקור ומידע על אישור ניהול ספרים. המערכת מאפשרת את הדפסת האישורים.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "withhold-cert-info-only",
+   "claim": "The certificate service is information only, not an application.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/service/itc-gmishurim",
+   "raw_snippet": "מדובר בשירות לקבלת מידע בלבד, ולא בהגשת בקשות לאישור ניכוי מס במקור.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "unemp-resign-90",
+   "claim": "A voluntary resignation without a justified cause gives unemployment benefit only 90 days after work stops.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/זכאות_לדמי_אבטלה",
+   "raw_snippet": "מי שהתפטר מרצונו ללא סיבה שהוגדרה לעניין זה כמוצדקת יהיה זכאי לדמי אבטלה רק 90 יום לאחר מועד הפסקת העבודה",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "unemp-self-employed",
+   "claim": "Self-employed people and freelancers are generally not insured for unemployment.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/זכאות_לדמי_אבטלה",
+   "raw_snippet": "עובדים עצמאים או פרילנסרים לא מבוטחים בדרך כלל בביטוח אבטלה",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "btl-report-change",
+   "claim": "Additional occupations and income sources are reported to BTL when opening the file or when there is a change, on the multi-year report form.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/דמי_ביטוח_לאומי_לעצמאי_עם_מקורות_הכנסה_נוספים",
+   "raw_snippet": "יש לדווח על העיסוקים הנוספים ומקורות ההכנסה הנוספים בעת פתיחת התיק או כאשר יש שינוי באמצעות טופס דין וחשבון רב שנתי.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-age-rates",
+   "claim": "Different BTL rates apply to a self-employed person under 18 or at retirement age.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/לעצמאים.aspx",
+   "raw_snippet": "שיעורי דמי הביטוח לעובד עצמאי שטרם מלאו לו 18 או לעובד עצמאי שהגיע לגיל פרישה:",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-retirement-age",
+   "claim": "Retirement age is 67 for men and 62 to 65 for women by birth date.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/לעצמאים.aspx",
+   "raw_snippet": "גיל הפרישה לגברים הוא 67 ולנשים 62-65 בהתאם לתאריך לידתן.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "btl-calculator",
+   "claim": "The BTL rates page offers a contributions calculator.",
+   "claim_type": "statutory",
+   "source_url": "https://www.btl.gov.il/Insurance/Rates/Pages/לעצמאים.aspx",
+   "raw_snippet": "לרשותך מחשבון לחישוב דמי הביטוח",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "micro-murshe",
+   "claim": "A micro-business is not necessarily a patur: an osek murshe can also be a micro-business owner.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עסק_זעיר",
+   "raw_snippet": "גם עצמאי שמסווג כעוסק מורשה יכול להיחשב כבעל עסק זעיר",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "micro-30pct-kz",
+   "claim": "A micro-business owner may automatically deduct 30% of turnover as expenses.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עסק_זעיר",
+   "raw_snippet": "רשאי לקזז באופן אוטומטי סכום של 30% מהכנסותיו",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "micro-new-murshe-apply",
+   "claim": "A new business registered as murshe that meets the conditions applies through the online system.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עסק_זעיר",
+   "raw_snippet": "עסק חדש שמוגדר כעוסק מורשה אך עומד בתנאים",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "turnover-partial-year",
+   "claim": "Turnover for a dealer who operated only part of a year is the amount expected for the current tax year as computed under the Minister's rules; if it exceeds or will exceed, the higher amount applies from that day.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/vat-rate-amount-new",
+   "raw_snippet": "או שעסק רק בחלק מאותה שנה - הסכום העשוי להתקבל בשנת המס השוטפת",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "online-131b2",
+   "claim": "Income Tax Ordinance section 131(b2) (סעיף 131(ב2)): an individual required to file who has income under section 2(1), 2(2) or 2(8) (business, salary, סעיף 2(8)) files the annual return online.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/פקודת_מס_הכנסה",
+   "raw_snippet": "ויש לו הכנסה לפי סעיף 2(1), (2) או (8), יגיש את הדוח לפי הוראות סעיף זה באופן מקוון",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "it-annual-may31-law",
+   "claim": "Section 132 (סעיף 132): an individual required to file an online self-employed report files it by 31 May after the tax year.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/פקודת_מס_הכנסה",
+   "raw_snippet": "יגיש אותו עד יום 31 במאי שלאחר שנת המס שלגביה מוגש הדוח",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "it-annual-apr30-law",
+   "claim": "Section 132: a report under section 131 is due by 30 April of each year.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/פקודת_מס_הכנסה",
+   "raw_snippet": "יימסר לפקיד השומה לא יאוחר מיום 30 באפריל של כל שנה",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "online-own-2025",
+   "claim": "Exemption from online filing, regulation 1(1)(a): own income from sources in section 2(1), (2) and (8) up to NIS 95,820 for tax year 2025.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_הכנסה_(פטור_מהגשת_דוח_עצמאי_מקוון)",
+   "raw_snippet": "כל הכנסתו בשנת המס מן המקורות המנויים בסעיף 2(1), (2) ו־(8) לפקודה אינה עולה על 75,000 שקלים חדשים",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "online-threshold-2025",
+   "claim": "The adjusted figure for tax year 2025 is NIS 95,820.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_הכנסה_(פטור_מהגשת_דוח_עצמאי_מקוון)",
+   "raw_snippet": "לשנת המס 2025, 95,820 ש״ח",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "online-spouse",
+   "claim": "Regulation 1(1)(b): the spouse's income from those sources must also be up to the threshold.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_הכנסה_(פטור_מהגשת_דוח_עצמאי_מקוון)",
+   "raw_snippet": "הכנסתו של בן זוגו מן המקורות המנויים בסעיף 2(1), (2) ו־(8) לפקודה אינה עולה על",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "online-total",
+   "claim": "Regulation 1(1)(c): the individual's total taxable income up to the threshold, and the couple's total up to the joint figure.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_הכנסה_(פטור_מהגשת_דוח_עצמאי_מקוון)",
+   "raw_snippet": "סך כל הכנסתו החייבת של היחיד אינה עולה על 75,000 שקלים חדשים",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "online-joint-2025",
+   "claim": "The joint (couple) figure for tax year 2025 is NIS 191,640.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_הכנסה_(פטור_מהגשת_דוח_עצמאי_מקוון)",
+   "raw_snippet": "לשנת המס 2025, 191,640 ש״ח",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "online-retire",
+   "claim": "Regulation 1(2): exempt also if he and his spouse have reached retirement age.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_הכנסה_(פטור_מהגשת_דוח_עצמאי_מקוון)",
+   "raw_snippet": "הוא ובן זוגו הגיעו לגיל פרישה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "online-update-jan",
+   "claim": "The amounts are updated on 1 January each year.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_הכנסה_(פטור_מהגשת_דוח_עצמאי_מקוון)",
+   "raw_snippet": "יעודכנו ב־1 בינואר של כל שנה",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "kz-annual-apr30",
+   "claim": "Kol Zchut: the annual return is usually due 30 April of the year after the tax year.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/הגשת_דו%22ח_שנתי_למס_הכנסה",
+   "raw_snippet": "בדרך כלל יש להגיש את הדו\"ח עד 30 באפריל בשנה שלאחר תום שנת המס.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "kz-annual-2025-heading",
+   "claim": "Kol Zchut lists extended filing dates for tax year 2025.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/הגשת_דו%22ח_שנתי_למס_הכנסה",
+   "raw_snippet": "מועדי הגשת הדו\"חות לשנת המס 2025",
+   "confidence": "medium",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "kz-annual-2025-not-required",
+   "claim": "For tax year 2025: individuals not required to file online, 31.05.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/הגשת_דו%22ח_שנתי_למס_הכנסה",
+   "raw_snippet": "יחידים שלא חייבים להגיש דו\"ח מקוון",
+   "confidence": "medium",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "kz-annual-2025-required",
+   "claim": "For tax year 2025: individuals required to file online, 30.06.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/הגשת_דו%22ח_שנתי_למס_הכנסה",
+   "raw_snippet": "יחידים שחייבים בהגשת דו\"ח מקוון",
+   "confidence": "medium",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "kz-annual-2025-dates",
+   "claim": "For tax year 2025, not required to file online: 31.05.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/הגשת_דו%22ח_שנתי_למס_הכנסה",
+   "raw_snippet": "יחידים שלא חייבים להגיש דו\"ח מקוון\n31.05.2026",
+   "confidence": "medium",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "kz-annual-2025-dates-b",
+   "claim": "For tax year 2025, required to file online: 30.06.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/הגשת_דו%22ח_שנתי_למס_הכנסה",
+   "raw_snippet": "יחידים שחייבים בהגשת דו\"ח מקוון\n30.06.2026",
+   "confidence": "medium",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "murshe-tax-invoice",
+   "claim": "A murshe issues a tax invoice for every transaction.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/עוסק_מורשה",
+   "raw_snippet": "עליו להוציא חשבוניות מס בגין כל עסקה.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-17T21:00:00Z"
+  },
+  {
+   "claim_id": "reg6a-intro",
+   "claim": "VAT regulation 6A(a): a dealer, non-profit or financial institution receiving a listed service from someone whose main income is salary, pension or allowance pays the VAT, unless it received a tax invoice from the provider.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף",
+   "raw_snippet": "עוסק, מלכ״ר או מוסד כספי שקיבלו שירות מן המפורטים להלן ממי שעיקר הכנסתו ממשכורת, גימלה או קיצבה, יהיו חייבים בתשלום המס בשל השירות, זולת אם קיבלו חשבונית מס מנותן השירות.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "reg6a-services",
+   "claim": "Regulation 6A(a)(1) services: artistic performance including hosting; stage sets; preparing, marking and running exams; lecturing, teaching, instruction, training or taking part in a performance; typing or stenography; written or oral translation; writing or editing; mediation (פישור). Regulation 13(1) bars patur for dealers giving these services, for those services only; the skill holds any such activity for VAT office confirmation.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף",
+   "raw_snippet": "מופע אמנותי, לרבות הנחיה במופע; בניית תפאורה או הכנתה; הכנת מבחנים, בדיקתם וכן ניהול מבחנים או פיקוח עליהם; הרצאה, הוראה, הדרכה, תרגול או השתתפות במופע שאינו מופע אמנותי; כתבנות או קצרנות; תרגום בכתב או בעל פה; כתיבה או עריכה; פישור",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "wh-16th-2026",
+   "claim": "Withholding (ניכויים) report and payment is due on the 16th of each month; the 2026 table gives the actual date per month.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "ב-16 לכל חודש, חל מועד הדיווח ותשלום לניכויים מס הכנסה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "wh-16th-2027",
+   "claim": "Withholding (ניכויים) report and payment is due on the 16th of each month; the 2027 table gives the actual date per month.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "ב-16 לכל חודש, חל מועד הדיווח ותשלום לניכויים מס הכנסה.",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "wh-16.2.2026",
+   "claim": "Withholding (ניכויים) column of the published table: period ינואר, report and payment due 16.2.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "ינואר 16.2.2026 4 16.2.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "wh-16.3.2026",
+   "claim": "Withholding (ניכויים) column of the published table: period פברואר, report and payment due 16.3.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "פברואר 16.3.2026 4 16.3.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "wh-27.4.2026",
+   "claim": "Withholding (ניכויים) column of the published table: period מרץ, report and payment due 27.4.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "מרץ 27.4.2026 7 27.4.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "wh-18.5.2026",
+   "claim": "Withholding (ניכויים) column of the published table: period אפריל, report and payment due 18.5.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "אפריל 18.5.2026 4 18.5.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "wh-16.6.2026",
+   "claim": "Withholding (ניכויים) column of the published table: period מאי, report and payment due 16.6.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "מאי 15.6.2026 16.6.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "wh-16.7.2026",
+   "claim": "Withholding (ניכויים) column of the published table: period יוני, report and payment due 16.7.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "יוני 15.7.2026 16.7.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "wh-17.8.2026",
+   "claim": "Withholding (ניכויים) column of the published table: period יולי, report and payment due 17.8.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "יולי 17.8.2026 4 17.8.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "wh-24.9.2026",
+   "claim": "Withholding (ניכויים) column of the published table: period אוגוסט, report and payment due 24.9.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "אוגוסט 24.9.2026 7 24.9.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "wh-19.10.2026",
+   "claim": "Withholding (ניכויים) column of the published table: period ספטמבר, report and payment due 19.10.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "ספטמבר 19.10.2026 7 19.10.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "wh-16.11.2026",
+   "claim": "Withholding (ניכויים) column of the published table: period אוקטובר, report and payment due 16.11.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "אוקטובר 16.11.2026 4 16.11.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "wh-16.12.2026",
+   "claim": "Withholding (ניכויים) column of the published table: period נובמבר, report and payment due 16.12.2026.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "נובמבר 15.12.2026 16.12.2026",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "wh-18.01.2027",
+   "claim": "Withholding (ניכויים) column of the published table: period דצמבר, report and payment due 18.01.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa151025-2",
+   "raw_snippet": "דצמבר 18.1.2027 4 18.01.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-17T21:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "wh-16.2.2027",
+   "claim": "Withholding (ניכויים) column of the published table: period ינואר, report and payment due 16.2.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "ינואר 15.2.2027 16.2.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "wh-18.3.2027",
+   "claim": "Withholding (ניכויים) column of the published table: period פברואר, report and payment due 18.3.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "פברואר 18.3.2027 7 18.3.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "wh-19.4.2027",
+   "claim": "Withholding (ניכויים) column of the published table: period מרץ, report and payment due 19.4.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "מרץ 15.4.2027 19.4.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "wh-24.5.2027",
+   "claim": "Withholding (ניכויים) column of the published table: period אפריל, report and payment due 24.5.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "אפריל 24.5.2027 4+5+7 24.5.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "wh-17.6.2027",
+   "claim": "Withholding (ניכויים) column of the published table: period מאי, report and payment due 17.6.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "מאי 17.6.2027 7 17.6.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "wh-19.7.2027",
+   "claim": "Withholding (ניכויים) column of the published table: period יוני, report and payment due 19.7.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "יוני 15.7.2027 19.7.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "wh-16.8.2027",
+   "claim": "Withholding (ניכויים) column of the published table: period יולי, report and payment due 16.8.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "יולי 16.8.2027 4 16.8.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "wh-16.9.2027",
+   "claim": "Withholding (ניכויים) column of the published table: period אוגוסט, report and payment due 16.9.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "אוגוסט 15.9.2027 16.9.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "wh-28.10.2027",
+   "claim": "Withholding (ניכויים) column of the published table: period ספטמבר, report and payment due 28.10.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "ספטמבר 28.10.2027 4+5+7 28.10.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "wh-16.11.2027",
+   "claim": "Withholding (ניכויים) column of the published table: period אוקטובר, report and payment due 16.11.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "אוקטובר 15.11.2027 16.11.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "wh-16.12.2027",
+   "claim": "Withholding (ניכויים) column of the published table: period נובמבר, report and payment due 16.12.2027.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "נובמבר 15.12.2027 16.12.2027",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "wh-17.01.2028",
+   "claim": "Withholding (ניכויים) column of the published table: period דצמבר, report and payment due 17.01.2028.",
+   "claim_type": "statutory",
+   "source_url": "https://www.gov.il/he/pages/pa131026-1",
+   "raw_snippet": "דצמבר 17.1.2028 4 17.01.2028",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-18 (JS-rendered page)",
+   "verified_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "employer-btl-report",
+   "claim": "Employers must report their employees to Bituach Leumi when the employment starts.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/דמי_ביטוח_לאומי_לעובד_שכיר",
+   "raw_snippet": "מעסיקים חייבים לדווח למוסד לביטוח לאומי על העובדים שמועסקים אצלם עם תחילת העבודה.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "employer-btl-15th",
+   "claim": "An employer who deducted BTL and health contributions from pay must transfer them to Bituach Leumi by the 15th of each month.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/דמי_ביטוח_לאומי_לעובד_שכיר",
+   "raw_snippet": "מעסיק שניכה משכר העובד דמי ביטוח לאומי ודמי ביטוח בריאות חייב להעביר את הכספים למוסד לביטוח לאומי עד ל-15 בכל חודש.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "employer-pension-duty",
+   "claim": "Since 2008 every employee must be insured in a pension plan through deposits by both employee and employer.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/חובת_ביטוח_פנסיוני_לעובדים",
+   "raw_snippet": "החל משנת 2008 יש לבטח כל עובד בביטוח פנסיוני המתבצע באמצעות הפרשות, גם של העובד וגם של המעסיק, לביטוח הפנסיוני של העובד.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "employer-pension-mandatory",
+   "claim": "Pension deposits for employees are the employer's duty and the employee cannot waive them.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/חובת_ביטוח_פנסיוני_לעובדים",
+   "raw_snippet": "ההפרשות לביטוח פנסיוני עבור העובדים הן חובה של המעסיק, והעובד אינו רשאי לוותר עליהן.",
+   "confidence": "medium",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "kz-annual-retire-ages",
+   "claim": "Kol Zchut gives the retirement ages used for the filing rules: 62 to 65 for women by birth date and 67 for men.",
+   "claim_type": "statutory",
+   "source_url": "https://www.kolzchut.org.il/he/הגשת_דו%22ח_שנתי_למס_הכנסה",
+   "raw_snippet": "הגיעו לגיל פרישה (65-62 לנשים לפי מועד לידתן ו-67 לגברים)",
+   "confidence": "medium",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "zero-rate-s30a5-customs",
+   "claim": "Section 30(a)(5) closing clause: the exclusions in that paragraph (service also given to an Israeli resident, an Israeli-held partnership or an Israeli-resident company) do not apply to a service whose payment forms part of the value of goods set under sections 129 to 133T of the Customs Ordinance; such a service is still treated as given to the foreign resident.",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/חוק_מס_ערך_מוסף",
+   "raw_snippet": "אלא אם הוא שירות שתמורתו מהווה חלק מערך הטובין שנקבע כאמור בסעיפים 129 עד 133ט לפקודת המכס",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "zero-rate-reg12a-c",
+   "claim": "VAT regulation 12A(c): no zero rate for a service to a foreign resident where the agreement is to serve another foreign resident while that person is in Israel, unless the service is of the kinds in section 30(a)(8) or regulation 12(b).",
+   "claim_type": "statutory",
+   "source_url": "https://he.wikisource.org/wiki/תקנות_מס_ערך_מוסף",
+   "raw_snippet": "לא יחול שיעור אפס על שירות שניתן לתושב חוץ כאשר נושא ההסכם הוא מתן שירות לתושב חוץ אחר בעת שהותו בישראל והשירות איננו מסוג השירותים המפורטים בסעיף 30(א)(8) לחוק ובתקנה 12(ב)",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "patur-open-channels",
+   "claim": "ITA new-dealer guide: an osek patur file can be opened online on the Tax Authority website with the relevant documents.",
+   "claim_type": "procedural",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=4",
+   "raw_snippet": "באופן מקוון באתר האינטרנט של רשות המסים בצרוף המסמכים הרלוונטים",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "patur-open-rep",
+   "claim": "ITA new-dealer guide: a patur file can also be opened through a representative linked to Sha'am.",
+   "claim_type": "procedural",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=4",
+   "raw_snippet": "באמצעות מייצג מקושר לשע\"מ",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "patur-open-inperson",
+   "claim": "ITA new-dealer guide: you can go in person to the VAT offices with the relevant documents.",
+   "claim_type": "procedural",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=4",
+   "raw_snippet": "ניתן לגשת פיזית למשרדי מע\"מ בצרוף המסמכים הרלוונטים",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "vat-office-details",
+   "claim": "ITA new-dealer guide: further details on reporting and invoicing are available at the regional VAT office nearest the business and on the Tax Authority website.",
+   "claim_type": "procedural",
+   "source_url": "https://www.gov.il/he/pages/vat-to-the-new-dealer?chapterIndex=4",
+   "raw_snippet": "פרטים נוספים בעניין דיווחים, הוצאת חשבוניות וכיו״ב אפשר לקבל במשרד מע״מ האזורי הקרוב למקום עסקך ובאתר רשות המסים",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z",
+   "verified_via": "Playwright browser read of the gov.il page on 2026-12-17 (JS-rendered page)",
+   "verified_at": "2026-12-17T21:58:00Z"
+  },
+  {
+   "claim_id": "online-2026-own",
+   "claim": "Kovetz Takanot 12173 (update notice dated 29.12.2025, from 1 January 2026): exemption from filing an online return applies where the individual's own income from the listed sources and total taxable income do not exceed NIS 95,820 (unchanged from 2025).",
+   "claim_type": "statutory",
+   "source_url": "https://olaw.org.il/takanot/takanot-12173.pdf",
+   "raw_snippet": "סך כל הכנסתו החייבת של היחיד אינה עולה על 95,820",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  },
+  {
+   "claim_id": "online-2026-joint",
+   "claim": "Kovetz Takanot 12173: with a spouse, the couple's total taxable income must not exceed NIS 191,640 for the exemption from online filing (2026).",
+   "claim_type": "statutory",
+   "source_url": "https://olaw.org.il/takanot/takanot-12173.pdf",
+   "raw_snippet": "סך כל הכנסתם החייבת אינה עולה על 191,640",
+   "confidence": "high",
+   "fetched_at": "2026-12-18T09:00:00Z"
+  }
+ ]
+}
