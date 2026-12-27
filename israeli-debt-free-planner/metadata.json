@@ -1,0 +1,15 @@
+{
+  "author": "vogelmy",
+  "version": "1.0.0",
+  "category": "tax-and-finance",
+  "tags": {
+    "he": ["חובות", "מינוס", "הלוואות", "תקציב", "משפחה", "ישראל"],
+    "en": ["debt", "overdraft", "loans", "budget", "family", "israel"]
+  },
+  "display_name": { "he": "תכנון יציאה מהחובות", "en": "Israeli Debt-Free Planner" },
+  "display_description": {
+    "he": "באיזה חודש יוצאים מהחובות, והאם עדיין מפסידים כסף כל חודש. מינוס, הלוואות, כרטיסי אשראי וחובות למשפחה יחד, השוואה בין הריבית הגבוהה קודם לחוב הקטן קודם, והשפעה של תוספת חודשית או החזר מס. חישוב בלבד, לא ייעוץ פיננסי.",
+    "en": "The month a household is debt-free, and whether it is still losing money each month. Puts overdraft, loans, cards and family debts together, compares highest interest first with smallest first, and shows what extra payments or a tax refund change. Arithmetic, not financial advice."
+  },
+  "supported_agents": ["claude-code", "cursor", "github-copilot", "windsurf", "opencode", "codex", "antigravity", "gemini-cli"]
+}
