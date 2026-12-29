@@ -6,7 +6,7 @@ Solution: Determine the entity type first. Individuals and sole proprietors file
 
 ### Error: "Tax calculation does not match expected amount"
 Cause: Common mistakes include applying wrong bracket thresholds, forgetting the surtax (mas yesafim) on income above 721,560 NIS, or miscounting nekudot zikui.
-Solution: Verify the income is being split across brackets correctly (each bracket applies only to the income within its range). Verify all applicable nekudot zikui are included. Check whether the surtax applies (3% on active income, 5% on passive/capital income above 721,560 NIS). Cross-reference with references/tax-brackets-credits.md for current values.
+Solution: Verify the income is being split across brackets correctly (each bracket applies only to the income within its range). Verify all applicable nekudot zikui are included. Check whether the surtax applies (3% on all taxable income above 721,560 NIS, plus 2% only on capital-source income that by itself exceeds 721,560 NIS). Cross-reference with references/tax-brackets-credits.md for current values.
 
 ### Error: "Mas Shevach deadline missed"
 Cause: The 30-day declaration deadline from the sale date has passed. The same 30 days applies when an exemption is claimed; there is no 40-day track.
@@ -32,7 +32,7 @@ Solution: Verify that the accounting software is updated to the latest Form 6111
 
 ### שגיאה: "חישוב המס לא תואם את הסכום הצפוי"
 סיבה: טעויות נפוצות כוללות החלת סף מדרגה שגוי, שכחת מס יסף על הכנסה מעל 721,560 ש"ח, או ספירה שגויה של נקודות זיכוי.
-פתרון: ודאו שההכנסה מתחלקת בין המדרגות נכון (כל מדרגה חלה רק על ההכנסה בטווח שלה). ודאו שכל נקודות הזיכוי הרלוונטיות נכללו. תבדקו אם מס יסף חל (3% על הכנסה אקטיבית, 5% על הכנסה פסיבית/הונית מעל 721,560 ש"ח). תשוו עם references/tax-brackets-credits.md.
+פתרון: ודאו שההכנסה מתחלקת בין המדרגות נכון (כל מדרגה חלה רק על ההכנסה בטווח שלה). ודאו שכל נקודות הזיכוי הרלוונטיות נכללו. תבדקו אם מס יסף חל (3% על כל ההכנסה החייבת מעל 721,560 ש"ח, ועוד 2% רק על הכנסה ממקורות הוניים שעולה בעצמה על 721,560 ש"ח). תשוו עם references/tax-brackets-credits.md.
 
 ### שגיאה: "פספסתי את מועד הגשת מס שבח"
 סיבה: מועד ההצהרה של 30 יום ממועד המכירה עבר. אותם 30 יום חלים גם כשמבקשים פטור, ואין מסלול של 40 יום.
