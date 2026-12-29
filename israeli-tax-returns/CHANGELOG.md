@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.10.3 - 2026-12-29
+
+- Made the base of the 2% capital-income surtax tier explicit in the reference table (capital-source income alone above 721,560 NIS) and added a worked example. A real 2025 ITA assessment confirmed the rule.
+- Added a gotcha: a salaried filer above the threshold pays 3%, not 5%, on capital gains stacked on salary. The English detail, including payroll withholding, is in the reference file to keep SKILL.md under the word cap.
+- Corrected the surtax rule in references/troubleshooting.md (EN and HE), which said "5% on passive/capital income above 721,560 NIS".
+
 ## 1.10.2 - 2026-10-01
 
 - Dropped the 500 NIS late-filing fine figure: it is the statute's base amount, indexed every January under s.188(h), so the current fine is higher. The skill now points to the Tax Authority's current figure.

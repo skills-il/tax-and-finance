@@ -57,7 +57,9 @@ under-reports tax on high earners by 47 points on every shekel above the thresho
 
 - **Threshold:** Annual taxable income above 721,560 NIS (2025-2027, frozen)
 - **All taxable income:** 3% on the excess above the threshold (effective top rate on employment income: 50%)
-- **Income from capital sources** (anything other than salary and personal-exertion income): a further 2% on the excess, so 5% in total. Section 121B(a1), added by Amendment 276 (Economic Efficiency Law 2025), in force from tax year 2025
+- **Income from capital sources** (anything other than salary and personal-exertion income): a further 2%, so 5% in total, but ONLY on the part of the capital-source income that by itself exceeds 721,560 NIS. The 2% tier is measured on capital-source income alone, not on capital income stacked above salary. Section 121B(a1), added by Amendment 276 (Economic Efficiency Law 2025), in force from tax year 2025
+- **Worked example (tax year 2025, illustrative figures):** salary 1,000,000 + capital income 200,000 = 1,200,000. Surtax = 3% x (1,200,000 - 721,560) = 14,353. The 2% tier is 0, because capital income alone (200,000) is below 721,560. Charging 5% on the 200,000 because salary already exceeds the threshold overstates the tax by 4,000 NIS. A real 2025 ITA assessment notice confirmed this rule
+- **Estimating the balance due:** subtract what the employer already withheld. The 3% on salary above the threshold is withheld through payroll, so only the surtax on non-payroll income (and any 25%-only withholding on capital gains) remains
 - **Real-estate gain (shevach)** is part of surtax income under the Section 121B definition. For a residential apartment it counts only if the sale value exceeds 5,382,285 NIS (2025) and the sale is not exempt, so an exempt single-residence sale never counts. This predates 2025; the proposal to drop the apartment carve-out was removed from the final 2025 law
 
 ## Nekudot Zikui (Tax Credit Points)
